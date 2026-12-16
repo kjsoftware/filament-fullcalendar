@@ -18,10 +18,19 @@ export default function fullcalendar({
     eventClick,
     dateClick,
     visibleRange,
+    titleFormat,
 }) {
     return {
         /** @type Calendar */
         calendar: null,
+
+        /** The window listeners of this calendar, removed again in destroy(). */
+        listeners: [],
+
+        listen(name, handler) {
+            window.addEventListener(name, handler)
+            this.listeners.push([name, handler])
+        },
 
         init() {
             this.calendar = new Calendar(this.$el, {
@@ -36,6 +45,9 @@ export default function fullcalendar({
                 // takes precedence in FullCalendar, so this only shapes views configured
                 // without either (e.g. a custom "weeks spanning a month" timeline view).
                 ...(visibleRange && { visibleRange }),
+                // Only applied when a widget supplies it. A view's own titleFormat in the
+                // config still takes precedence, as FullCalendar ranks view options first.
+                ...(titleFormat && { titleFormat }),
                 locales,
                 eventClassNames,
                 eventContent,
@@ -192,7 +204,9 @@ export default function fullcalendar({
             // Store calendar instance on the DOM element for external access
             this.$el._fullCalendar = this.calendar;            
 
-            window.addEventListener('filament-fullcalendar--refresh', () => {
+            // The listeners are on the window: without removing them in destroy(), a calendar
+            // that left the page (SPA navigation, a re-rendered widget) keeps answering them.
+            this.listen('filament-fullcalendar--refresh', () => {
                 this.calendar.refetchEvents()
                 // refetchResources only exists when a resource plugin is loaded.
                 if (typeof this.calendar.refetchResources === 'function') {
@@ -200,29 +214,26 @@ export default function fullcalendar({
                 }
             })
 
-            window.addEventListener('filament-fullcalendar--prev', () =>
-                this.calendar.prev(),
-            )
+            this.listen('filament-fullcalendar--prev', () => this.calendar.prev())
 
-            window.addEventListener('filament-fullcalendar--next', () =>
-                this.calendar.next(),
-            )
+            this.listen('filament-fullcalendar--next', () => this.calendar.next())
 
-            window.addEventListener('filament-fullcalendar--today', () =>
-                this.calendar.today(),
-            )
+            this.listen('filament-fullcalendar--today', () => this.calendar.today())
 
-            window.addEventListener('filament-fullcalendar--view', (event) =>
+            this.listen('filament-fullcalendar--view', (event) =>
                 this.calendar.changeView(event.detail.view),
             )
 
-            window.addEventListener('filament-fullcalendar--goto', (event) => {
+            this.listen('filament-fullcalendar--goto', (event) => {
                 // Parse the date and make sure it works in all calendar views
                 const dateStr = event.detail.date;
                 this.calendar.gotoDate(dateStr);
 
                 // After going to date, we need to dispatch the dates-changed event
                 setTimeout(() => {
+                    // The calendar can be gone by now (destroy()).
+                    if (!this.calendar) return
+
                     const arg = {
                         view: this.calendar.view,
                         start: this.calendar.view.activeStart,
@@ -234,6 +245,14 @@ export default function fullcalendar({
                     }));
                 }, 100);
             })
+        },
+
+        destroy() {
+            this.listeners.forEach(([name, handler]) => window.removeEventListener(name, handler))
+            this.listeners = []
+
+            this.calendar?.destroy()
+            this.calendar = null
         },
     }
 }

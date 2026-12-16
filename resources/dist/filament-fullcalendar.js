@@ -17,10 +17,10 @@ function g2(t, e, o, M, b) {
   var z = { type: t, props: e, key: o, ref: M, __k: null, __: null, __b: 0, __e: null, __d: void 0, __c: null, __h: null, constructor: void 0, __v: b ?? ++en };
   return b == null && D.vnode != null && D.vnode(z), z;
 }
-function j() {
+function F() {
   return { current: null };
 }
-function k(t) {
+function x(t) {
   return t.children;
 }
 function ri(t, e, o, M, b) {
@@ -99,20 +99,20 @@ function X2() {
   X2.__r = 0;
 }
 function pn(t, e, o, M, b, z, n, p, r, c) {
-  var i, a, O, l, d, u, A, W = M && M.__k || bn, h = W.length;
-  for (o.__k = [], i = 0; i < e.length; i++) if ((l = o.__k[i] = (l = e[i]) == null || typeof l == "boolean" ? null : typeof l == "string" || typeof l == "number" || typeof l == "bigint" ? g2(null, l, null, null, l) : Array.isArray(l) ? g2(k, { children: l }, null, null, null) : l.__b > 0 ? g2(l.type, l.props, l.key, l.ref ? l.ref : null, l.__v) : l) != null) {
-    if (l.__ = o, l.__b = o.__b + 1, (O = W[i]) === null || O && l.key == O.key && l.type === O.type) W[i] = void 0;
+  var i, a, O, l, d, A, q, u = M && M.__k || bn, h = u.length;
+  for (o.__k = [], i = 0; i < e.length; i++) if ((l = o.__k[i] = (l = e[i]) == null || typeof l == "boolean" ? null : typeof l == "string" || typeof l == "number" || typeof l == "bigint" ? g2(null, l, null, null, l) : Array.isArray(l) ? g2(x, { children: l }, null, null, null) : l.__b > 0 ? g2(l.type, l.props, l.key, l.ref ? l.ref : null, l.__v) : l) != null) {
+    if (l.__ = o, l.__b = o.__b + 1, (O = u[i]) === null || O && l.key == O.key && l.type === O.type) u[i] = void 0;
     else for (a = 0; a < h; a++) {
-      if ((O = W[a]) && l.key == O.key && l.type === O.type) {
-        W[a] = void 0;
+      if ((O = u[a]) && l.key == O.key && l.type === O.type) {
+        u[a] = void 0;
         break;
       }
       O = null;
     }
-    Fo(t, l, O = O || C2, b, z, n, p, r, c), d = l.__e, (a = l.ref) && O.ref != a && (A || (A = []), O.ref && A.push(O.ref, null, l), A.push(a, l.__c || d, l)), d != null ? (u == null && (u = d), typeof l.type == "function" && l.__k === O.__k ? l.__d = r = rn(l, r, t) : r = cn(t, l, O, W, d, r), typeof o.type == "function" && (o.__d = r)) : r && O.__e == r && r.parentNode != t && (r = Ye(O));
+    Fo(t, l, O = O || C2, b, z, n, p, r, c), d = l.__e, (a = l.ref) && O.ref != a && (q || (q = []), O.ref && q.push(O.ref, null, l), q.push(a, l.__c || d, l)), d != null ? (A == null && (A = d), typeof l.type == "function" && l.__k === O.__k ? l.__d = r = rn(l, r, t) : r = cn(t, l, O, u, d, r), typeof o.type == "function" && (o.__d = r)) : r && O.__e == r && r.parentNode != t && (r = Ye(O));
   }
-  for (o.__e = u, i = h; i--; ) W[i] != null && (typeof o.type == "function" && W[i].__e != null && W[i].__e == o.__d && (o.__d = an(M).nextSibling), ln(W[i], W[i]));
-  if (A) for (i = 0; i < A.length; i++) On(A[i], A[++i], A[++i]);
+  for (o.__e = A, i = h; i--; ) u[i] != null && (typeof o.type == "function" && u[i].__e != null && u[i].__e == o.__d && (o.__d = an(M).nextSibling), ln(u[i], u[i]));
+  if (q) for (i = 0; i < q.length; i++) On(q[i], q[++i], q[++i]);
 }
 function rn(t, e, o) {
   for (var M, b = t.__k, z = 0; b && z < b.length; z++) (M = b[z]) && (M.__ = t, e = typeof M.type == "function" ? rn(M, e, o) : cn(o, M, M, b, M.__e, e));
@@ -142,31 +142,31 @@ function an(t) {
   return null;
 }
 function Fo(t, e, o, M, b, z, n, p, r) {
-  var c, i, a, O, l, d, u, A, W, h, L, T, x, C, G, H = e.type;
+  var c, i, a, O, l, d, A, q, u, h, g, B, C, X, j, I = e.type;
   if (e.constructor !== void 0) return null;
   o.__h != null && (r = o.__h, p = e.__e = o.__e, e.__h = null, z = [p]), (c = D.__b) && c(e);
   try {
-    e: if (typeof H == "function") {
-      if (A = e.props, W = (c = H.contextType) && M[c.__c], h = c ? W ? W.props.value : c.__ : M, o.__c ? u = (i = e.__c = o.__c).__ = i.__E : ("prototype" in H && H.prototype.render ? e.__c = i = new H(A, h) : (e.__c = i = new E0(A, h), i.constructor = H, i.render = ai), W && W.sub(i), i.props = A, i.state || (i.state = {}), i.context = h, i.__n = M, a = i.__d = !0, i.__h = [], i._sb = []), i.__s == null && (i.__s = i.state), H.getDerivedStateFromProps != null && (i.__s == i.state && (i.__s = v1({}, i.__s)), v1(i.__s, H.getDerivedStateFromProps(A, i.__s))), O = i.props, l = i.state, i.__v = e, a) H.getDerivedStateFromProps == null && i.componentWillMount != null && i.componentWillMount(), i.componentDidMount != null && i.__h.push(i.componentDidMount);
+    e: if (typeof I == "function") {
+      if (q = e.props, u = (c = I.contextType) && M[c.__c], h = c ? u ? u.props.value : c.__ : M, o.__c ? A = (i = e.__c = o.__c).__ = i.__E : ("prototype" in I && I.prototype.render ? e.__c = i = new I(q, h) : (e.__c = i = new E0(q, h), i.constructor = I, i.render = ai), u && u.sub(i), i.props = q, i.state || (i.state = {}), i.context = h, i.__n = M, a = i.__d = !0, i.__h = [], i._sb = []), i.__s == null && (i.__s = i.state), I.getDerivedStateFromProps != null && (i.__s == i.state && (i.__s = v1({}, i.__s)), v1(i.__s, I.getDerivedStateFromProps(q, i.__s))), O = i.props, l = i.state, i.__v = e, a) I.getDerivedStateFromProps == null && i.componentWillMount != null && i.componentWillMount(), i.componentDidMount != null && i.__h.push(i.componentDidMount);
       else {
-        if (H.getDerivedStateFromProps == null && A !== O && i.componentWillReceiveProps != null && i.componentWillReceiveProps(A, h), !i.__e && i.shouldComponentUpdate != null && i.shouldComponentUpdate(A, i.__s, h) === !1 || e.__v === o.__v) {
-          for (e.__v !== o.__v && (i.props = A, i.state = i.__s, i.__d = !1), e.__e = o.__e, e.__k = o.__k, e.__k.forEach(function(N0) {
+        if (I.getDerivedStateFromProps == null && q !== O && i.componentWillReceiveProps != null && i.componentWillReceiveProps(q, h), !i.__e && i.shouldComponentUpdate != null && i.shouldComponentUpdate(q, i.__s, h) === !1 || e.__v === o.__v) {
+          for (e.__v !== o.__v && (i.props = q, i.state = i.__s, i.__d = !1), e.__e = o.__e, e.__k = o.__k, e.__k.forEach(function(N0) {
             N0 && (N0.__ = e);
-          }), L = 0; L < i._sb.length; L++) i.__h.push(i._sb[L]);
+          }), g = 0; g < i._sb.length; g++) i.__h.push(i._sb[g]);
           i._sb = [], i.__h.length && n.push(i);
           break e;
         }
-        i.componentWillUpdate != null && i.componentWillUpdate(A, i.__s, h), i.componentDidUpdate != null && i.__h.push(function() {
+        i.componentWillUpdate != null && i.componentWillUpdate(q, i.__s, h), i.componentDidUpdate != null && i.__h.push(function() {
           i.componentDidUpdate(O, l, d);
         });
       }
-      if (i.context = h, i.props = A, i.__P = t, T = D.__r, x = 0, "prototype" in H && H.prototype.render) {
-        for (i.state = i.__s, i.__d = !1, T && T(e), c = i.render(i.props, i.state, i.context), C = 0; C < i._sb.length; C++) i.__h.push(i._sb[C]);
+      if (i.context = h, i.props = q, i.__P = t, B = D.__r, C = 0, "prototype" in I && I.prototype.render) {
+        for (i.state = i.__s, i.__d = !1, B && B(e), c = i.render(i.props, i.state, i.context), X = 0; X < i._sb.length; X++) i.__h.push(i._sb[X]);
         i._sb = [];
       } else do
-        i.__d = !1, T && T(e), c = i.render(i.props, i.state, i.context), i.state = i.__s;
-      while (i.__d && ++x < 25);
-      i.state = i.__s, i.getChildContext != null && (M = v1(v1({}, M), i.getChildContext())), a || i.getSnapshotBeforeUpdate == null || (d = i.getSnapshotBeforeUpdate(O, l)), G = c != null && c.type === k && c.key == null ? c.props.children : c, pn(t, Array.isArray(G) ? G : [G], e, o, M, b, z, n, p, r), i.base = e.__e, e.__h = null, i.__h.length && n.push(i), u && (i.__E = i.__ = null), i.__e = !1;
+        i.__d = !1, B && B(e), c = i.render(i.props, i.state, i.context), i.state = i.__s;
+      while (i.__d && ++C < 25);
+      i.state = i.__s, i.getChildContext != null && (M = v1(v1({}, M), i.getChildContext())), a || i.getSnapshotBeforeUpdate == null || (d = i.getSnapshotBeforeUpdate(O, l)), j = c != null && c.type === x && c.key == null ? c.props.children : c, pn(t, Array.isArray(j) ? j : [j], e, o, M, b, z, n, p, r), i.base = e.__e, e.__h = null, i.__h.length && n.push(i), A && (i.__E = i.__ = null), i.__e = !1;
     } else z == null && e.__v === o.__v ? (e.__k = o.__k, e.__e = o.__e) : e.__e = ii(o.__e, e, o, M, b, z, n, r);
     (c = D.diffed) && c(e);
   } catch (N0) {
@@ -233,7 +233,7 @@ function ai(t, e, o) {
 }
 function Ve(t, e, o) {
   var M, b, z;
-  D.__ && D.__(t, e), b = (M = !1) ? null : e.__k, z = [], Fo(e, t = e.__k = s(k, null, [t]), b || C2, C2, e.ownerSVGElement !== void 0, b ? null : e.firstChild ? Mt.call(e.childNodes) : null, z, b ? b.__e : e.firstChild, M), sn(z, t);
+  D.__ && D.__(t, e), b = (M = !1) ? null : e.__k, z = [], Fo(e, t = e.__k = s(x, null, [t]), b || C2, C2, e.ownerSVGElement !== void 0, b ? null : e.firstChild ? Mt.call(e.childNodes) : null, z, b ? b.__e : e.firstChild, M), sn(z, t);
 }
 function si(t, e) {
   var o = { __c: e = "__cC" + Mn++, __: t, Consumer: function(M, b) {
@@ -270,7 +270,7 @@ Mt = bn.slice, D = { __e: function(t, e, o, M) {
   o = this.__s != null && this.__s !== this.state ? this.__s : this.__s = v1({}, this.state), typeof t == "function" && (t = t(v1({}, o), this.props)), t && v1(o, t), t != null && this.__v && (e && this._sb.push(e), io(this));
 }, E0.prototype.forceUpdate = function(t) {
   this.__v && (this.__e = !0, t && this.__h.push(t), io(this));
-}, E0.prototype.render = k, G1 = [], on = typeof Promise == "function" ? Promise.prototype.then.bind(Promise.resolve()) : setTimeout, X2.__r = 0, Mn = 0;
+}, E0.prototype.render = x, G1 = [], on = typeof Promise == "function" ? Promise.prototype.then.bind(Promise.resolve()) : setTimeout, X2.__r = 0, Mn = 0;
 var J0, Xt, qb, dn = [], kt = [], fb = D.__b, Wb = D.__r, hb = D.diffed, Rb = D.__c, mb = D.unmount;
 function Oi() {
   for (var t; t = dn.shift(); ) if (t.__P && t.__H) try {
@@ -411,8 +411,8 @@ D.unmount = function(t) {
     }
     this.__b = null;
   }
-  var b = e.__a && s(k, null, t.fallback);
-  return b && (b.__h = null), [s(k, null, e.__a ? null : t.children), b];
+  var b = e.__a && s(x, null, t.fallback);
+  return b && (b.__h = null), [s(x, null, e.__a ? null : t.children), b];
 };
 var Tb = function(t, e, o) {
   if (++o[1] === o[0] && t.o.delete(e), t.props.revealOrder && (t.props.revealOrder[0] !== "t" || !t.o.size)) for (o = t.u; o; ) {
@@ -766,7 +766,7 @@ function Ui(t) {
   o.getBoundingClientRect().width;
 }
 const kb = ["years", "months", "days", "milliseconds"], ji = /^(-?)(?:(\d+)\.)?(\d+):(\d\d)(?::(\d\d)(?:\.(\d\d\d))?)?/;
-function P(t, e) {
+function H(t, e) {
   return typeof t == "string" ? Fi(t) : typeof t == "object" && t ? xb(t) : typeof t == "number" ? xb({ [e || "milliseconds"]: t }) : null;
 }
 function Fi(t) {
@@ -1129,8 +1129,8 @@ class da {
     let c = this.format(e, M), i = this.format(o, M);
     if (c === i)
       return c;
-    let a = Ra(z, r), O = Ub(a, n, M), l = O(e), d = O(o), u = ma(c, l, i, d), A = n.separator || b || M.defaultSeparator || "";
-    return u ? u.before + l + A + d + u.after : c + A + i;
+    let a = Ra(z, r), O = Ub(a, n, M), l = O(e), d = O(o), A = ma(c, l, i, d), q = n.separator || b || M.defaultSeparator || "";
+    return A ? A.before + l + q + d + A.after : c + q + i;
   }
   getSmallestUnit() {
     switch (this.smallestUnitNum) {
@@ -1271,70 +1271,70 @@ function Z(t) {
   return typeof t == "object" && t ? new da(t) : typeof t == "string" ? new ga(t) : typeof t == "function" ? new La(t) : null;
 }
 const Fb = {
-  navLinkDayClick: f,
-  navLinkWeekClick: f,
-  duration: P,
-  bootstrapFontAwesome: f,
-  buttonIcons: f,
-  customButtons: f,
-  defaultAllDayEventDuration: P,
-  defaultTimedEventDuration: P,
-  nextDayThreshold: P,
-  scrollTime: P,
+  navLinkDayClick: W,
+  navLinkWeekClick: W,
+  duration: H,
+  bootstrapFontAwesome: W,
+  buttonIcons: W,
+  customButtons: W,
+  defaultAllDayEventDuration: H,
+  defaultTimedEventDuration: H,
+  nextDayThreshold: H,
+  scrollTime: H,
   scrollTimeReset: Boolean,
-  slotMinTime: P,
-  slotMaxTime: P,
+  slotMinTime: H,
+  slotMaxTime: H,
   dayPopoverFormat: Z,
-  slotDuration: P,
-  snapDuration: P,
-  headerToolbar: f,
-  footerToolbar: f,
+  slotDuration: H,
+  snapDuration: H,
+  headerToolbar: W,
+  footerToolbar: W,
   defaultRangeSeparator: String,
   titleRangeSeparator: String,
   forceEventDuration: Boolean,
   dayHeaders: Boolean,
   dayHeaderFormat: Z,
-  dayHeaderClassNames: f,
-  dayHeaderContent: f,
-  dayHeaderDidMount: f,
-  dayHeaderWillUnmount: f,
-  dayCellClassNames: f,
-  dayCellContent: f,
-  dayCellDidMount: f,
-  dayCellWillUnmount: f,
+  dayHeaderClassNames: W,
+  dayHeaderContent: W,
+  dayHeaderDidMount: W,
+  dayHeaderWillUnmount: W,
+  dayCellClassNames: W,
+  dayCellContent: W,
+  dayCellDidMount: W,
+  dayCellWillUnmount: W,
   initialView: String,
   aspectRatio: Number,
   weekends: Boolean,
-  weekNumberCalculation: f,
+  weekNumberCalculation: W,
   weekNumbers: Boolean,
-  weekNumberClassNames: f,
-  weekNumberContent: f,
-  weekNumberDidMount: f,
-  weekNumberWillUnmount: f,
+  weekNumberClassNames: W,
+  weekNumberContent: W,
+  weekNumberDidMount: W,
+  weekNumberWillUnmount: W,
   editable: Boolean,
-  viewClassNames: f,
-  viewDidMount: f,
-  viewWillUnmount: f,
+  viewClassNames: W,
+  viewDidMount: W,
+  viewWillUnmount: W,
   nowIndicator: Boolean,
-  nowIndicatorSnap: f,
-  nowIndicatorClassNames: f,
-  nowIndicatorContent: f,
-  nowIndicatorDidMount: f,
-  nowIndicatorWillUnmount: f,
+  nowIndicatorSnap: W,
+  nowIndicatorClassNames: W,
+  nowIndicatorContent: W,
+  nowIndicatorDidMount: W,
+  nowIndicatorWillUnmount: W,
   showNonCurrentDates: Boolean,
   lazyFetching: Boolean,
   startParam: String,
   endParam: String,
   timeZoneParam: String,
   timeZone: String,
-  locales: f,
-  locale: f,
+  locales: W,
+  locale: W,
   themeSystem: String,
   dragRevertDuration: Number,
   dragScroll: Boolean,
   allDayMaintainDuration: Boolean,
   unselectAuto: Boolean,
-  dropAccept: f,
+  dropAccept: W,
   eventOrder: Vo,
   eventOrderStrict: Boolean,
   handleWindowResize: Boolean,
@@ -1342,8 +1342,8 @@ const Fb = {
   longPressDelay: Number,
   eventDragMinDistance: Number,
   expandRows: Boolean,
-  height: f,
-  contentHeight: f,
+  height: W,
+  contentHeight: W,
   direction: String,
   weekNumberFormat: Z,
   eventResizableFromStart: Boolean,
@@ -1352,59 +1352,59 @@ const Fb = {
   weekText: String,
   weekTextLong: String,
   progressiveEventRendering: Boolean,
-  businessHours: f,
-  initialDate: f,
-  now: f,
-  eventDataTransform: f,
-  stickyHeaderDates: f,
-  stickyFooterScrollbar: f,
-  viewHeight: f,
+  businessHours: W,
+  initialDate: W,
+  now: W,
+  eventDataTransform: W,
+  stickyHeaderDates: W,
+  stickyFooterScrollbar: W,
+  viewHeight: W,
   defaultAllDay: Boolean,
-  eventSourceFailure: f,
-  eventSourceSuccess: f,
+  eventSourceFailure: W,
+  eventSourceSuccess: W,
   eventDisplay: String,
   eventStartEditable: Boolean,
   eventDurationEditable: Boolean,
-  eventOverlap: f,
-  eventConstraint: f,
-  eventAllow: f,
+  eventOverlap: W,
+  eventConstraint: W,
+  eventAllow: W,
   eventBackgroundColor: String,
   eventBorderColor: String,
   eventTextColor: String,
   eventColor: String,
-  eventClassNames: f,
-  eventContent: f,
-  eventDidMount: f,
-  eventWillUnmount: f,
-  selectConstraint: f,
-  selectOverlap: f,
-  selectAllow: f,
+  eventClassNames: W,
+  eventContent: W,
+  eventDidMount: W,
+  eventWillUnmount: W,
+  selectConstraint: W,
+  selectOverlap: W,
+  selectAllow: W,
   droppable: Boolean,
   unselectCancel: String,
-  slotLabelFormat: f,
-  slotLaneClassNames: f,
-  slotLaneContent: f,
-  slotLaneDidMount: f,
-  slotLaneWillUnmount: f,
-  slotLabelClassNames: f,
-  slotLabelContent: f,
-  slotLabelDidMount: f,
-  slotLabelWillUnmount: f,
-  dayMaxEvents: f,
-  dayMaxEventRows: f,
+  slotLabelFormat: W,
+  slotLaneClassNames: W,
+  slotLaneContent: W,
+  slotLaneDidMount: W,
+  slotLaneWillUnmount: W,
+  slotLabelClassNames: W,
+  slotLabelContent: W,
+  slotLabelDidMount: W,
+  slotLabelWillUnmount: W,
+  dayMaxEvents: W,
+  dayMaxEventRows: W,
   dayMinWidth: Number,
-  slotLabelInterval: P,
+  slotLabelInterval: H,
   allDayText: String,
-  allDayClassNames: f,
-  allDayContent: f,
-  allDayDidMount: f,
-  allDayWillUnmount: f,
+  allDayClassNames: W,
+  allDayContent: W,
+  allDayDidMount: W,
+  allDayWillUnmount: W,
   slotMinWidth: Number,
   navLinks: Boolean,
   eventTimeFormat: Z,
   rerenderDelay: Number,
-  moreLinkText: f,
-  moreLinkHint: f,
+  moreLinkText: W,
+  moreLinkHint: W,
   selectMinDistance: Number,
   selectable: Boolean,
   selectLongPressDelay: Number,
@@ -1415,34 +1415,34 @@ const Fb = {
   eventMinWidth: Number,
   eventShortHeight: Number,
   slotEventOverlap: Boolean,
-  plugins: f,
+  plugins: W,
   firstDay: Number,
   dayCount: Number,
   dateAlignment: String,
-  dateIncrement: P,
-  hiddenDays: f,
+  dateIncrement: H,
+  hiddenDays: W,
   fixedWeekCount: Boolean,
-  validRange: f,
-  visibleRange: f,
-  titleFormat: f,
+  validRange: W,
+  visibleRange: W,
+  titleFormat: W,
   eventInteractive: Boolean,
   // only used by list-view, but languages define the value, so we need it in base options
   noEventsText: String,
-  viewHint: f,
-  navLinkHint: f,
+  viewHint: W,
+  navLinkHint: W,
   closeHint: String,
   timeHint: String,
   eventHint: String,
-  moreLinkClick: f,
-  moreLinkClassNames: f,
-  moreLinkContent: f,
-  moreLinkDidMount: f,
-  moreLinkWillUnmount: f,
+  moreLinkClick: W,
+  moreLinkClassNames: W,
+  moreLinkContent: W,
+  moreLinkDidMount: W,
+  moreLinkWillUnmount: W,
   monthStartFormat: Z,
   // for connectors
   // (can't be part of plugin system b/c must be provided at runtime)
-  handleCustomRendering: f,
-  customRenderingMetaMap: f,
+  handleCustomRendering: W,
+  customRenderingMetaMap: W,
   customRenderingReplaces: Boolean
 }, Ue = {
   eventDisplay: "auto",
@@ -1498,34 +1498,34 @@ const Fb = {
   monthStartFormat: { month: "long", day: "numeric" },
   nowIndicatorSnap: "auto"
 }, Gb = {
-  datesSet: f,
-  eventsSet: f,
-  eventAdd: f,
-  eventChange: f,
-  eventRemove: f,
-  windowResize: f,
-  eventClick: f,
-  eventMouseEnter: f,
-  eventMouseLeave: f,
-  select: f,
-  unselect: f,
-  loading: f,
+  datesSet: W,
+  eventsSet: W,
+  eventAdd: W,
+  eventChange: W,
+  eventRemove: W,
+  windowResize: W,
+  eventClick: W,
+  eventMouseEnter: W,
+  eventMouseLeave: W,
+  select: W,
+  unselect: W,
+  loading: W,
   // internal
-  _unmount: f,
-  _beforeprint: f,
-  _afterprint: f,
-  _noEventDrop: f,
-  _noEventResize: f,
-  _resize: f,
-  _scrollRequest: f
+  _unmount: W,
+  _beforeprint: W,
+  _afterprint: W,
+  _noEventDrop: W,
+  _noEventResize: W,
+  _resize: W,
+  _scrollRequest: W
 }, Yb = {
-  buttonText: f,
-  buttonHints: f,
-  views: f,
-  plugins: f,
-  initialEvents: f,
-  events: f,
-  eventSources: f
+  buttonText: W,
+  buttonHints: W,
+  views: W,
+  plugins: W,
+  initialEvents: W,
+  events: W,
+  eventSources: W
 }, j1 = {
   headerToolbar: F1,
   footerToolbar: F1,
@@ -1546,15 +1546,15 @@ function A2(t, e) {
 }
 const ya = {
   type: String,
-  component: f,
+  component: W,
   buttonText: String,
   buttonTextKey: String,
-  dateProfileGeneratorClass: f,
+  dateProfileGeneratorClass: W,
   usesMinMaxTime: Boolean,
-  classNames: f,
-  content: f,
-  didMount: f,
-  willUnmount: f
+  classNames: W,
+  content: W,
+  didMount: W,
+  willUnmount: W
 };
 function Ut(t) {
   return $o(t, j1);
@@ -1567,7 +1567,7 @@ function b2(t, e) {
     b in e || (M[b] = t[b]);
   return { refined: o, extra: M };
 }
-function f(t) {
+function W(t) {
   return t;
 }
 const { hasOwnProperty: I2 } = Object.prototype;
@@ -1960,7 +1960,7 @@ function xa(t, e, o, M, b, z, n, p, r, c, i, a, O, l) {
       i.off("_resize", d);
     },
     createScrollResponder(d) {
-      return new ka(d, i, P(o.scrollTime), o.scrollTimeReset);
+      return new ka(d, i, H(o.scrollTime), o.scrollTimeReset);
     },
     registerInteractiveComponent: O,
     unregisterInteractiveComponent: l
@@ -2164,7 +2164,7 @@ function Pn(t) {
   let e = Math.floor(I1(t.start, t.end)) || 1, o = J(t.start), M = c0(o, e);
   return { start: o, end: M };
 }
-function it(t, e = P(0)) {
+function it(t, e = H(0)) {
   let o = null, M = null;
   if (t.end) {
     M = J(t.end);
@@ -2178,7 +2178,7 @@ function Ya(t) {
   return I1(e.start, e.end) > 1;
 }
 function ie(t, e, o, M) {
-  return M === "year" ? P(o.diffWholeYears(t, e), "year") : M === "month" ? P(o.diffWholeMonths(t, e), "month") : Ma(t, e);
+  return M === "year" ? H(o.diffWholeYears(t, e), "year") : M === "month" ? H(o.diffWholeMonths(t, e), "month") : Ma(t, e);
 }
 class Hn {
   constructor(e) {
@@ -2252,7 +2252,7 @@ class Hn {
     return M.duration ? (b = M.duration, z = M.durationUnit, n = this.buildRangeFromDuration(e, o, b, z)) : (p = this.props.dayCount) ? (z = "day", n = this.buildRangeFromDayCount(e, o, p)) : (n = this.buildCustomVisibleRange(e)) ? z = M.dateEnv.greatestWholeUnit(n.start, n.end).unit : (b = this.getFallbackDuration(), z = k1(b).unit, n = this.buildRangeFromDuration(e, o, b, z)), { duration: b, unit: z, range: n };
   }
   getFallbackDuration() {
-    return P({ day: 1 });
+    return H({ day: 1 });
   }
   // Returns a new activeRange to have time values (un-ambiguate)
   // slotMinTime or slotMaxTime causes the range to expand.
@@ -2299,7 +2299,7 @@ class Hn {
   // when a prev/next operation happens.
   buildDateIncrement(e) {
     let { dateIncrement: o } = this.props, M;
-    return o || ((M = this.props.dateAlignment) ? P(1, M) : e || P({ days: 1 }));
+    return o || ((M = this.props.dateAlignment) ? H(1, M) : e || H({ days: 1 }));
   }
   refineRange(e) {
     if (e) {
@@ -2399,11 +2399,11 @@ const v2 = {
   url: String,
   interactive: Boolean
 }, Un = {
-  start: f,
-  end: f,
-  date: f,
+  start: W,
+  end: W,
+  date: W,
   allDay: Boolean
-}, Ka = Object.assign(Object.assign(Object.assign({}, v2), Un), { extendedProps: f });
+}, Ka = Object.assign(Object.assign(Object.assign({}, v2), Un), { extendedProps: W });
 function jn(t, e, o, M, b = tM(o), z, n) {
   let { refined: p, extra: r } = Fn(t, o, b), c = Za(e, o), i = Va(p, c, o.dateEnv, o.pluginHooks.recurringTypes);
   if (i) {
@@ -2522,9 +2522,9 @@ const P2 = {
   editable: Boolean,
   startEditable: Boolean,
   durationEditable: Boolean,
-  constraint: f,
-  overlap: f,
-  allow: f,
+  constraint: W,
+  overlap: W,
+  allow: W,
   className: fo,
   classNames: fo,
   color: String,
@@ -2581,11 +2581,11 @@ const bs = {
   defaultAllDay: Boolean,
   url: String,
   format: String,
-  events: f,
-  eventDataTransform: f,
+  events: W,
+  eventDataTransform: W,
   // for any network-related sources
-  success: f,
-  failure: f
+  success: W,
+  failure: W
 };
 function Gn(t, e, o = Yn(e)) {
   let M;
@@ -2917,15 +2917,15 @@ class M0 {
     }
   }
   moveStart(e) {
-    let o = P(e);
+    let o = H(e);
     o && this.mutate({ startDelta: o });
   }
   moveEnd(e) {
-    let o = P(e);
+    let o = H(e);
     o && this.mutate({ endDelta: o });
   }
   moveDates(e) {
-    let o = P(e);
+    let o = H(e);
     o && this.mutate({ datesDelta: o });
   }
   setAllDay(e, o = {}) {
@@ -3101,23 +3101,23 @@ function Wo(t, e, o, M) {
     c[a.defId].display === "inverse-background" && (a.groupId ? (b[a.groupId] = [], n[a.groupId] || (n[a.groupId] = a)) : z[i] = []);
   }
   for (let i in t.instances) {
-    let a = t.instances[i], O = t.defs[a.defId], l = c[O.defId], d = a.range, u = !O.allDay && M ? it(d, M) : d, A = M1(u, o);
-    A && (l.display === "inverse-background" ? O.groupId ? b[O.groupId].push(A) : z[a.defId].push(A) : l.display !== "none" && (l.display === "background" ? p : r).push({
+    let a = t.instances[i], O = t.defs[a.defId], l = c[O.defId], d = a.range, A = !O.allDay && M ? it(d, M) : d, q = M1(A, o);
+    q && (l.display === "inverse-background" ? O.groupId ? b[O.groupId].push(q) : z[a.defId].push(q) : l.display !== "none" && (l.display === "background" ? p : r).push({
       def: O,
       ui: l,
       instance: a,
-      range: A,
-      isStart: u.start && u.start.valueOf() === A.start.valueOf(),
-      isEnd: u.end && u.end.valueOf() === A.end.valueOf()
+      range: q,
+      isStart: A.start && A.start.valueOf() === q.start.valueOf(),
+      isEnd: A.end && A.end.valueOf() === q.end.valueOf()
     }));
   }
   for (let i in b) {
     let a = b[i], O = Vb(a, o);
     for (let l of O) {
-      let d = n[i], u = c[d.defId];
+      let d = n[i], A = c[d.defId];
       p.push({
         def: d,
-        ui: u,
+        ui: A,
         instance: null,
         range: l,
         isStart: !1,
@@ -3186,11 +3186,11 @@ function ms(t, e) {
 function je(t, e, o, M, b, z, n) {
   let { dateEnv: p, options: r } = o, { displayEventTime: c, displayEventEnd: i } = r, a = t.eventRange.def, O = t.eventRange.instance;
   c == null && (c = M !== !1), i == null && (i = b !== !1);
-  let l = O.range.start, d = O.range.end, u = z || t.start || t.eventRange.range.start, A = n || t.end || t.eventRange.range.end, W = J(l).valueOf() === J(u).valueOf(), h = J(W1(d, -1)).valueOf() === J(W1(A, -1)).valueOf();
-  return c && !a.allDay && (W || h) ? (u = W ? l : u, A = h ? d : A, i && a.hasEnd ? p.formatRange(u, A, e, {
+  let l = O.range.start, d = O.range.end, A = z || t.start || t.eventRange.range.start, q = n || t.end || t.eventRange.range.end, u = J(l).valueOf() === J(A).valueOf(), h = J(W1(d, -1)).valueOf() === J(W1(q, -1)).valueOf();
+  return c && !a.allDay && (u || h) ? (A = u ? l : A, q = h ? d : q, i && a.hasEnd ? p.formatRange(A, q, e, {
     forcedStartTzo: z ? null : O.forcedStartTzo,
     forcedEndTzo: n ? null : O.forcedEndTzo
-  }) : p.format(u, e, {
+  }) : p.format(A, e, {
     forcedTzo: z ? null : O.forcedStartTzo
     // nooooo, same
   })) : "";
@@ -3225,8 +3225,8 @@ function pM(t, e) {
   }) : {};
 }
 const Ls = {
-  start: f,
-  end: f,
+  start: W,
+  end: W,
   allDay: Boolean
 };
 function ys(t, e, o) {
@@ -3414,7 +3414,7 @@ class H0 extends E0 {
     /year|month|week|day/.test(e.unit) || // if slotDuration 30 mins for example, would NOT appear to snap (legacy behavior)
     (e.unitValue || 1) === 1);
     let z, n;
-    return b ? (z = o.dateEnv.startOf(M, e.unit), n = o.dateEnv.add(z, P(1, e.unit)).valueOf() - M.valueOf()) : (z = M, n = 1e3 * 60), n = Math.min(1e3 * 60 * 60 * 24, n), {
+    return b ? (z = o.dateEnv.startOf(M, e.unit), n = o.dateEnv.add(z, H(1, e.unit)).valueOf() - M.valueOf()) : (z = M, n = 1e3 * 60), n = Math.min(1e3 * 60 * 60 * 24, n), {
       state: { nowDate: z, todayRange: Ds(z) },
       waitMs: n
     };
@@ -3571,7 +3571,7 @@ class Ne {
     });
   }
   incrementDate(e) {
-    let o = this.getCurrentData(), M = P(e);
+    let o = this.getCurrentData(), M = H(e);
     M && (this.unselect(), this.dispatch({
       type: "CHANGE_DATE",
       dateMarker: o.dateEnv.add(o.currentDate, M)
@@ -3607,7 +3607,7 @@ class Ne {
       start: e,
       end: o
     };
-    let b = this.getCurrentData(), z = ys(M, b.dateEnv, P({ days: 1 }));
+    let b = this.getCurrentData(), z = ys(M, b.dateEnv, H({ days: 1 }));
     z && (this.dispatch({ type: "SELECT_DATES", selection: z }), $n(z, null, b));
   }
   unselect(e) {
@@ -3719,7 +3719,7 @@ class Ne {
   // Scroll
   // -----------------------------------------------------------------------------------------------------------------
   scrollToTime(e) {
-    let o = P(e);
+    let o = H(e);
     o && this.trigger("_scrollRequest", { time: o });
   }
 }
@@ -4184,18 +4184,18 @@ class OM {
   findInsertion(e) {
     let { levelCoords: o, entriesByLevel: M, strictOrder: b, stackCnts: z } = this, n = o.length, p = 0, r = -1, c = -1, i = null, a = 0;
     for (let d = 0; d < n; d += 1) {
-      const u = o[d];
-      if (!b && u >= p + this.getEntryThickness(e))
+      const A = o[d];
+      if (!b && A >= p + this.getEntryThickness(e))
         break;
-      let A = M[d], W, h = mo(A, e.span.start, Ro), L = h[0] + h[1];
+      let q = M[d], u, h = mo(q, e.span.start, Ro), g = h[0] + h[1];
       for (
         ;
         // loop through entries that horizontally intersect
-        (W = A[L]) && // but not past the whole entry list
-        W.span.start < e.span.end;
+        (u = q[g]) && // but not past the whole entry list
+        u.span.start < e.span.end;
       ) {
-        let T = u + this.getEntryThickness(W);
-        T > p && (p = T, i = W, r = d, c = L), T === p && (a = Math.max(a, z[K1(W)] + 1)), L += 1;
+        let B = A + this.getEntryThickness(u);
+        B > p && (p = B, i = u, r = d, c = g), B === p && (a = Math.max(a, z[K1(u)] + 1)), g += 1;
       }
     }
     let O = 0;
@@ -4550,23 +4550,23 @@ function eO(t, e, o, M) {
   M && (c = d0(c, M));
   let i = is(t.eventStore, z.affectedEvents.instances), a = i.defs, O = i.instances, l = H2(a, t.eventUiBases);
   for (let d in r) {
-    let u = r[d], A = u.range, W = c[u.defId], h = p[u.defId];
-    if (!Rp(W.constraints, A, i, t.businessHours, e))
+    let A = r[d], q = A.range, u = c[A.defId], h = p[A.defId];
+    if (!Rp(u.constraints, q, i, t.businessHours, e))
       return !1;
-    let { eventOverlap: L } = e.options, T = typeof L == "function" ? L : null;
-    for (let C in O) {
-      let G = O[C];
-      if (rt(A, G.range) && (l[G.defId].overlap === !1 && z.isEvent || W.overlap === !1 || T && !T(
-        new M0(e, a[G.defId], G),
+    let { eventOverlap: g } = e.options, B = typeof g == "function" ? g : null;
+    for (let X in O) {
+      let j = O[X];
+      if (rt(q, j.range) && (l[j.defId].overlap === !1 && z.isEvent || u.overlap === !1 || B && !B(
+        new M0(e, a[j.defId], j),
         // still event
-        new M0(e, h, u)
+        new M0(e, h, A)
       )))
         return !1;
     }
-    let x = b.eventStore;
-    for (let C of W.allows) {
-      let G = Object.assign(Object.assign({}, o), { range: u.range, allDay: h.allDay }), H = x.defs[h.defId], N0 = x.instances[d], i1;
-      if (H ? i1 = new M0(e, H, N0) : i1 = new M0(e, h), !C(bM(G, e), i1))
+    let C = b.eventStore;
+    for (let X of u.allows) {
+      let j = Object.assign(Object.assign({}, o), { range: A.range, allDay: h.allDay }), I = C.defs[h.defId], N0 = C.instances[d], i1;
+      if (I ? i1 = new M0(e, I, N0) : i1 = new M0(e, h), !X(bM(j, e), i1))
         return !1;
     }
   }
@@ -4786,15 +4786,15 @@ class fM extends E {
     for (; c < r && (i = b[c]).type === "footer"; )
       l.push(this.renderSection(i, n, !0)), c += 1;
     let d = !rM();
-    const u = { role: "rowgroup" };
+    const A = { role: "rowgroup" };
     return s("table", {
       role: "grid",
       className: p.join(" "),
       style: { height: e.height }
-    }, !!(!d && a.length) && s("thead", u, ...a), !!(!d && O.length) && s("tbody", u, ...O), !!(!d && l.length) && s("tfoot", u, ...l), d && s("tbody", u, ...a, ...O, ...l));
+    }, !!(!d && a.length) && s("thead", A, ...a), !!(!d && O.length) && s("tbody", A, ...O), !!(!d && l.length) && s("tfoot", A, ...l), d && s("tbody", A, ...a, ...O, ...l));
   }
   renderSection(e, o, M) {
-    return "outerContent" in e ? s(k, { key: e.key }, e.outerContent) : s("tr", { key: e.key, role: "presentation", className: Sp(e, this.props.liquid).join(" ") }, this.renderChunkTd(e, o, e.chunk, M));
+    return "outerContent" in e ? s(x, { key: e.key }, e.outerContent) : s("tr", { key: e.key, role: "presentation", className: Sp(e, this.props.liquid).join(" ") }, this.renderChunkTd(e, o, e.chunk, M));
   }
   renderChunkTd(e, o, M, b) {
     if ("outerContent" in M)
@@ -4908,7 +4908,7 @@ class At extends E {
       borderColor: z.borderColor,
       backgroundColor: z.backgroundColor
     }, elAttrs: pM(b, o), defaultGenerator: zO, timeText: p }), (r, c) => s(
-      k,
+      x,
       null,
       s(r, { elTag: "div", elClasses: ["fc-event-main"], elStyle: { color: c.textColor } }),
       !!c.isStartResizable && s("div", { className: "fc-event-resizer fc-event-resizer-start" }),
@@ -4927,7 +4927,7 @@ function zO(t) {
     s(
       "div",
       { className: "fc-event-title-container" },
-      s("div", { className: "fc-event-title fc-sticky" }, t.event.title || s(k, null, " "))
+      s("div", { className: "fc-event-title fc-sticky" }, t.event.title || s(x, null, " "))
     )
   );
 }
@@ -5130,7 +5130,7 @@ class gM extends E {
         view: b
       };
       return s(
-        k,
+        x,
         null,
         !!e.moreCnt && s(b0, { elTag: e.elTag || "a", elRef: this.handleLinkEl, elClasses: [
           ...e.elClasses || [],
@@ -5496,7 +5496,7 @@ function NO(t, e, o, M, b) {
 let bz = {};
 function TO(t) {
   let e = JSON.stringify(t), o = bz[e];
-  return o === void 0 && (o = P(t), bz[e] = o), o;
+  return o === void 0 && (o = H(t), bz[e] = o), o;
 }
 function BO(t, e) {
   switch (e.type) {
@@ -5719,40 +5719,40 @@ function zz(t, e, o, M, b, z) {
 }
 function VO(t, e, o, M, b, z) {
   let n = e.direction === "rtl", p = e.customButtons || {}, r = o.buttonText || {}, c = e.buttonText || {}, i = o.buttonHints || {}, a = e.buttonHints || {}, O = t ? t.split(" ") : [], l = [], d = !1;
-  return { widgets: O.map((A) => A.split(",").map((W) => {
-    if (W === "title")
-      return d = !0, { buttonName: W };
-    let h, L, T, x, C, G;
-    if (h = p[W])
-      T = (H) => {
-        h.click && h.click.call(H.target, H, H.target);
-      }, (x = M.getCustomButtonIconClass(h)) || (x = M.getIconClass(W, n)) || (C = h.text), G = h.hint || h.text;
-    else if (L = b[W]) {
-      l.push(W), T = () => {
-        z.changeView(W);
-      }, (C = L.buttonTextOverride) || (x = M.getIconClass(W, n)) || (C = L.buttonTextDefault);
-      let H = L.buttonTextOverride || L.buttonTextDefault;
-      G = He(
-        L.buttonTitleOverride || L.buttonTitleDefault || e.viewHint,
-        [H, W],
+  return { widgets: O.map((q) => q.split(",").map((u) => {
+    if (u === "title")
+      return d = !0, { buttonName: u };
+    let h, g, B, C, X, j;
+    if (h = p[u])
+      B = (I) => {
+        h.click && h.click.call(I.target, I, I.target);
+      }, (C = M.getCustomButtonIconClass(h)) || (C = M.getIconClass(u, n)) || (X = h.text), j = h.hint || h.text;
+    else if (g = b[u]) {
+      l.push(u), B = () => {
+        z.changeView(u);
+      }, (X = g.buttonTextOverride) || (C = M.getIconClass(u, n)) || (X = g.buttonTextDefault);
+      let I = g.buttonTextOverride || g.buttonTextDefault;
+      j = He(
+        g.buttonTitleOverride || g.buttonTitleDefault || e.viewHint,
+        [I, u],
         // view-name = buttonName
-        H
+        I
       );
-    } else if (z[W])
-      if (T = () => {
-        z[W]();
-      }, (C = r[W]) || (x = M.getIconClass(W, n)) || (C = c[W]), W === "prevYear" || W === "nextYear") {
-        let H = W === "prevYear" ? "prev" : "next";
-        G = He(i[H] || a[H], [
+    } else if (z[u])
+      if (B = () => {
+        z[u]();
+      }, (X = r[u]) || (C = M.getIconClass(u, n)) || (X = c[u]), u === "prevYear" || u === "nextYear") {
+        let I = u === "prevYear" ? "prev" : "next";
+        j = He(i[I] || a[I], [
           c.year || "year",
           "year"
-        ], c[W]);
+        ], c[u]);
       } else
-        G = (H) => He(i[W] || a[W], [
-          c[H] || H,
-          H
-        ], c[W]);
-    return { buttonName: W, buttonClick: T, buttonIcon: x, buttonText: C, buttonHint: G };
+        j = (I) => He(i[u] || a[u], [
+          c[I] || I,
+          I
+        ], c[u]);
+    return { buttonName: u, buttonClick: B, buttonIcon: C, buttonText: X, buttonHint: j };
   })), viewsWithButtons: l, hasTitle: d };
 }
 class QO {
@@ -5810,7 +5810,7 @@ const JO = a0({
   eventSourceDefs: [ZO]
 }), e3 = {
   method: String,
-  extraParams: f,
+  extraParams: W,
   startParam: String,
   endParam: String,
   timeZoneParam: String
@@ -5844,12 +5844,12 @@ function M3(t, e, o) {
   return z = t.startParam, z == null && (z = b.startParam), n = t.endParam, n == null && (n = b.endParam), p = t.timeZoneParam, p == null && (p = b.timeZoneParam), typeof t.extraParams == "function" ? r = t.extraParams() : r = t.extraParams || {}, Object.assign(c, r), c[z] = M.formatIso(e.start), c[n] = M.formatIso(e.end), M.timeZone !== "local" && (c[p] = M.timeZone), c;
 }
 const b3 = {
-  daysOfWeek: f,
-  startTime: P,
-  endTime: P,
-  duration: P,
-  startRecur: f,
-  endRecur: f
+  daysOfWeek: W,
+  startTime: H,
+  endTime: H,
+  duration: H,
+  startRecur: W,
+  endRecur: W
 };
 let z3 = {
   parse(t, e) {
@@ -6077,26 +6077,26 @@ class d3 {
     this.data && this.data.dateProfileGenerator !== r.dateProfileGenerator && (a = r.dateProfileGenerator.build(i)), i = SO(i, e), a = CO(a, e, i, r.dateProfileGenerator), (e.type === "PREV" || // TODO: move this logic into DateProfileGenerator
     e.type === "NEXT" || // "
     !o1(a.currentRange, i)) && (i = a.currentRange.start);
-    let O = XO(M.eventSources, e, a, c), l = ns(M.eventStore, e, O, a, c), u = kp(O) && !r.options.progressiveEventRendering && M.renderableEventStore || l, { eventUiSingleBase: A, selectionConfig: W } = this.buildViewUiProps(c), h = this.buildEventUiBySource(O), L = this.buildEventUiBases(u.defs, A, h), T = {
+    let O = XO(M.eventSources, e, a, c), l = ns(M.eventStore, e, O, a, c), A = kp(O) && !r.options.progressiveEventRendering && M.renderableEventStore || l, { eventUiSingleBase: q, selectionConfig: u } = this.buildViewUiProps(c), h = this.buildEventUiBySource(O), g = this.buildEventUiBases(A.defs, q, h), B = {
       dynamicOptionOverrides: z,
       currentViewType: p,
       currentDate: i,
       dateProfile: a,
       eventSources: O,
       eventStore: l,
-      renderableEventStore: u,
-      selectionConfig: W,
-      eventUiBases: L,
+      renderableEventStore: A,
+      selectionConfig: u,
+      eventUiBases: g,
       businessHours: this.parseContextBusinessHours(c),
       dateSelection: UO(M.dateSelection, e),
       eventSelection: jO(M.eventSelection, e),
       eventDrag: FO(M.eventDrag, e),
       eventResize: GO(M.eventResize, e)
-    }, x = Object.assign(Object.assign({}, c), T);
-    for (let H of n.pluginHooks.reducers)
-      Object.assign(T, H(M, e, x));
-    let C = $t(M, c), G = $t(T, c);
-    !C && G ? b.trigger("loading", !0) : C && !G && b.trigger("loading", !1), this.state = T, o.onAction && o.onAction(e);
+    }, C = Object.assign(Object.assign({}, c), B);
+    for (let I of n.pluginHooks.reducers)
+      Object.assign(B, I(M, e, C));
+    let X = $t(M, c), j = $t(B, c);
+    !X && j ? b.trigger("loading", !0) : X && !j && b.trigger("loading", !1), this.state = B, o.onAction && o.onAction(e);
   }
   updateData() {
     let { props: e, state: o } = this, M = this.data, b = this.computeOptionsData(e.optionOverrides, o.dynamicOptionOverrides, e.calendarApi), z = this.computeCurrentViewData(o.currentViewType, b, e.optionOverrides, o.dynamicOptionOverrides), n = this.data = Object.assign(Object.assign(Object.assign({ nowManager: this.nowManager, viewTitle: this.buildTitle(o.dateProfile, z.options, b.dateEnv), calendarApi: e.calendarApi, dispatch: this.dispatch, emitter: this.emitter, getCurrentData: this.getCurrentData }, b), z), o), p = b.pluginHooks.optionChangeHandlers, r = M && M.calendarOptions, c = b.calendarOptions;
@@ -6135,10 +6135,10 @@ class d3 {
       p,
       e,
       o
-    ]), O = {}, l = this.currentCalendarOptionsInput, d = this.currentCalendarOptionsRefined, u = !1;
-    for (let A in a)
-      this.optionsForRefining.indexOf(A) === -1 && (a[A] === l[A] || j1[A] && A in l && j1[A](l[A], a[A])) ? O[A] = d[A] : c[A] ? (O[A] = c[A](a[A]), u = !0) : i[A] = l[A];
-    return u && (this.currentCalendarOptionsInput = a, this.currentCalendarOptionsRefined = O, this.stableOptionOverrides = e, this.stableDynamicOptionOverrides = o), this.optionsForHandling.push(...this.optionsForRefining), this.optionsForRefining = [], {
+    ]), O = {}, l = this.currentCalendarOptionsInput, d = this.currentCalendarOptionsRefined, A = !1;
+    for (let q in a)
+      this.optionsForRefining.indexOf(q) === -1 && (a[q] === l[q] || j1[q] && q in l && j1[q](l[q], a[q])) ? O[q] = d[q] : c[q] ? (O[q] = c[q](a[q]), A = !0) : i[q] = l[q];
+    return A && (this.currentCalendarOptionsInput = a, this.currentCalendarOptionsRefined = O, this.stableOptionOverrides = e, this.stableDynamicOptionOverrides = o), this.optionsForHandling.push(...this.optionsForRefining), this.optionsForRefining = [], {
       rawOptions: this.currentCalendarOptionsInput,
       refinedOptions: this.currentCalendarOptionsRefined,
       pluginHooks: r,
@@ -6392,7 +6392,7 @@ class v3 extends ve {
 }
 class N3 extends oe {
   constructor() {
-    super(...arguments), this.buildViewContext = y(xa), this.buildViewPropTransformers = y(B3), this.buildToolbarProps = y(T3), this.headerRef = j(), this.footerRef = j(), this.interactionsStore = {}, this.state = {
+    super(...arguments), this.buildViewContext = y(xa), this.buildViewPropTransformers = y(B3), this.buildToolbarProps = y(T3), this.headerRef = F(), this.footerRef = F(), this.interactionsStore = {}, this.state = {
       viewLabelId: A1()
     }, this.registerInteractiveComponent = (e, o) => {
       let M = Cs(e, o), n = [
@@ -6428,7 +6428,7 @@ class N3 extends oe {
       s(H0, { unit: "day" }, (c) => {
         let i = this.buildToolbarProps(e.viewSpec, e.dateProfile, e.dateProfileGenerator, e.currentDate, c, e.viewTitle);
         return s(
-          k,
+          x,
           null,
           o.header && s(cz, Object.assign({ ref: this.headerRef, extraClassName: "fc-header-toolbar", model: o.header, titleId: r }, i)),
           s(
@@ -6462,7 +6462,7 @@ class N3 extends oe {
   }
   buildAppendContent() {
     let { props: e } = this, o = e.pluginHooks.viewContainerAppends.map((M) => M(e));
-    return s(k, {}, ...o);
+    return s(x, {}, ...o);
   }
   renderView(e) {
     let { pluginHooks: o } = e, { viewSpec: M } = e, b = {
@@ -8911,21 +8911,21 @@ class qt {
       let p = M[n].component, r = b[n];
       if (r && // wasn't destroyed mid-drag
       r.isWithinClipping(e, o)) {
-        let c = r.computeLeft(), i = r.computeTop(), a = e - c, O = o - i, { origRect: l } = r, d = l.right - l.left, u = l.bottom - l.top;
+        let c = r.computeLeft(), i = r.computeTop(), a = e - c, O = o - i, { origRect: l } = r, d = l.right - l.left, A = l.bottom - l.top;
         if (
           // must be within the element's bounds
-          a >= 0 && a < d && O >= 0 && O < u
+          a >= 0 && a < d && O >= 0 && O < A
         ) {
-          let A = p.queryHit(a, O, d, u);
-          A && // make sure the hit is within activeRange, meaning it's not a dead cell
-          ct(A.dateProfile.activeRange, A.dateSpan.range) && // Ensure the component we are querying for the hit is accessibly my the pointer
+          let q = p.queryHit(a, O, d, A);
+          q && // make sure the hit is within activeRange, meaning it's not a dead cell
+          ct(q.dateProfile.activeRange, q.dateSpan.range) && // Ensure the component we are querying for the hit is accessibly my the pointer
           // Prevents obscured calendars (ex: under a modal dialog) from accepting hit
           // https://github.com/fullcalendar/fullcalendar/issues/5026
           (this.disablePointCheck || r.el.contains(r.el.getRootNode().elementFromPoint(
             // add-back origins to get coordinate relative to top-left of window viewport
             a + c - window.scrollX,
             O + i - window.scrollY
-          ))) && (!z || A.layer > z.layer) && (A.componentId = n, A.context = p.context, A.rect.left += c, A.rect.right += c, A.rect.top += i, A.rect.bottom += i, z = A);
+          ))) && (!z || q.layer > z.layer) && (q.componentId = n, q.context = p.context, q.rect.left += c, q.rect.right += c, q.rect.top += i, q.rect.bottom += i, z = q);
         }
       }
     }
@@ -9022,11 +9022,11 @@ class c2 extends ve {
     super(e), this.subjectEl = null, this.subjectSeg = null, this.isDragging = !1, this.eventRange = null, this.relevantEvents = null, this.receivingContext = null, this.validMutation = null, this.mutatedRelevantEvents = null, this.handlePointerDown = (n) => {
       let p = n.origEvent.target, { component: r, dragging: c } = this, { mirror: i } = c, { options: a } = r.context, O = r.context;
       this.subjectEl = n.subjectEl;
-      let l = this.subjectSeg = Re(n.subjectEl), u = (this.eventRange = l.eventRange).instance.instanceId;
-      this.relevantEvents = oM(O.getCurrentData().eventStore, u), c.minDistance = n.isTouch ? 0 : a.eventDragMinDistance, c.delay = // only do a touch delay if touch and this event hasn't been selected yet
-      n.isTouch && u !== r.props.eventSelection ? fd(r) : null, a.fixedMirrorParent ? i.parentNode = a.fixedMirrorParent : i.parentNode = q0(p, ".fc"), i.revertDuration = a.dragRevertDuration;
-      let A = r.isValidSegDownEl(p) && !q0(p, ".fc-event-resizer");
-      c.setIgnoreMove(!A), this.isDragging = A && n.subjectEl.classList.contains("fc-event-draggable");
+      let l = this.subjectSeg = Re(n.subjectEl), A = (this.eventRange = l.eventRange).instance.instanceId;
+      this.relevantEvents = oM(O.getCurrentData().eventStore, A), c.minDistance = n.isTouch ? 0 : a.eventDragMinDistance, c.delay = // only do a touch delay if touch and this event hasn't been selected yet
+      n.isTouch && A !== r.props.eventSelection ? fd(r) : null, a.fixedMirrorParent ? i.parentNode = a.fixedMirrorParent : i.parentNode = q0(p, ".fc"), i.revertDuration = a.dragRevertDuration;
+      let q = r.isValidSegDownEl(p) && !q0(p, ".fc-event-resizer");
+      c.setIgnoreMove(!q), this.isDragging = q && n.subjectEl.classList.contains("fc-event-draggable");
     }, this.handleDragStart = (n) => {
       let p = this.component.context, r = this.eventRange, c = r.instance.instanceId;
       n.isTouch ? c !== this.component.props.eventSelection && p.dispatch({ type: "SELECT_EVENT", eventInstanceId: c }) : p.dispatch({ type: "UNSELECT_EVENT" }), this.isDragging && (p.calendarApi.unselect(n), p.emitter.trigger("eventDragStart", {
@@ -9038,23 +9038,23 @@ class c2 extends ve {
     }, this.handleHitUpdate = (n, p) => {
       if (!this.isDragging)
         return;
-      let r = this.relevantEvents, c = this.hitDragging.initialHit, i = this.component.context, a = null, O = null, l = null, d = !1, u = {
+      let r = this.relevantEvents, c = this.hitDragging.initialHit, i = this.component.context, a = null, O = null, l = null, d = !1, A = {
         affectedEvents: r,
         mutatedEvents: w0(),
         isEvent: !0
       };
       if (n) {
         a = n.context;
-        let A = a.options;
-        i === a || A.editable && A.droppable ? (O = qd(c, n, this.eventRange.instance.range.start, a.getCurrentData().pluginHooks.eventDragMutationMassagers), O && (l = zM(r, a.getCurrentData().eventUiBases, O, a), u.mutatedEvents = l, fp(u, n.dateProfile, a) || (d = !0, O = null, l = null, u.mutatedEvents = w0()))) : a = null;
+        let q = a.options;
+        i === a || q.editable && q.droppable ? (O = qd(c, n, this.eventRange.instance.range.start, a.getCurrentData().pluginHooks.eventDragMutationMassagers), O && (l = zM(r, a.getCurrentData().eventUiBases, O, a), A.mutatedEvents = l, fp(A, n.dateProfile, a) || (d = !0, O = null, l = null, A.mutatedEvents = w0()))) : a = null;
       }
-      this.displayDrag(a, u), d ? Go() : Yo(), p || (i === a && // TODO: write test for this
+      this.displayDrag(a, A), d ? Go() : Yo(), p || (i === a && // TODO: write test for this
       ft(c, n) && (O = null), this.dragging.setMirrorNeedsRevert(!O), this.dragging.setMirrorIsVisible(!n || !this.subjectEl.getRootNode().querySelector(".fc-event-mirror")), this.receivingContext = a, this.validMutation = O, this.mutatedRelevantEvents = l);
     }, this.handlePointerUp = () => {
       this.isDragging || this.cleanup();
     }, this.handleDragEnd = (n) => {
       if (this.isDragging) {
-        let p = this.component.context, r = p.viewApi, { receivingContext: c, validMutation: i } = this, a = this.eventRange.def, O = this.eventRange.instance, l = new M0(p, a, O), d = this.relevantEvents, u = this.mutatedRelevantEvents, { finalHit: A } = this.hitDragging;
+        let p = this.component.context, r = p.viewApi, { receivingContext: c, validMutation: i } = this, a = this.eventRange.def, O = this.eventRange.instance, l = new M0(p, a, O), d = this.relevantEvents, A = this.mutatedRelevantEvents, { finalHit: q } = this.hitDragging;
         if (this.clearDrag(), p.emitter.trigger("eventDragStop", {
           el: this.subjectEl,
           event: l,
@@ -9062,15 +9062,15 @@ class c2 extends ve {
           view: r
         }), i) {
           if (c === p) {
-            let W = new M0(p, u.defs[a.defId], O ? u.instances[O.instanceId] : null);
+            let u = new M0(p, A.defs[a.defId], O ? A.instances[O.instanceId] : null);
             p.dispatch({
               type: "MERGE_EVENTS",
-              eventStore: u
+              eventStore: A
             });
             let h = {
               oldEvent: l,
-              event: W,
-              relatedEvents: Q1(u, p, O),
+              event: u,
+              relatedEvents: Q1(A, p, O),
               revert() {
                 p.dispatch({
                   type: "MERGE_EVENTS",
@@ -9078,12 +9078,12 @@ class c2 extends ve {
                   // the pre-change data
                 });
               }
-            }, L = {};
-            for (let T of p.getCurrentData().pluginHooks.eventDropTransformers)
-              Object.assign(L, T(i, p));
-            p.emitter.trigger("eventDrop", Object.assign(Object.assign(Object.assign({}, h), L), { el: n.subjectEl, delta: i.datesDelta, jsEvent: n.origEvent, view: r })), p.emitter.trigger("eventChange", h);
+            }, g = {};
+            for (let B of p.getCurrentData().pluginHooks.eventDropTransformers)
+              Object.assign(g, B(i, p));
+            p.emitter.trigger("eventDrop", Object.assign(Object.assign(Object.assign({}, h), g), { el: n.subjectEl, delta: i.datesDelta, jsEvent: n.origEvent, view: r })), p.emitter.trigger("eventChange", h);
           } else if (c) {
-            let W = {
+            let u = {
               event: l,
               relatedEvents: Q1(d, p, O),
               revert() {
@@ -9093,29 +9093,29 @@ class c2 extends ve {
                 });
               }
             };
-            p.emitter.trigger("eventLeave", Object.assign(Object.assign({}, W), { draggedEl: n.subjectEl, view: r })), p.dispatch({
+            p.emitter.trigger("eventLeave", Object.assign(Object.assign({}, u), { draggedEl: n.subjectEl, view: r })), p.dispatch({
               type: "REMOVE_EVENTS",
               eventStore: d
-            }), p.emitter.trigger("eventRemove", W);
-            let h = u.defs[a.defId], L = u.instances[O.instanceId], T = new M0(c, h, L);
+            }), p.emitter.trigger("eventRemove", u);
+            let h = A.defs[a.defId], g = A.instances[O.instanceId], B = new M0(c, h, g);
             c.dispatch({
               type: "MERGE_EVENTS",
-              eventStore: u
+              eventStore: A
             });
-            let x = {
-              event: T,
-              relatedEvents: Q1(u, c, L),
+            let C = {
+              event: B,
+              relatedEvents: Q1(A, c, g),
               revert() {
                 c.dispatch({
                   type: "REMOVE_EVENTS",
-                  eventStore: u
+                  eventStore: A
                 });
               }
             };
-            c.emitter.trigger("eventAdd", x), n.isTouch && c.dispatch({
+            c.emitter.trigger("eventAdd", C), n.isTouch && c.dispatch({
               type: "SELECT_EVENT",
               eventInstanceId: O.instanceId
-            }), c.emitter.trigger("drop", Object.assign(Object.assign({}, Gp(A.dateSpan, c)), { draggedEl: n.subjectEl, jsEvent: n.origEvent, view: A.context.viewApi })), c.emitter.trigger("eventReceive", Object.assign(Object.assign({}, x), { draggedEl: n.subjectEl, view: A.context.viewApi }));
+            }), c.emitter.trigger("drop", Object.assign(Object.assign({}, Gp(q.dateSpan, c)), { draggedEl: n.subjectEl, jsEvent: n.origEvent, view: q.context.viewApi })), c.emitter.trigger("eventReceive", Object.assign(Object.assign({}, C), { draggedEl: n.subjectEl, view: q.context.viewApi }));
           }
         } else
           p.emitter.trigger("_noEventDrop");
@@ -9184,14 +9184,14 @@ class Wd extends ve {
         view: n.viewApi
       });
     }, this.handleHitUpdate = (z, n, p) => {
-      let { context: r } = this.component, c = this.relevantEvents, i = this.hitDragging.initialHit, a = this.eventRange.instance, O = null, l = null, d = !1, u = {
+      let { context: r } = this.component, c = this.relevantEvents, i = this.hitDragging.initialHit, a = this.eventRange.instance, O = null, l = null, d = !1, A = {
         affectedEvents: c,
         mutatedEvents: w0(),
         isEvent: !0
       };
-      z && (z.componentId === i.componentId && this.isHitComboAllowed && !this.isHitComboAllowed(i, z) || (O = hd(i, z, p.subjectEl.classList.contains("fc-event-resizer-start"), a.range))), O && (l = zM(c, r.getCurrentData().eventUiBases, O, r), u.mutatedEvents = l, fp(u, z.dateProfile, r) || (d = !0, O = null, l = null, u.mutatedEvents = null)), l ? r.dispatch({
+      z && (z.componentId === i.componentId && this.isHitComboAllowed && !this.isHitComboAllowed(i, z) || (O = hd(i, z, p.subjectEl.classList.contains("fc-event-resizer-start"), a.range))), O && (l = zM(c, r.getCurrentData().eventUiBases, O, r), A.mutatedEvents = l, fp(A, z.dateProfile, r) || (d = !0, O = null, l = null, A.mutatedEvents = null)), l ? r.dispatch({
         type: "SET_EVENT_RESIZE",
-        state: u
+        state: A
       }) : r.dispatch({ type: "UNSET_EVENT_RESIZE" }), d ? Go() : Yo(), n || (O && ft(i, z) && (O = null), this.validMutation = O, this.mutatedRelevantEvents = l);
     }, this.handleDragEnd = (z) => {
       let { context: n } = this.component, p = this.eventRange.def, r = this.eventRange.instance, c = new M0(n, p, r), i = this.relevantEvents, a = this.mutatedRelevantEvents;
@@ -9218,7 +9218,7 @@ class Wd extends ve {
             });
           }
         };
-        n.emitter.trigger("eventResize", Object.assign(Object.assign({}, l), { el: this.draggingSegEl, startDelta: this.validMutation.startDelta || P(0), endDelta: this.validMutation.endDelta || P(0), jsEvent: z.origEvent, view: n.viewApi })), n.emitter.trigger("eventChange", l);
+        n.emitter.trigger("eventResize", Object.assign(Object.assign({}, l), { el: this.draggingSegEl, startDelta: this.validMutation.startDelta || H(0), endDelta: this.validMutation.endDelta || H(0), jsEvent: z.origEvent, view: n.viewApi })), n.emitter.trigger("eventChange", l);
       } else
         n.emitter.trigger("_noEventResize");
       this.draggingSeg = null, this.relevantEvents = null, this.validMutation = null;
@@ -9272,18 +9272,18 @@ class Rd {
   }
 }
 const md = {
-  fixedMirrorParent: f
+  fixedMirrorParent: W
 }, gd = {
-  dateClick: f,
-  eventDragStart: f,
-  eventDragStop: f,
-  eventDrop: f,
-  eventResizeStart: f,
-  eventResizeStop: f,
-  eventResize: f,
-  drop: f,
-  eventReceive: f,
-  eventLeave: f
+  dateClick: W,
+  eventDragStart: W,
+  eventDragStop: W,
+  eventDrop: W,
+  eventResizeStart: W,
+  eventResizeStop: W,
+  eventResize: W,
+  drop: W,
+  eventReceive: W,
+  eventLeave: W
 };
 P0.dataAttrPrefix = "";
 var Ld = a0({
@@ -9296,7 +9296,7 @@ var Ld = a0({
 });
 class Yp extends W0 {
   constructor() {
-    super(...arguments), this.headerElRef = j();
+    super(...arguments), this.headerElRef = F();
   }
   renderSimpleLayout(e, o) {
     let { props: M, context: b } = this, z = [], n = ge(b.options);
@@ -9416,11 +9416,11 @@ class $p extends E {
 }
 function yd(t) {
   return s(
-    k,
+    x,
     null,
     s("div", { className: "fc-daygrid-event-dot", style: { borderColor: t.borderColor || t.backgroundColor } }),
     t.timeText && s("div", { className: "fc-event-time" }, t.timeText),
-    s("div", { className: "fc-event-title" }, t.event.title || s(k, null, " "))
+    s("div", { className: "fc-event-title" }, t.event.title || s(x, null, " "))
   );
 }
 class vd extends E {
@@ -9431,7 +9431,7 @@ class vd extends E {
     let { props: e } = this, { allSegs: o, invisibleSegs: M } = this.compileSegs(e.singlePlacements);
     return s(gM, { elClasses: ["fc-daygrid-more-link"], dateProfile: e.dateProfile, todayRange: e.todayRange, allDayDate: e.allDayDate, moreCnt: e.moreCnt, allSegs: o, hiddenSegs: M, alignmentElRef: e.alignmentElRef, alignGridTop: e.alignGridTop, extraDateSpan: e.extraDateSpan, popoverContent: () => {
       let b = (e.eventDrag ? e.eventDrag.affectedInstances : null) || (e.eventResize ? e.eventResize.affectedInstances : null) || {};
-      return s(k, null, o.map((z) => {
+      return s(x, null, o.map((z) => {
         let n = z.eventRange.instance.instanceId;
         return s("div", { className: "fc-daygrid-event-harness", key: n, style: {
           visibility: b[n] ? "hidden" : ""
@@ -9449,7 +9449,7 @@ function Nd(t) {
 const Td = Z({ week: "narrow" });
 class Bd extends W0 {
   constructor() {
-    super(...arguments), this.rootElRef = j(), this.state = {
+    super(...arguments), this.rootElRef = F(), this.state = {
       dayNumberId: A1()
     }, this.handleRootEl = (e) => {
       D0(this.rootElRef, e), D0(this.props.elRef, e);
@@ -9495,7 +9495,7 @@ class Bd extends W0 {
   }
 }
 function Sd(t) {
-  return t.dayNumberText || s(k, null, " ");
+  return t.dayNumberText || s(x, null, " ");
 }
 function Ed(t, e, o) {
   const { start: M, end: b } = e, z = W1(b, -1), n = o.getYear(M), p = o.getMonth(M), r = o.getYear(z), c = o.getMonth(z);
@@ -9510,63 +9510,63 @@ function Jp(t) {
   return Zp(t) + ":" + t.lastCol;
 }
 function wd(t, e, o, M, b, z, n) {
-  let p = new Xd((W) => {
-    let h = t[W.index].eventRange.instance.instanceId + ":" + W.span.start + ":" + (W.span.end - 1);
+  let p = new Xd((u) => {
+    let h = t[u.index].eventRange.instance.instanceId + ":" + u.span.start + ":" + (u.span.end - 1);
     return b[h] || 1;
   });
   p.allowReslicing = !0, p.strictOrder = M, e === !0 || o === !0 ? (p.maxCoord = z, p.hiddenConsumes = !0) : typeof e == "number" ? p.maxStackCnt = e : typeof o == "number" && (p.maxStackCnt = o, p.hiddenConsumes = !0);
   let r = [], c = [];
-  for (let W = 0; W < t.length; W += 1) {
-    let h = t[W], L = Jp(h);
-    b[L] != null ? r.push({
-      index: W,
+  for (let u = 0; u < t.length; u += 1) {
+    let h = t[u], g = Jp(h);
+    b[g] != null ? r.push({
+      index: u,
       span: {
         start: h.firstCol,
         end: h.lastCol + 1
       }
     }) : c.push(h);
   }
-  let i = p.addSegs(r), a = p.toRects(), { singleColPlacements: O, multiColPlacements: l, leftoverMargins: d } = Cd(a, t, n), u = [], A = [];
-  for (let W of c) {
-    l[W.firstCol].push({
-      seg: W,
+  let i = p.addSegs(r), a = p.toRects(), { singleColPlacements: O, multiColPlacements: l, leftoverMargins: d } = Cd(a, t, n), A = [], q = [];
+  for (let u of c) {
+    l[u.firstCol].push({
+      seg: u,
       isVisible: !1,
       isAbsolute: !0,
       absoluteTop: 0,
       marginTop: 0
     });
-    for (let h = W.firstCol; h <= W.lastCol; h += 1)
+    for (let h = u.firstCol; h <= u.lastCol; h += 1)
       O[h].push({
-        seg: Ae(W, h, h + 1, n),
+        seg: Ae(u, h, h + 1, n),
         isVisible: !1,
         isAbsolute: !1,
         absoluteTop: 0,
         marginTop: 0
       });
   }
-  for (let W = 0; W < n.length; W += 1)
-    u.push(0);
-  for (let W of i) {
-    let h = t[W.index], L = W.span;
-    l[L.start].push({
-      seg: Ae(h, L.start, L.end, n),
+  for (let u = 0; u < n.length; u += 1)
+    A.push(0);
+  for (let u of i) {
+    let h = t[u.index], g = u.span;
+    l[g.start].push({
+      seg: Ae(h, g.start, g.end, n),
       isVisible: !1,
       isAbsolute: !0,
       absoluteTop: 0,
       marginTop: 0
     });
-    for (let T = L.start; T < L.end; T += 1)
-      u[T] += 1, O[T].push({
-        seg: Ae(h, T, T + 1, n),
+    for (let B = g.start; B < g.end; B += 1)
+      A[B] += 1, O[B].push({
+        seg: Ae(h, B, B + 1, n),
         isVisible: !1,
         isAbsolute: !1,
         absoluteTop: 0,
         marginTop: 0
       });
   }
-  for (let W = 0; W < n.length; W += 1)
-    A.push(d[W]);
-  return { singleColPlacements: O, multiColPlacements: l, moreCnts: u, moreMarginTops: A };
+  for (let u = 0; u < n.length; u += 1)
+    q.push(d[u]);
+  return { singleColPlacements: O, multiColPlacements: l, moreCnts: A, moreMarginTops: q };
 }
 function Cd(t, e, o) {
   let M = Dd(t, o.length), b = [], z = [], n = [];
@@ -9585,14 +9585,14 @@ function Cd(t, e, o) {
     let O = [];
     i = 0, a = 0;
     for (let l of r) {
-      let d = e[l.index], u = l.span.end - l.span.start > 1, A = l.span.start === p;
-      a += l.levelCoord - i, i = l.levelCoord + l.thickness, u ? (a += l.thickness, A && O.push({
+      let d = e[l.index], A = l.span.end - l.span.start > 1, q = l.span.start === p;
+      a += l.levelCoord - i, i = l.levelCoord + l.thickness, A ? (a += l.thickness, q && O.push({
         seg: Ae(d, l.span.start, l.span.end, o),
         isVisible: !0,
         isAbsolute: !0,
         absoluteTop: l.levelCoord,
         marginTop: 0
-      })) : A && (O.push({
+      })) : q && (O.push({
         seg: Ae(d, l.span.start, l.span.end, o),
         isVisible: !0,
         isAbsolute: !1,
@@ -9654,7 +9654,7 @@ class Xd extends OM {
 }
 class er extends W0 {
   constructor() {
-    super(...arguments), this.cellElRefs = new h0(), this.frameElRefs = new h0(), this.fgElRefs = new h0(), this.segHarnessRefs = new h0(), this.rootElRef = j(), this.state = {
+    super(...arguments), this.cellElRefs = new h0(), this.frameElRefs = new h0(), this.fgElRefs = new h0(), this.segHarnessRefs = new h0(), this.rootElRef = F(), this.state = {
       framePositions: null,
       maxContentHeight: null,
       segHeights: {}
@@ -9671,24 +9671,24 @@ class er extends W0 {
       "tr",
       { ref: this.rootElRef, role: "row" },
       e.renderIntro && e.renderIntro(),
-      e.cells.map((u, A) => {
-        let W = this.renderFgSegs(A, e.forPrint ? i[A] : a[A], e.todayRange, d), h = this.renderFgSegs(A, kd(c[A], a), e.todayRange, {}, !!e.eventDrag, !!e.eventResize, !1);
-        return s(Bd, { key: u.key, elRef: this.cellElRefs.createRef(u.key), innerElRef: this.frameElRefs.createRef(u.key), dateProfile: e.dateProfile, date: u.date, showDayNumber: e.showDayNumbers, showWeekNumber: e.showWeekNumbers && A === 0, forceDayTop: e.showWeekNumbers, todayRange: e.todayRange, eventSelection: e.eventSelection, eventDrag: e.eventDrag, eventResize: e.eventResize, extraRenderProps: u.extraRenderProps, extraDataAttrs: u.extraDataAttrs, extraClassNames: u.extraClassNames, extraDateSpan: u.extraDateSpan, moreCnt: O[A], moreMarginTop: l[A], singlePlacements: i[A], fgContentElRef: this.fgElRefs.createRef(u.key), fgContent: (
+      e.cells.map((A, q) => {
+        let u = this.renderFgSegs(q, e.forPrint ? i[q] : a[q], e.todayRange, d), h = this.renderFgSegs(q, kd(c[q], a), e.todayRange, {}, !!e.eventDrag, !!e.eventResize, !1);
+        return s(Bd, { key: A.key, elRef: this.cellElRefs.createRef(A.key), innerElRef: this.frameElRefs.createRef(A.key), dateProfile: e.dateProfile, date: A.date, showDayNumber: e.showDayNumbers, showWeekNumber: e.showWeekNumbers && q === 0, forceDayTop: e.showWeekNumbers, todayRange: e.todayRange, eventSelection: e.eventSelection, eventDrag: e.eventDrag, eventResize: e.eventResize, extraRenderProps: A.extraRenderProps, extraDataAttrs: A.extraDataAttrs, extraClassNames: A.extraClassNames, extraDateSpan: A.extraDateSpan, moreCnt: O[q], moreMarginTop: l[q], singlePlacements: i[q], fgContentElRef: this.fgElRefs.createRef(A.key), fgContent: (
           // Fragment scopes the keys
           s(
-            k,
+            x,
             null,
-            s(k, null, W),
-            s(k, null, h)
+            s(x, null, u),
+            s(x, null, h)
           )
         ), bgContent: (
           // Fragment scopes the keys
           s(
-            k,
+            x,
             null,
-            this.renderFillSegs(r[A], "highlight"),
-            this.renderFillSegs(n[A], "non-business"),
-            this.renderFillSegs(p[A], "bg-event")
+            this.renderFillSegs(r[q], "highlight"),
+            this.renderFillSegs(n[q], "non-business"),
+            this.renderFillSegs(p[q], "bg-event")
           )
         ), minHeight: e.cellMinHeight });
       })
@@ -9716,14 +9716,14 @@ class er extends W0 {
     let { context: r } = this, { eventSelection: c } = this.props, { framePositions: i } = this.state, a = this.props.cells.length === 1, O = z || n || p, l = [];
     if (i)
       for (let d of o) {
-        let { seg: u } = d, { instanceId: A } = u.eventRange.instance, W = d.isVisible && !b[A], h = d.isAbsolute, L = "", T = "";
-        h && (r.isRtl ? (T = 0, L = i.lefts[u.lastCol] - i.lefts[u.firstCol]) : (L = 0, T = i.rights[u.firstCol] - i.rights[u.lastCol])), l.push(s("div", { className: "fc-daygrid-event-harness" + (h ? " fc-daygrid-event-harness-abs" : ""), key: Zp(u), ref: O ? null : this.segHarnessRefs.createRef(Jp(u)), style: {
-          visibility: W ? "" : "hidden",
+        let { seg: A } = d, { instanceId: q } = A.eventRange.instance, u = d.isVisible && !b[q], h = d.isAbsolute, g = "", B = "";
+        h && (r.isRtl ? (B = 0, g = i.lefts[A.lastCol] - i.lefts[A.firstCol]) : (g = 0, B = i.rights[A.firstCol] - i.rights[A.lastCol])), l.push(s("div", { className: "fc-daygrid-event-harness" + (h ? " fc-daygrid-event-harness-abs" : ""), key: Zp(A), ref: O ? null : this.segHarnessRefs.createRef(Jp(A)), style: {
+          visibility: u ? "" : "hidden",
           marginTop: h ? "" : d.marginTop,
           top: h ? d.absoluteTop : "",
-          left: L,
-          right: T
-        } }, Qp(u) ? s($p, Object.assign({ seg: u, isDragging: z, isSelected: A === c, defaultDisplayEventEnd: a }, I0(u, M))) : s(Kp, Object.assign({ seg: u, isDragging: z, isResizing: n, isDateSelecting: p, isSelected: A === c, defaultDisplayEventEnd: a }, I0(u, M)))));
+          left: g,
+          right: B
+        } }, Qp(A) ? s($p, Object.assign({ seg: A, isDragging: z, isSelected: q === c, defaultDisplayEventEnd: a }, I0(A, M))) : s(Kp, Object.assign({ seg: A, isDragging: z, isResizing: n, isDateSelecting: p, isSelected: q === c, defaultDisplayEventEnd: a }, I0(A, M)))));
       }
     return l;
   }
@@ -9740,7 +9740,7 @@ class er extends W0 {
         };
         n.push(s("div", { key: nM(p.eventRange), className: "fc-daygrid-bg-harness", style: r }, o === "bg-event" ? s(RM, Object.assign({ seg: p }, I0(p, b))) : mM(o)));
       }
-    return s(k, {}, ...n);
+    return s(x, {}, ...n);
   }
   updateSizing(e) {
     let { props: o, state: M, frameElRefs: b } = this;
@@ -9821,7 +9821,7 @@ class tr extends W0 {
   }
   render() {
     let { props: e, context: o } = this, M = e.cells.length, b = this.splitBusinessHourSegs(e.businessHourSegs, M), z = this.splitBgEventSegs(e.bgEventSegs, M), n = this.splitFgEventSegs(e.fgEventSegs, M), p = this.splitDateSelectionSegs(e.dateSelectionSegs, M), r = this.splitEventDrag(e.eventDrag, M), c = this.splitEventResize(e.eventResize, M), i = M >= 7 && e.clientWidth ? e.clientWidth / o.options.aspectRatio / 6 : null;
-    return s(H0, { unit: "day" }, (a, O) => s(k, null, e.cells.map((l, d) => s(er, {
+    return s(H0, { unit: "day" }, (a, O) => s(x, null, e.cells.map((l, d) => s(er, {
       ref: this.rowRefs.createRef(d),
       key: l.length ? l[0].date.toISOString() : d,
       showDayNumbers: M > 1,
@@ -9916,7 +9916,7 @@ function Id(t) {
 }
 class or extends W0 {
   constructor() {
-    super(...arguments), this.elRef = j(), this.needsScrollReset = !1;
+    super(...arguments), this.elRef = F(), this.needsScrollReset = !1;
   }
   render() {
     let { props: e } = this, { dayMaxEventRows: o, dayMaxEvents: M, expandRows: b } = e, z = M === !0 || o === !0;
@@ -9985,7 +9985,7 @@ class yM extends AM {
 }
 class Mr extends W0 {
   constructor() {
-    super(...arguments), this.slicer = new yM(), this.tableRef = j();
+    super(...arguments), this.slicer = new yM(), this.tableRef = F();
   }
   render() {
     let { props: e, context: o } = this;
@@ -9994,7 +9994,7 @@ class Mr extends W0 {
 }
 class Hd extends Yp {
   constructor() {
-    super(...arguments), this.buildDayTableModel = y(vM), this.headerRef = j(), this.tableRef = j();
+    super(...arguments), this.buildDayTableModel = y(vM), this.headerRef = F(), this.tableRef = F();
   }
   render() {
     let { options: e, dateProfileGenerator: o } = this.context, { props: M } = this, b = this.buildDayTableModel(M.dateProfile, o), z = e.dayHeaders && s(dM, { ref: this.headerRef, dateProfile: M.dateProfile, dates: b.headerDates, datesRepDistinctDays: b.rowCnt === 1 }), n = (p) => s(Mr, { ref: this.tableRef, dateProfile: M.dateProfile, dayTableModel: b, businessHours: M.businessHours, dateSelection: M.dateSelection, eventStore: M.eventStore, eventUiBases: M.eventUiBases, eventSelection: M.eventSelection, eventDrag: M.eventDrag, eventResize: M.eventResize, nextDayThreshold: e.nextDayThreshold, colGroupNode: p.tableColGroupNode, tableMinWidth: p.tableMinWidth, dayMaxEvents: e.dayMaxEvents, dayMaxEventRows: e.dayMaxEventRows, showWeekNumbers: e.weekNumbers, expandRows: !M.isHeightAuto, headerAlignElRef: this.headerElRef, clientWidth: p.clientWidth, clientHeight: p.clientHeight, forPrint: M.forPrint });
@@ -10123,7 +10123,7 @@ class Yd extends E {
 const Vd = Z({ week: "short" }), Qd = 5;
 class rr extends W0 {
   constructor() {
-    super(...arguments), this.allDaySplitter = new jd(), this.headerElRef = j(), this.rootElRef = j(), this.scrollerElRef = j(), this.state = {
+    super(...arguments), this.allDaySplitter = new jd(), this.headerElRef = F(), this.rootElRef = F(), this.scrollerElRef = F(), this.state = {
       slatCoords: null
     }, this.handleScrollTopRequest = (e) => {
       let o = this.scrollerElRef.current;
@@ -10238,7 +10238,7 @@ class rr extends W0 {
       chunks: [
         {
           key: "axis",
-          rowContent: (u) => s("tr", { role: "presentation" }, this.renderHeadAxis("day", u.rowSyncHeights[0]))
+          rowContent: (A) => s("tr", { role: "presentation" }, this.renderHeadAxis("day", A.rowSyncHeights[0]))
         },
         {
           key: "cols",
@@ -10254,7 +10254,7 @@ class rr extends W0 {
       chunks: [
         {
           key: "axis",
-          rowContent: (u) => s("tr", { role: "presentation" }, this.renderTableRowAxis(u.rowSyncHeights[0]))
+          rowContent: (A) => s("tr", { role: "presentation" }, this.renderTableRowAxis(A.rowSyncHeights[0]))
         },
         {
           key: "cols",
@@ -10282,15 +10282,15 @@ class rr extends W0 {
       chunks: [
         {
           key: "axis",
-          content: (u) => (
+          content: (A) => (
             // TODO: make this now-indicator arrow more DRY with TimeColsContent
             s(
               "div",
               { className: "fc-timegrid-axis-chunk" },
               s(
                 "table",
-                { "aria-hidden": !0, style: { height: u.expandRows ? u.clientHeight : "" } },
-                u.tableColGroupNode,
+                { "aria-hidden": !0, style: { height: A.expandRows ? A.clientHeight : "" } },
+                A.tableColGroupNode,
                 s(
                   "tbody",
                   null,
@@ -10303,9 +10303,9 @@ class rr extends W0 {
                 s(H0, {
                   unit: d ? "minute" : "day"
                   /* hacky */
-                }, (A) => {
-                  let W = d && p && p.safeComputeTop(A);
-                  return typeof W == "number" ? s(Be, { elClasses: ["fc-timegrid-now-indicator-arrow"], elStyle: { top: W }, isAxis: !0, date: A }) : null;
+                }, (q) => {
+                  let u = d && p && p.safeComputeTop(q);
+                  return typeof u == "number" ? s(Be, { elClasses: ["fc-timegrid-now-indicator-arrow"], elStyle: { top: u }, isAxis: !0, date: q }) : null;
                 })
               )
             )
@@ -10359,14 +10359,14 @@ class $d {
     if (o1(o.currentRange, e)) {
       let M = J(e), b = e.valueOf() - M.valueOf();
       if (b >= g0(o.slotMinTime) && b < g0(o.slotMaxTime))
-        return this.computeTimeTop(P(b));
+        return this.computeTimeTop(H(b));
     }
     return null;
   }
   // Computes the top coordinate, relative to the bounds of the grid, of the given date.
   // A `startOfDayDate` must be given for avoiding ambiguity over how to treat midnight.
   computeDateTop(e, o) {
-    return o || (o = J(e)), this.computeTimeTop(P(e.valueOf() - o.valueOf()));
+    return o || (o = J(e)), this.computeTimeTop(H(e.valueOf() - o.valueOf()));
   }
   // Computes the top coordinate, relative to the bounds of the grid, of the given time (a Duration).
   // This is a makeshify way to compute the time-top. Assumes all slatMetas dates are uniform.
@@ -10402,7 +10402,7 @@ class Zd extends E {
 }
 class Jd extends E {
   constructor() {
-    super(...arguments), this.rootElRef = j(), this.slatElRefs = new h0();
+    super(...arguments), this.rootElRef = F(), this.slatElRefs = new h0();
   }
   render() {
     let { props: e, context: o } = this;
@@ -10660,17 +10660,17 @@ class sA extends E {
     return p.forPrint ? ir(e, p) : this.renderPositionedFgSegs(e, o, M, b, z, n);
   }
   renderPositionedFgSegs(e, o, M, b, z, n) {
-    let { eventMaxStack: p, eventShortHeight: r, eventOrderStrict: c, eventMinHeight: i } = this.context.options, { date: a, slatCoords: O, eventSelection: l, todayRange: d, nowDate: u } = this.props, A = M || b || z, W = lz(e, a, O, i), { segPlacements: h, hiddenGroups: L } = iA(e, W, c, p);
+    let { eventMaxStack: p, eventShortHeight: r, eventOrderStrict: c, eventMinHeight: i } = this.context.options, { date: a, slatCoords: O, eventSelection: l, todayRange: d, nowDate: A } = this.props, q = M || b || z, u = lz(e, a, O, i), { segPlacements: h, hiddenGroups: g } = iA(e, u, c, p);
     return s(
-      k,
+      x,
       null,
-      this.renderHiddenGroups(L, e),
-      h.map((T) => {
-        let { seg: x, rect: C } = T, G = x.eventRange.instance.instanceId, H = A || !!(!o[G] && C), N0 = eo(C && C.span), i1 = !A && C ? this.computeSegHStyle(C) : { left: 0, right: 0 }, De = !!C && C.stackForward > 0, wt = !!C && C.span.end - C.span.start < r;
+      this.renderHiddenGroups(g, e),
+      h.map((B) => {
+        let { seg: C, rect: X } = B, j = C.eventRange.instance.instanceId, I = q || !!(!o[j] && X), N0 = eo(X && X.span), i1 = !q && X ? this.computeSegHStyle(X) : { left: 0, right: 0 }, De = !!X && X.stackForward > 0, wt = !!X && X.span.end - X.span.start < r;
         return s(
           "div",
-          { className: "fc-timegrid-event-harness" + (De ? " fc-timegrid-event-harness-inset" : ""), key: n || G, style: Object.assign(Object.assign({ visibility: H ? "" : "hidden" }, N0), i1) },
-          s(cr, Object.assign({ seg: x, isDragging: M, isResizing: b, isDateSelecting: z, isSelected: G === l, isShort: wt }, I0(x, d, u)))
+          { className: "fc-timegrid-event-harness" + (De ? " fc-timegrid-event-harness-inset" : ""), key: n || j, style: Object.assign(Object.assign({ visibility: I ? "" : "hidden" }, N0), i1) },
+          s(cr, Object.assign({ seg: C, isDragging: M, isResizing: b, isDateSelecting: z, isSelected: j === l, isShort: wt }, I0(C, d, A)))
         );
       })
     );
@@ -10678,7 +10678,7 @@ class sA extends E {
   // will already have eventMinHeight applied because segInputs already had it
   renderHiddenGroups(e, o) {
     let { extraDateSpan: M, dateProfile: b, todayRange: z, nowDate: n, eventSelection: p, eventDrag: r, eventResize: c } = this.props;
-    return s(k, null, e.map((i) => {
+    return s(x, null, e.map((i) => {
       let a = eo(i.span), O = OA(i.entries, o);
       return s(tA, { key: nt(ut(O)), hiddenSegs: O, top: a.top, bottom: a.bottom, extraDateSpan: M, dateProfile: b, todayRange: z, nowDate: n, eventSelection: p, eventDrag: r, eventResize: c });
     }));
@@ -10688,7 +10688,7 @@ class sA extends E {
       let c = e[r];
       return s("div", { key: nM(c.eventRange), className: "fc-timegrid-bg-harness", style: eo(p) }, o === "bg-event" ? s(RM, Object.assign({ seg: c }, I0(c, M.todayRange, M.nowDate))) : mM(o));
     });
-    return s(k, null, n);
+    return s(x, null, n);
   }
   renderNowIndicator(e) {
     let { slatCoords: o, date: M } = this.props;
@@ -10719,7 +10719,7 @@ class sA extends E {
 }
 function ir(t, { todayRange: e, nowDate: o, eventSelection: M, eventDrag: b, eventResize: z }) {
   let n = (b ? b.affectedInstances : null) || (z ? z.affectedInstances : null) || {};
-  return s(k, null, t.map((p) => {
+  return s(x, null, t.map((p) => {
     let r = p.eventRange.instance.instanceId;
     return s(
       "div",
@@ -10739,7 +10739,7 @@ function OA(t, e) {
 }
 class lA extends E {
   constructor() {
-    super(...arguments), this.splitFgEventSegs = y(xe), this.splitBgEventSegs = y(xe), this.splitBusinessHourSegs = y(xe), this.splitNowIndicatorSegs = y(xe), this.splitDateSelectionSegs = y(xe), this.splitEventDrag = y(sz), this.splitEventResize = y(sz), this.rootElRef = j(), this.cellElRefs = new h0();
+    super(...arguments), this.splitFgEventSegs = y(xe), this.splitBgEventSegs = y(xe), this.splitBusinessHourSegs = y(xe), this.splitNowIndicatorSegs = y(xe), this.splitDateSelectionSegs = y(xe), this.splitEventDrag = y(sz), this.splitEventResize = y(sz), this.rootElRef = F(), this.cellElRefs = new h0();
   }
   render() {
     let { props: e, context: o } = this, M = o.options.nowIndicator && e.slatCoords && e.slatCoords.safeComputeTop(e.nowDate), b = e.cells.length, z = this.splitFgEventSegs(e.fgEventSegs, b), n = this.splitBgEventSegs(e.bgEventSegs, b), p = this.splitBusinessHourSegs(e.businessHourSegs, b), r = this.splitNowIndicatorSegs(e.nowIndicatorSegs, b), c = this.splitDateSelectionSegs(e.dateSelectionSegs, b), i = this.splitEventDrag(e.eventDrag, b), a = this.splitEventResize(e.eventResize, b);
@@ -10845,10 +10845,10 @@ class ar extends W0 {
   queryHit(e, o) {
     let { dateEnv: M, options: b } = this.context, { colCoords: z } = this, { dateProfile: n } = this.props, { slatCoords: p } = this.state, { snapDuration: r, snapsPerSlot: c } = this.processSlotOptions(this.props.slotDuration, b.snapDuration), i = z.leftToIndex(e), a = p.positions.topToIndex(o);
     if (i != null && a != null) {
-      let O = this.props.cells[i], l = p.positions.tops[a], d = p.positions.getHeight(a), u = (o - l) / d, A = Math.floor(u * c), W = a * c + A, h = this.props.cells[i].date, L = Oo(n.slotMinTime, Sn(r, W)), T = M.add(h, L), x = M.add(T, r);
+      let O = this.props.cells[i], l = p.positions.tops[a], d = p.positions.getHeight(a), A = (o - l) / d, q = Math.floor(A * c), u = a * c + q, h = this.props.cells[i].date, g = Oo(n.slotMinTime, Sn(r, u)), B = M.add(h, g), C = M.add(B, r);
       return {
         dateProfile: n,
-        dateSpan: Object.assign({ range: { start: T, end: x }, allDay: !1 }, O.extraDateSpan),
+        dateSpan: Object.assign({ range: { start: B, end: C }, allDay: !1 }, O.extraDateSpan),
         dayEl: z.els[i],
         rect: {
           left: z.lefts[i],
@@ -10884,7 +10884,7 @@ class sr extends AM {
 }
 class uA extends W0 {
   constructor() {
-    super(...arguments), this.buildDayRanges = y(Or), this.slicer = new sr(), this.timeColsRef = j();
+    super(...arguments), this.buildDayRanges = y(Or), this.slicer = new sr(), this.timeColsRef = F();
   }
   render() {
     let { props: e, context: o } = this, { dateProfile: M, dayTableModel: b } = e, { nowIndicator: z, nextDayThreshold: n } = o.options, p = this.buildDayRanges(b, M, o.dateEnv);
@@ -10908,7 +10908,7 @@ const dz = [
   { seconds: 15 }
 ];
 function lr(t, e, o, M, b) {
-  let z = /* @__PURE__ */ new Date(0), n = t, p = P(0), r = o || qA(M), c = [];
+  let z = /* @__PURE__ */ new Date(0), n = t, p = H(0), r = o || qA(M), c = [];
   for (; g0(n) < g0(e); ) {
     let i = b.add(z, n), a = X1(p, r) !== null;
     c.push({
@@ -10924,7 +10924,7 @@ function lr(t, e, o, M, b) {
 function qA(t) {
   let e, o, M;
   for (e = dz.length - 1; e >= 0; e -= 1)
-    if (o = P(dz[e]), M = X1(o, t), M !== null && M > 1)
+    if (o = H(dz[e]), M = X1(o, t), M !== null && M > 1)
       return o;
   return t;
 }
@@ -10933,7 +10933,7 @@ class fA extends rr {
     super(...arguments), this.buildTimeColsModel = y(dr), this.buildSlatMetas = y(lr);
   }
   render() {
-    let { options: e, dateEnv: o, dateProfileGenerator: M } = this.context, { props: b } = this, { dateProfile: z } = b, n = this.buildTimeColsModel(z, M), p = this.allDaySplitter.splitProps(b), r = this.buildSlatMetas(z.slotMinTime, z.slotMaxTime, e.slotLabelInterval, e.slotDuration, o), { dayMinWidth: c } = e, i = !c, a = c, O = e.dayHeaders && s(dM, { dates: n.headerDates, dateProfile: z, datesRepDistinctDays: !0, renderIntro: i ? this.renderHeadAxis : null }), l = e.allDaySlot !== !1 && ((u) => s(Mr, Object.assign({}, p.allDay, { dateProfile: z, dayTableModel: n, nextDayThreshold: e.nextDayThreshold, tableMinWidth: u.tableMinWidth, colGroupNode: u.tableColGroupNode, renderRowIntro: i ? this.renderTableRowAxis : null, showWeekNumbers: !1, expandRows: !1, headerAlignElRef: this.headerElRef, clientWidth: u.clientWidth, clientHeight: u.clientHeight, forPrint: b.forPrint }, this.getAllDayMaxEventProps()))), d = (u) => s(uA, Object.assign({}, p.timed, { dayTableModel: n, dateProfile: z, axis: i, slotDuration: e.slotDuration, slatMetas: r, forPrint: b.forPrint, tableColGroupNode: u.tableColGroupNode, tableMinWidth: u.tableMinWidth, clientWidth: u.clientWidth, clientHeight: u.clientHeight, onSlatCoords: this.handleSlatCoords, expandRows: u.expandRows, onScrollTopRequest: this.handleScrollTopRequest }));
+    let { options: e, dateEnv: o, dateProfileGenerator: M } = this.context, { props: b } = this, { dateProfile: z } = b, n = this.buildTimeColsModel(z, M), p = this.allDaySplitter.splitProps(b), r = this.buildSlatMetas(z.slotMinTime, z.slotMaxTime, e.slotLabelInterval, e.slotDuration, o), { dayMinWidth: c } = e, i = !c, a = c, O = e.dayHeaders && s(dM, { dates: n.headerDates, dateProfile: z, datesRepDistinctDays: !0, renderIntro: i ? this.renderHeadAxis : null }), l = e.allDaySlot !== !1 && ((A) => s(Mr, Object.assign({}, p.allDay, { dateProfile: z, dayTableModel: n, nextDayThreshold: e.nextDayThreshold, tableMinWidth: A.tableMinWidth, colGroupNode: A.tableColGroupNode, renderRowIntro: i ? this.renderTableRowAxis : null, showWeekNumbers: !1, expandRows: !1, headerAlignElRef: this.headerElRef, clientWidth: A.clientWidth, clientHeight: A.clientHeight, forPrint: b.forPrint }, this.getAllDayMaxEventProps()))), d = (A) => s(uA, Object.assign({}, p.timed, { dayTableModel: n, dateProfile: z, axis: i, slotDuration: e.slotDuration, slatMetas: r, forPrint: b.forPrint, tableColGroupNode: A.tableColGroupNode, tableMinWidth: A.tableMinWidth, clientWidth: A.clientWidth, clientHeight: A.clientHeight, onSlatCoords: this.handleSlatCoords, expandRows: A.expandRows, onScrollTopRequest: this.handleScrollTopRequest }));
     return a ? this.renderHScrollLayout(O, l, d, n.colCnt, c, r, this.state.slatCoords) : this.renderSimpleLayout(O, l, d);
   }
 }
@@ -11005,7 +11005,7 @@ class RA extends E {
 }
 function mA(t) {
   return s(
-    k,
+    x,
     null,
     t.text && s("a", Object.assign({ id: t.textId, className: "fc-list-day-text" }, t.navLinkAttrs), t.text),
     t.sideText && /* not keyboard tabbable */
@@ -11024,7 +11024,7 @@ class LA extends E {
       "fc-list-event",
       b.eventRange.def.url && "fc-event-forced-url"
     ], defaultGenerator: () => yA(b, o), seg: b, timeText: "", disableDragging: !0, disableResizing: !0 }), (c, i) => s(
-      k,
+      x,
       null,
       vA(b, r, o, z, p),
       s(
@@ -11100,10 +11100,10 @@ class TA extends W0 {
       for (let O = 0; O < r.length; O += 1) {
         let l = r[O];
         if (l) {
-          let d = ye(o[O]), u = p + "-" + d;
-          a.push(s(RA, { key: d, cellId: u, dayDate: o[O], todayRange: i })), l = Ot(l, b.eventOrder);
-          for (let A of l)
-            a.push(s(LA, Object.assign({ key: d + ":" + A.eventRange.instance.instanceId, seg: A, isDragging: !1, isResizing: !1, isDateSelecting: !1, isSelected: !1, timeHeaderId: z, eventHeaderId: n, dateHeaderId: u }, I0(A, i, c))));
+          let d = ye(o[O]), A = p + "-" + d;
+          a.push(s(RA, { key: d, cellId: A, dayDate: o[O], todayRange: i })), l = Ot(l, b.eventOrder);
+          for (let q of l)
+            a.push(s(LA, Object.assign({ key: d + ":" + q.eventRange.instance.instanceId, seg: q, isDragging: !1, isResizing: !1, isDateSelecting: !1, isSelected: !1, timeHeaderId: z, eventHeaderId: n, dateHeaderId: A }, I0(q, i, c))));
         }
       }
       return s(
@@ -11174,10 +11174,10 @@ _1(wA);
 const CA = {
   listDayFormat: Az,
   listDaySideFormat: Az,
-  noEventsClassNames: f,
-  noEventsContent: f,
-  noEventsDidMount: f,
-  noEventsWillUnmount: f
+  noEventsClassNames: W,
+  noEventsContent: W,
+  noEventsDidMount: W,
+  noEventsWillUnmount: W
   // noEventsText is defined in base options
 };
 function Az(t) {
@@ -11275,7 +11275,7 @@ class XA extends W0 {
 }
 class kA extends W0 {
   constructor() {
-    super(...arguments), this.splitDateProfileByMonth = y(_A), this.buildMonthFormat = y(HA), this.scrollElRef = j(), this.firstMonthElRef = j(), this.needsScrollReset = !1, this.handleSizing = (e) => {
+    super(...arguments), this.splitDateProfileByMonth = y(_A), this.buildMonthFormat = y(HA), this.scrollElRef = F(), this.firstMonthElRef = F(), this.needsScrollReset = !1, this.handleSizing = (e) => {
       e && this.updateSize();
     };
   }
@@ -11287,9 +11287,9 @@ class kA extends W0 {
       o.isHeightAuto ? "" : "fc-scroller"
       // for AutoScroller
     ];
-    return s(x1, { elRef: this.scrollElRef, elClasses: d, viewSpec: e.viewSpec }, O.map((u, A) => {
-      const W = lo(u.currentRange.start);
-      return s(XA, Object.assign({}, o, { key: W, isoDateStr: W, elRef: A === 0 ? this.firstMonthElRef : void 0, titleFormat: l, dateProfile: u, width: c, tableWidth: i, clientWidth: z, clientHeight: n }));
+    return s(x1, { elRef: this.scrollElRef, elClasses: d, viewSpec: e.viewSpec }, O.map((A, q) => {
+      const u = lo(A.currentRange.start);
+      return s(XA, Object.assign({}, o, { key: u, isoDateStr: u, elRef: q === 0 ? this.firstMonthElRef : void 0, titleFormat: l, dateProfile: A, width: c, tableWidth: i, clientWidth: z, clientHeight: n }));
     }));
   }
   componentDidMount() {
@@ -11326,7 +11326,7 @@ class kA extends W0 {
     return !0;
   }
 }
-const xA = P(1, "month");
+const xA = H(1, "month");
 function _A(t, e, o, M, b) {
   const { start: z, end: n } = e.currentRange;
   let p = z;
@@ -11417,12 +11417,12 @@ function KA(t) {
     let M = $A(e, t.pluginHooks.premiumReleaseDate);
     if (M !== "valid")
       return s("div", { className: "fc-license-message", style: QA }, M === "outdated" ? s(
-        k,
+        x,
         null,
         "Your license key is too old to work with this version. ",
         s("a", { href: YA }, "More Info")
       ) : s(
-        k,
+        x,
         null,
         "Your license key is invalid. ",
         s("a", { href: GA }, "More Info")
@@ -11541,7 +11541,7 @@ function nu(t, e, o) {
 }
 class pu extends E {
   constructor() {
-    super(...arguments), this.elRef = j(), this.state = {
+    super(...arguments), this.elRef = F(), this.state = {
       xScrollbarWidth: 0,
       yScrollbarWidth: 0
     }, this.handleScroller = (e) => {
@@ -11692,7 +11692,7 @@ class Wt extends E {
     };
   }
   render() {
-    let { props: e, state: o, context: M } = this, { shrinkWidths: b } = o, z = this.compileColGroupStats(e.colGroups.map((W) => [W])), n = this.renderMicroColGroups(z.map((W, h) => [W.cols, b[h]])), p = Bp(e.liquid, M);
+    let { props: e, state: o, context: M } = this, { shrinkWidths: b } = o, z = this.compileColGroupStats(e.colGroups.map((u) => [u])), n = this.renderMicroColGroups(z.map((u, h) => [u.cols, b[h]])), p = Bp(e.liquid, M);
     this.getDims();
     let r = e.sections, c = r.length, i = 0, a, O = [], l = [], d = [];
     for (; i < c && (a = r[i]).type === "header"; )
@@ -11701,30 +11701,30 @@ class Wt extends E {
       l.push(this.renderSection(a, i, z, n, o.sectionRowMaxHeights, !1)), i += 1;
     for (; i < c && (a = r[i]).type === "footer"; )
       d.push(this.renderSection(a, i, z, n, o.sectionRowMaxHeights, !0)), i += 1;
-    const u = !rM(), A = { role: "rowgroup" };
+    const A = !rM(), q = { role: "rowgroup" };
     return s("table", {
       ref: e.elRef,
       role: "grid",
       className: p.join(" ")
-    }, su(z, b), !!(!u && O.length) && s("thead", A, ...O), !!(!u && l.length) && s("tbody", A, ...l), !!(!u && d.length) && s("tfoot", A, ...d), u && s("tbody", A, ...O, ...l, ...d));
+    }, su(z, b), !!(!A && O.length) && s("thead", q, ...O), !!(!A && l.length) && s("tbody", q, ...l), !!(!A && d.length) && s("tfoot", q, ...d), A && s("tbody", q, ...O, ...l, ...d));
   }
   renderSection(e, o, M, b, z, n) {
-    return "outerContent" in e ? s(k, { key: e.key }, e.outerContent) : s("tr", { key: e.key, role: "presentation", className: Sp(e, this.props.liquid).join(" ") }, e.chunks.map((p, r) => this.renderChunk(e, o, M[r], b[r], p, r, (z[o] || [])[r] || [], n)));
+    return "outerContent" in e ? s(x, { key: e.key }, e.outerContent) : s("tr", { key: e.key, role: "presentation", className: Sp(e, this.props.liquid).join(" ") }, e.chunks.map((p, r) => this.renderChunk(e, o, M[r], b[r], p, r, (z[o] || [])[r] || [], n)));
   }
   renderChunk(e, o, M, b, z, n, p, r) {
     if ("outerContent" in z)
-      return s(k, { key: z.key }, z.outerContent);
-    let { state: c } = this, { scrollerClientWidths: i, scrollerClientHeights: a } = c, [O, l] = this.getDims(), d = o * l + n, u = !this.context.isRtl || U2() ? l - 1 : 0, A = n === u, W = o === O - 1, h = W && c.forceXScrollbars, L = A && c.forceYScrollbars, T = M && M.allowXScrolling, x = gp(this.props, e), C = qM(this.props, e), G = e.expandRows && C, H = M && M.totalColMinWidth || "", N0 = Lp(e, z, {
+      return s(x, { key: z.key }, z.outerContent);
+    let { state: c } = this, { scrollerClientWidths: i, scrollerClientHeights: a } = c, [O, l] = this.getDims(), d = o * l + n, A = !this.context.isRtl || U2() ? l - 1 : 0, q = n === A, u = o === O - 1, h = u && c.forceXScrollbars, g = q && c.forceYScrollbars, B = M && M.allowXScrolling, C = gp(this.props, e), X = qM(this.props, e), j = e.expandRows && X, I = M && M.totalColMinWidth || "", N0 = Lp(e, z, {
       tableColGroupNode: b,
-      tableMinWidth: H,
+      tableMinWidth: I,
       clientWidth: i[d] !== void 0 ? i[d] : null,
       clientHeight: a[d] !== void 0 ? a[d] : null,
-      expandRows: G,
+      expandRows: j,
       syncRowHeights: !!e.syncRowHeights,
       rowSyncHeights: p,
       reportRowHeightChange: this.handleRowHeightChange
-    }, r), i1 = h ? W ? "scroll" : "scroll-hidden" : T ? W ? "auto" : "scroll-hidden" : "hidden", De = L ? A ? "scroll" : "scroll-hidden" : x ? A ? "auto" : "scroll-hidden" : "hidden";
-    return N0 = s(pu, { ref: this.clippedScrollerRefs.createRef(d), scrollerElRef: this.scrollerElRefs.createRef(d), overflowX: i1, overflowY: De, forPrint: this.props.forPrint, liquid: C, maxHeight: e.maxHeight }, N0), s(r ? "th" : "td", {
+    }, r), i1 = h ? u ? "scroll" : "scroll-hidden" : B ? u ? "auto" : "scroll-hidden" : "hidden", De = g ? q ? "scroll" : "scroll-hidden" : C ? q ? "auto" : "scroll-hidden" : "hidden";
+    return N0 = s(pu, { ref: this.clippedScrollerRefs.createRef(d), scrollerElRef: this.scrollerElRefs.createRef(d), overflowX: i1, overflowY: De, forPrint: this.props.forPrint, liquid: X, maxHeight: e.maxHeight }, N0), s(r ? "th" : "td", {
       key: z.key,
       ref: this.chunkElRefs.createRef(d),
       role: "presentation"
@@ -11762,9 +11762,9 @@ class Wt extends E {
         let r = [];
         for (let a = 0; a < M; a += 1) {
           let O = z * M + a, l = [], d = this.chunkElRefs.currentMap[O];
-          d ? l = te(d, ".fc-scrollgrid-sync-table tr").map((u) => {
-            let A = fz(u);
-            return e.set(u, A), A;
+          d ? l = te(d, ".fc-scrollgrid-sync-table tr").map((A) => {
+            let q = fz(A);
+            return e.set(A, q), q;
           }) : l = [], r.push(l);
         }
         let c = r[0].length, i = !0;
@@ -11779,8 +11779,8 @@ class Wt extends E {
           for (let a = 0; a < c; a += 1) {
             let O = [];
             for (let d = 0; d < M; d += 1) {
-              let u = r[d][a];
-              u != null && O.push(u);
+              let A = r[d][a];
+              A != null && O.push(A);
             }
             let l = Math.max(...O);
             for (let d = 0; d < M; d += 1)
@@ -11792,9 +11792,9 @@ class Wt extends E {
             a.push(iu(r[l]) + r[l].length);
           let O = Math.max(...a);
           for (let l = 0; l < M; l += 1) {
-            let d = r[l].length, u = O - d, A = Math.floor(u / d), W = u - A * (d - 1), h = [], L = 0;
-            for (L < d && (h.push(W), L += 1); L < d; )
-              h.push(A), L += 1;
+            let d = r[l].length, A = O - d, q = Math.floor(A / d), u = A - q * (d - 1), h = [], g = 0;
+            for (g < d && (h.push(u), g += 1); g < d; )
+              h.push(q), g += 1;
             p.push(h);
           }
         }
@@ -11821,10 +11821,10 @@ class Wt extends E {
     }
     for (let O = 0; O < o; O += 1)
       for (let l = 0; l < M; l += 1) {
-        let d = O * M + l, u = p[d];
-        if (u) {
-          let A = u.parentNode;
-          i[d] = Math.floor(A.getBoundingClientRect().width - (l === b && r ? e.y : 0)), a[d] = Math.floor(A.getBoundingClientRect().height - (O === z && c ? e.x : 0));
+        let d = O * M + l, A = p[d];
+        if (A) {
+          let q = A.parentNode;
+          i[d] = Math.floor(q.getBoundingClientRect().width - (l === b && r ? e.y : 0)), a[d] = Math.floor(q.getBoundingClientRect().height - (O === z && c ? e.x : 0));
         }
       }
     return { forceYScrollbars: r, forceXScrollbars: c, scrollerClientWidths: i, scrollerClientHeights: a };
@@ -11966,26 +11966,26 @@ function qr(t, e, o, M) {
   };
   hu(b, t, e), fr(b, t, e), Ru(b, t, e);
   let z = o.slotLabelFormat, n = Array.isArray(z) ? z : z != null ? [z] : mu(b, t, e, o);
-  b.headerFormats = n.map((T) => Z(T)), b.isTimeScale = !!b.slotDuration.milliseconds;
+  b.headerFormats = n.map((B) => Z(B)), b.isTimeScale = !!b.slotDuration.milliseconds;
   let p = null;
   if (!b.isTimeScale) {
-    const T = k1(b.slotDuration).unit;
-    /year|month|week/.test(T) && (p = T);
+    const B = k1(b.slotDuration).unit;
+    /year|month|week/.test(B) && (p = B);
   }
   b.largeUnit = p, b.emphasizeWeeks = Bn(b.slotDuration) === 1 && re("weeks", t, e) >= 2 && !o.businessHours;
   let r = o.snapDuration, c, i;
-  r && (c = P(r), i = X1(b.slotDuration, c)), i == null && (c = b.slotDuration, i = 1), b.snapDuration = c, b.snapsPerSlot = i;
+  r && (c = H(r), i = X1(b.slotDuration, c)), i == null && (c = b.slotDuration, i = 1), b.snapDuration = c, b.snapsPerSlot = i;
   let a = g0(t.slotMaxTime) - g0(t.slotMinTime), O = Rz(t.renderRange.start, b, e), l = Rz(t.renderRange.end, b, e);
   b.isTimeScale && (O = e.add(O, t.slotMinTime), l = e.add(c0(l, -1), t.slotMaxTime)), b.timeWindowMs = a, b.normalizedRange = { start: O, end: l };
-  let d = [], u = O;
-  for (; u < l; )
-    G2(u, b, t, M) && d.push(u), u = e.add(u, b.slotDuration);
+  let d = [], A = O;
+  for (; A < l; )
+    G2(A, b, t, M) && d.push(A), A = e.add(A, b.slotDuration);
   b.slotDates = d;
-  let A = -1, W = 0;
-  const h = [], L = [];
-  for (u = O; u < l; )
-    G2(u, b, t, M) ? (A += 1, h.push(A), L.push(W)) : h.push(A + 0.5), u = e.add(u, b.snapDuration), W += 1;
-  return b.snapDiffToIndex = h, b.snapIndexToDiff = L, b.snapCnt = A + 1, b.slotCnt = b.snapCnt / b.snapsPerSlot, b.isWeekStarts = gu(b, e), b.cellRows = Lu(b, e), b.slotsPerLabel = X1(b.labelInterval, b.slotDuration), b;
+  let q = -1, u = 0;
+  const h = [], g = [];
+  for (A = O; A < l; )
+    G2(A, b, t, M) ? (q += 1, h.push(q), g.push(u)) : h.push(q + 0.5), A = e.add(A, b.snapDuration), u += 1;
+  return b.snapDiffToIndex = h, b.snapIndexToDiff = g, b.snapCnt = q + 1, b.slotCnt = b.snapCnt / b.snapsPerSlot, b.isWeekStarts = gu(b, e), b.cellRows = Lu(b, e), b.slotsPerLabel = X1(b.labelInterval, b.slotDuration), b;
 }
 function Rz(t, e, o) {
   let M = t;
@@ -12027,7 +12027,7 @@ function fr(t, e, o) {
     let z;
     if (t.slotDuration) {
       for (z of vo) {
-        const n = P(z), p = X1(n, t.slotDuration);
+        const n = H(z), p = X1(n, t.slotDuration);
         if (p !== null && p <= F2) {
           b = n;
           break;
@@ -12036,7 +12036,7 @@ function fr(t, e, o) {
       b || (b = t.slotDuration);
     } else
       for (z of vo)
-        if (b = P(z), o.countDurationsBetween(M.start, M.end, b) >= qu)
+        if (b = H(z), o.countDurationsBetween(M.start, M.end, b) >= qu)
           break;
     t.labelInterval = b;
   }
@@ -12048,7 +12048,7 @@ function Ru(t, e, o) {
   if (!b) {
     const z = fr(t, e, o);
     for (let n of vo) {
-      const p = P(n), r = X1(z, p);
+      const p = H(n), r = X1(z, p);
       if (r !== null && r > 1 && r <= F2) {
         b = p;
         break;
@@ -12121,16 +12121,16 @@ function Lu(t, e) {
   for (let r = 0; r < o.length; r += 1) {
     let c = o[r], i = t.isWeekStarts[r];
     for (let a = 0; a < M.length; a += 1) {
-      let O = M[a], l = b[a], d = l[l.length - 1], u = a === M.length - 1, A = M.length > 1 && !u, W = null, h = p[a] || (u ? n : null);
-      if (A) {
-        let L = e.format(c, O);
-        !d || d.text !== L ? W = mz(c, L, h) : d.colspan += 1;
+      let O = M[a], l = b[a], d = l[l.length - 1], A = a === M.length - 1, q = M.length > 1 && !A, u = null, h = p[a] || (A ? n : null);
+      if (q) {
+        let g = e.format(c, O);
+        !d || d.text !== g ? u = mz(c, g, h) : d.colspan += 1;
       } else if (!d || V1(e.countDurationsBetween(t.normalizedRange.start, c, t.labelInterval))) {
-        let L = e.format(c, O);
-        W = mz(c, L, h);
+        let g = e.format(c, O);
+        u = mz(c, g, h);
       } else
         d.colspan += 1;
-      W && (W.weekStart = i, l.push(W));
+      u && (u.weekStart = i, l.push(u));
     }
   }
   return b;
@@ -12190,7 +12190,7 @@ function Tu(t) {
 class Bu extends E {
   render() {
     let { dateProfile: e, tDateProfile: o, rowInnerHeights: M, todayRange: b, nowDate: z } = this.props, { cellRows: n } = o;
-    return s(k, null, n.map((p, r) => {
+    return s(x, null, n.map((p, r) => {
       let c = r === n.length - 1, a = [
         "fc-timeline-header-row",
         o.isTimeScale && c ? "fc-timeline-header-row-chrono" : ""
@@ -12267,7 +12267,7 @@ function BM(t, e) {
 }
 class Wr extends E {
   constructor() {
-    super(...arguments), this.rootElRef = j();
+    super(...arguments), this.rootElRef = F();
   }
   render() {
     let { props: e, context: o } = this, { unit: M, value: b } = k1(e.tDateProfile.slotDuration), z = e.slatCoords && e.slatCoords.dateProfile === e.dateProfile ? e.slatCoords : null;
@@ -12335,7 +12335,7 @@ class wu extends E {
 }
 class hr extends E {
   constructor() {
-    super(...arguments), this.rootElRef = j(), this.cellElRefs = new h0(), this.handleScrollRequest = (e) => {
+    super(...arguments), this.rootElRef = F(), this.cellElRefs = new h0(), this.handleScrollRequest = (e) => {
       let { onScrollLeftRequest: o } = this.props, { coords: M } = this;
       if (o && M) {
         if (e.time) {
@@ -12412,14 +12412,14 @@ function Rr(t, e, o) {
 function Du(t, e, o, M, b, z) {
   let n = [], p = [];
   for (let h = 0; h < t.length; h += 1) {
-    let L = t[h], T = L.eventRange.instance.instanceId, x = o[T], C = e[h];
-    x && C ? n.push({
+    let g = t[h], B = g.eventRange.instance.instanceId, C = o[B], X = e[h];
+    C && X ? n.push({
       index: h,
-      span: C,
-      thickness: x
+      span: X,
+      thickness: C
     }) : p.push({
-      seg: L,
-      hcoords: C,
+      seg: g,
+      hcoords: X,
       top: null
     });
   }
@@ -12432,30 +12432,30 @@ function Du(t, e, o, M, b, z) {
   })), a = ap(c), O = [], l = [];
   const d = (h) => t[h.index];
   for (let h = 0; h < a.length; h += 1) {
-    let L = a[h], T = L.entries.map(d), x = M[nt(ut(T))];
-    x != null ? O.push({
+    let g = a[h], B = g.entries.map(d), C = M[nt(ut(B))];
+    C != null ? O.push({
       index: t.length + h,
-      thickness: x,
-      span: L.span
+      thickness: C,
+      span: g.span
     }) : l.push({
-      seg: T,
-      hcoords: L.span,
+      seg: B,
+      hcoords: g.span,
       top: null
     });
   }
   r.maxStackCnt = -1, r.addSegs(O);
-  let u = r.toRects(), A = [], W = 0;
-  for (let h of u) {
-    let L = h.index;
-    A.push({
-      seg: L < t.length ? t[L] : a[L - t.length].entries.map(d),
+  let A = r.toRects(), q = [], u = 0;
+  for (let h of A) {
+    let g = h.index;
+    q.push({
+      seg: g < t.length ? t[g] : a[g - t.length].entries.map(d),
       hcoords: h.span,
       top: h.levelCoord
-    }), W = Math.max(W, h.levelCoord + h.thickness);
+    }), u = Math.max(u, h.levelCoord + h.thickness);
   }
   return [
-    A.concat(p, i, l),
-    W
+    q.concat(p, i, l),
+    u
   ];
 }
 class mr extends E {
@@ -12474,7 +12474,7 @@ class mr extends E {
       let a = p[i], O = BM(a, n);
       return s("div", { key: nM(c.eventRange), className: "fc-timeline-bg-harness", style: O }, M === "bg-event" ? s(RM, Object.assign({ seg: c }, I0(c, b, z))) : mM(M));
     });
-    return s(k, null, r);
+    return s(x, null, r);
   }
 }
 class gr extends AM {
@@ -12507,7 +12507,7 @@ class Lr extends E {
 class ku extends E {
   render() {
     let { props: e, context: o } = this, { hiddenSegs: M, placement: b, resourceId: z } = e, { top: n, hcoords: p } = b, r = p && n !== null, c = BM(p, o.isRtl), i = z ? { resourceId: z } : {};
-    return s(gM, { elRef: e.elRef, elClasses: ["fc-timeline-more-link"], elStyle: Object.assign({ visibility: r ? "" : "hidden", top: n || 0 }, c), allDayDate: null, moreCnt: M.length, allSegs: M, hiddenSegs: M, dateProfile: e.dateProfile, todayRange: e.todayRange, extraDateSpan: i, popoverContent: () => s(k, null, M.map((a) => {
+    return s(gM, { elRef: e.elRef, elClasses: ["fc-timeline-more-link"], elStyle: Object.assign({ visibility: r ? "" : "hidden", top: n || 0 }, c), allDayDate: null, moreCnt: M.length, allSegs: M, hiddenSegs: M, dateProfile: e.dateProfile, todayRange: e.todayRange, extraDateSpan: i, popoverContent: () => s(x, null, M.map((a) => {
       let O = a.eventRange.instance.instanceId;
       return s(
         "div",
@@ -12519,7 +12519,7 @@ class ku extends E {
 }
 class SM extends E {
   constructor() {
-    super(...arguments), this.slicer = new gr(), this.sortEventSegs = y(Ot), this.harnessElRefs = new h0(), this.moreElRefs = new h0(), this.innerElRef = j(), this.state = {
+    super(...arguments), this.slicer = new gr(), this.sortEventSegs = y(Ot), this.harnessElRefs = new h0(), this.moreElRefs = new h0(), this.innerElRef = F(), this.state = {
       eventInstanceHeights: {},
       moreLinkHeights: {}
     }, this.handleResize = (e) => {
@@ -12542,7 +12542,7 @@ class SM extends E {
       (p.eventDrag ? p.eventDrag.affectedInstances : null) || (p.eventResize ? p.eventResize.affectedInstances : null) || {}
     );
     return s(
-      k,
+      x,
       null,
       s(mr, { businessHourSegs: p.businessHourSegs, bgEventSegs: p.bgEventSegs, timelineCoords: e.timelineCoords, eventResizeSegs: p.eventResize ? p.eventResize.segs : [], dateSelectionSegs: p.dateSelectionSegs, nowDate: e.nowDate, todayRange: e.todayRange }),
       s(
@@ -12576,23 +12576,23 @@ class SM extends E {
   }
   renderFgSegs(e, o, M, b, z) {
     let { harnessElRefs: n, moreElRefs: p, props: r, context: c } = this, i = M || b || z;
-    return s(k, null, e.map((a) => {
+    return s(x, null, e.map((a) => {
       let { seg: O, hcoords: l, top: d } = a;
       if (Array.isArray(O)) {
         let h = nt(ut(O));
         return s(ku, { key: "m:" + h, elRef: p.createRef(h), hiddenSegs: O, placement: a, dateProfile: r.dateProfile, nowDate: r.nowDate, todayRange: r.todayRange, isTimeScale: r.tDateProfile.isTimeScale, eventSelection: r.eventSelection, resourceId: r.resourceId, isForcedInvisible: o });
       }
-      let u = O.eventRange.instance.instanceId, A = i || !!(!o[u] && l && d !== null), W = BM(l, c.isRtl);
+      let A = O.eventRange.instance.instanceId, q = i || !!(!o[A] && l && d !== null), u = BM(l, c.isRtl);
       return s(
         "div",
-        { key: "e:" + u, ref: i ? null : n.createRef(u), className: "fc-timeline-event-harness", style: Object.assign({ visibility: A ? "" : "hidden", top: d || 0 }, W) },
+        { key: "e:" + A, ref: i ? null : n.createRef(A), className: "fc-timeline-event-harness", style: Object.assign({ visibility: q ? "" : "hidden", top: d || 0 }, u) },
         s(Lr, Object.assign({
           isTimeScale: r.tDateProfile.isTimeScale,
           seg: O,
           isDragging: M,
           isResizing: b,
           isDateSelecting: z,
-          isSelected: u === r.eventSelection
+          isSelected: A === r.eventSelection
           /* TODO: bad for mirror? */
         }, I0(O, r.todayRange, r.nowDate)))
       );
@@ -12623,7 +12623,7 @@ function _u(t) {
 }
 class Iu extends W0 {
   constructor() {
-    super(...arguments), this.slatsRef = j(), this.state = {
+    super(...arguments), this.slatsRef = F(), this.state = {
       coords: null
     }, this.handeEl = (e) => {
       e ? this.context.registerInteractiveComponent(this, { el: e }) : this.context.unregisterInteractiveComponent(this);
@@ -12641,7 +12641,7 @@ class Iu extends W0 {
         width: e.clientWidth
       } },
       s(H0, { unit: p, unitValue: r }, (c, i) => s(
-        k,
+        x,
         null,
         s(hr, { ref: this.slatsRef, dateProfile: z, tDateProfile: n, nowDate: c, todayRange: i, clientWidth: e.clientWidth, tableColGroupNode: e.tableColGroupNode, tableMinWidth: e.tableMinWidth, onCoords: this.handleCoords, onScrollLeftRequest: e.onScrollLeftRequest }),
         s(SM, { dateProfile: z, tDateProfile: e.tDateProfile, nowDate: c, todayRange: i, nextDayThreshold: b.nextDayThreshold, businessHours: e.businessHours, eventStore: e.eventStore, eventUiBases: e.eventUiBases, dateSelection: e.dateSelection, eventSelection: e.eventSelection, eventDrag: e.eventDrag, eventResize: e.eventResize, timelineCoords: o.coords, syncParentMinHeight: !0 }),
@@ -12673,7 +12673,7 @@ class Iu extends W0 {
 }
 class Pu extends W0 {
   constructor() {
-    super(...arguments), this.buildTimelineDateProfile = y(qr), this.scrollGridRef = j(), this.state = {
+    super(...arguments), this.buildTimelineDateProfile = y(qr), this.scrollGridRef = F(), this.state = {
       slatCoords: null,
       slotCushionMaxWidth: null
     }, this.handleSlatCoords = (e) => {
@@ -12820,17 +12820,17 @@ var Ku = a0({
 const Br = "_fc:", $u = {
   id: String,
   parentId: String,
-  children: f,
+  children: W,
   title: String,
-  businessHours: f,
-  extendedProps: f,
+  businessHours: W,
+  extendedProps: W,
   // event-ui
   eventEditable: Boolean,
   eventStartEditable: Boolean,
   eventDurationEditable: Boolean,
-  eventConstraint: f,
+  eventConstraint: W,
   eventOverlap: Boolean,
-  eventAllow: f,
+  eventAllow: W,
   eventClassNames: fo,
   eventBackgroundColor: String,
   eventBorderColor: String,
@@ -13075,7 +13075,7 @@ class wr extends E {
         n.push(s(to, { key: r.id + ":" + p.toISOString(), resource: r, colSpan: 1, date: p }));
     }
     return s(
-      k,
+      x,
       null,
       this.buildTr(z, "day"),
       this.buildTr(n, "resources")
@@ -13089,7 +13089,7 @@ class wr extends E {
         n.push(this.renderDateCell(r, M, b, 1, p));
     }
     return s(
-      k,
+      x,
       null,
       this.buildTr(z, "resources"),
       this.buildTr(n, "day")
@@ -13503,14 +13503,14 @@ function m4() {
 const g4 = {
   id: String,
   // for array. TODO: move to resource-array
-  resources: f,
+  resources: W,
   // for json feed. TODO: move to resource-json-feed
   url: String,
   method: String,
   startParam: String,
   endParam: String,
   timeZoneParam: String,
-  extraParams: f
+  extraParams: W
 };
 function L4(t) {
   let e;
@@ -13670,7 +13670,7 @@ function _4(t, e, o) {
 }
 const I4 = {
   resourceId: String,
-  resourceIds: f,
+  resourceIds: W,
   resourceEditable: Boolean
 };
 function P4(t) {
@@ -13775,43 +13775,43 @@ function $4(t, e) {
   });
 }
 const Z4 = {
-  initialResources: f,
-  resources: f,
+  initialResources: W,
+  resources: W,
   eventResourceEditable: Boolean,
   refetchResourcesOnNavigate: Boolean,
   resourceOrder: Vo,
   filterResourcesWithEvents: Boolean,
   resourceGroupField: String,
-  resourceAreaWidth: f,
-  resourceAreaColumns: f,
+  resourceAreaWidth: W,
+  resourceAreaColumns: W,
   resourcesInitiallyExpanded: Boolean,
   datesAboveResources: Boolean,
   needsResourceData: Boolean,
-  resourceAreaHeaderClassNames: f,
-  resourceAreaHeaderContent: f,
-  resourceAreaHeaderDidMount: f,
-  resourceAreaHeaderWillUnmount: f,
-  resourceGroupLabelClassNames: f,
-  resourceGroupLabelContent: f,
-  resourceGroupLabelDidMount: f,
-  resourceGroupLabelWillUnmount: f,
-  resourceLabelClassNames: f,
-  resourceLabelContent: f,
-  resourceLabelDidMount: f,
-  resourceLabelWillUnmount: f,
-  resourceLaneClassNames: f,
-  resourceLaneContent: f,
-  resourceLaneDidMount: f,
-  resourceLaneWillUnmount: f,
-  resourceGroupLaneClassNames: f,
-  resourceGroupLaneContent: f,
-  resourceGroupLaneDidMount: f,
-  resourceGroupLaneWillUnmount: f
+  resourceAreaHeaderClassNames: W,
+  resourceAreaHeaderContent: W,
+  resourceAreaHeaderDidMount: W,
+  resourceAreaHeaderWillUnmount: W,
+  resourceGroupLabelClassNames: W,
+  resourceGroupLabelContent: W,
+  resourceGroupLabelDidMount: W,
+  resourceGroupLabelWillUnmount: W,
+  resourceLabelClassNames: W,
+  resourceLabelContent: W,
+  resourceLabelDidMount: W,
+  resourceLabelWillUnmount: W,
+  resourceLaneClassNames: W,
+  resourceLaneContent: W,
+  resourceLaneDidMount: W,
+  resourceLaneWillUnmount: W,
+  resourceGroupLaneClassNames: W,
+  resourceGroupLaneContent: W,
+  resourceGroupLaneDidMount: W,
+  resourceGroupLaneWillUnmount: W
 }, J4 = {
-  resourcesSet: f,
-  resourceAdd: f,
-  resourceChange: f,
-  resourceRemove: f
+  resourcesSet: W,
+  resourceAdd: W,
+  resourceChange: W,
+  resourceRemove: W
 };
 M0.prototype.getResources = function() {
   let { calendarApi: t } = this._context;
@@ -13906,7 +13906,7 @@ class tq extends kr {
 }
 class Gr extends W0 {
   constructor() {
-    super(...arguments), this.splitter = new xr(), this.slicers = {}, this.joiner = new tq(), this.tableRef = j(), this.isHitComboAllowed = (e, o) => this.props.resourceDayTableModel.dayTableModel.colCnt === 1 || e.dateSpan.resourceId === o.dateSpan.resourceId;
+    super(...arguments), this.splitter = new xr(), this.slicers = {}, this.joiner = new tq(), this.tableRef = F(), this.isHitComboAllowed = (e, o) => this.props.resourceDayTableModel.dayTableModel.colCnt === 1 || e.dateSpan.resourceId === o.dateSpan.resourceId;
   }
   render() {
     let { props: e, context: o } = this, { resourceDayTableModel: M, nextDayThreshold: b, dateProfile: z } = e, n = this.splitter.splitProps(e);
@@ -13917,7 +13917,7 @@ class Gr extends W0 {
 }
 class oq extends Yp {
   constructor() {
-    super(...arguments), this.flattenResources = y(_r), this.buildResourceDayTableModel = y(Mq), this.headerRef = j(), this.tableRef = j();
+    super(...arguments), this.flattenResources = y(_r), this.buildResourceDayTableModel = y(Mq), this.headerRef = F(), this.tableRef = F();
   }
   render() {
     let { props: e, context: o } = this, { options: M } = o, b = M.resourceOrder || wM, z = this.flattenResources(e.resourceStore, b), n = this.buildResourceDayTableModel(e.dateProfile, o.dateProfileGenerator, z, M.datesAboveResources, o), p = M.dayHeaders && s(wr, { ref: this.headerRef, resources: z, dateProfile: e.dateProfile, dates: n.dayTableModel.headerDates, datesRepDistinctDays: !0 }), r = (c) => s(Gr, { ref: this.tableRef, dateProfile: e.dateProfile, resourceDayTableModel: n, businessHours: e.businessHours, eventStore: e.eventStore, eventUiBases: e.eventUiBases, dateSelection: e.dateSelection, eventSelection: e.eventSelection, eventDrag: e.eventDrag, eventResize: e.eventResize, nextDayThreshold: M.nextDayThreshold, tableMinWidth: c.tableMinWidth, colGroupNode: c.tableColGroupNode, dayMaxEvents: M.dayMaxEvents, dayMaxEventRows: M.dayMaxEventRows, showWeekNumbers: M.weekNumbers, expandRows: !e.isHeightAuto, headerAlignElRef: this.headerElRef, clientWidth: c.clientWidth, clientHeight: c.clientHeight, forPrint: e.forPrint });
@@ -13967,7 +13967,7 @@ function Yr({ depth: t, hasChildren: e, isExpanded: o, onExpanderClick: M }) {
     "span",
     { className: "fc-datagrid-expander" + (e ? "" : " fc-datagrid-expander-placeholder"), onClick: M },
     s("span", { className: z.join(" ") })
-  )), s(k, {}, ...b);
+  )), s(x, {}, ...b);
 }
 class zq extends E {
   constructor() {
@@ -14005,7 +14005,7 @@ class zq extends E {
   }
 }
 function nq(t) {
-  return t.fieldValue || s(k, null, " ");
+  return t.fieldValue || s(x, null, " ");
 }
 function pq(t) {
   return {
@@ -14034,7 +14034,7 @@ class rq extends E {
   }
 }
 function cq(t) {
-  return t.groupValue || s(k, null, " ");
+  return t.groupValue || s(x, null, " ");
 }
 class Vr extends E {
   render() {
@@ -14054,7 +14054,7 @@ Vr.addPropsEquality({
 });
 class Qr extends E {
   constructor() {
-    super(...arguments), this.innerInnerRef = j(), this.onExpanderClick = () => {
+    super(...arguments), this.innerInnerRef = F(), this.onExpanderClick = () => {
       let { props: e } = this;
       this.context.dispatch({
         type: "SET_RESOURCE_ENTITY_EXPANDED",
@@ -14097,7 +14097,7 @@ Qr.addPropsEquality({
   group: c4
 });
 function iq(t) {
-  return t.groupValue || s(k, null, " ");
+  return t.groupValue || s(x, null, " ");
 }
 const aq = 20;
 class sq extends E {
@@ -14143,7 +14143,7 @@ class sq extends E {
         ),
         !c && s("div", { className: "fc-datagrid-cell-resizer", ref: this.resizerElRefs.createRef(r) })
       ));
-    }))), s(k, null, z);
+    }))), s(x, null, z);
   }
   _handleColResizerEl(e, o) {
     let { colDraggings: M } = this;
@@ -14230,7 +14230,7 @@ class dq extends E {
 }
 class Aq extends E {
   constructor() {
-    super(...arguments), this.rootElRef = j(), this.rowElRefs = new h0();
+    super(...arguments), this.rootElRef = F(), this.rowElRefs = new h0();
   }
   render() {
     let { props: e, context: o } = this;
@@ -14263,7 +14263,7 @@ function uq(t, e) {
 }
 class qq extends W0 {
   constructor() {
-    super(...arguments), this.computeHasResourceBusinessHours = y(fq), this.resourceSplitter = new Er(), this.bgSlicer = new gr(), this.slatsRef = j(), this.state = {
+    super(...arguments), this.computeHasResourceBusinessHours = y(fq), this.resourceSplitter = new Er(), this.bgSlicer = new gr(), this.slatsRef = F(), this.state = {
       slatCoords: null
     }, this.handleEl = (e) => {
       e ? this.context.registerInteractiveComponent(this, { el: e }) : this.context.unregisterInteractiveComponent(this);
@@ -14292,7 +14292,7 @@ class qq extends W0 {
         e.expandRows ? "fc-timeline-body-expandrows" : ""
       ].join(" "), style: { minWidth: e.tableMinWidth } },
       s(H0, { unit: n, unitValue: p }, (l, d) => s(
-        k,
+        x,
         null,
         s(hr, { ref: this.slatsRef, dateProfile: b, tDateProfile: z, nowDate: l, todayRange: d, clientWidth: e.clientWidth, tableColGroupNode: e.tableColGroupNode, tableMinWidth: e.tableMinWidth, onCoords: this.handleSlatCoords, onScrollLeftRequest: e.onScrollLeftRequest }),
         s(mr, {
@@ -14355,7 +14355,7 @@ function fq(t) {
 const yz = 30;
 class Wq extends E {
   constructor() {
-    super(...arguments), this.scrollGridRef = j(), this.timeBodyScrollerElRef = j(), this.spreadsheetHeaderChunkElRef = j(), this.rootElRef = j(), this.ensureScrollGridResizeId = 0, this.state = {
+    super(...arguments), this.scrollGridRef = F(), this.timeBodyScrollerElRef = F(), this.spreadsheetHeaderChunkElRef = F(), this.rootElRef = F(), this.ensureScrollGridResizeId = 0, this.state = {
       resourceAreaWidthOverride: null
     }, this.ensureScrollGridResize = () => {
       this.ensureScrollGridResizeId && clearTimeout(this.ensureScrollGridResizeId), this.ensureScrollGridResizeId = setTimeout(() => {
@@ -14477,7 +14477,7 @@ class Wq extends E {
 }
 class Kr extends E {
   constructor(e, o) {
-    super(e, o), this.processColOptions = y(gq), this.buildTimelineDateProfile = y(qr), this.hasNesting = y(mq), this.buildRowNodes = y(Ir), this.layoutRef = j(), this.rowNodes = [], this.renderedRowNodes = [], this.buildRowIndex = y(hq), this.handleSlatCoords = (M) => {
+    super(e, o), this.processColOptions = y(gq), this.buildTimelineDateProfile = y(qr), this.hasNesting = y(mq), this.buildRowNodes = y(Ir), this.layoutRef = F(), this.rowNodes = [], this.renderedRowNodes = [], this.buildRowIndex = y(hq), this.handleSlatCoords = (M) => {
       this.setState({ slatCoords: M });
     }, this.handleRowCoords = (M) => {
       this.rowCoords = M, this.scrollResponder.update(!1);
@@ -14523,10 +14523,10 @@ class Kr extends E {
         "fc-timeline",
         b.eventOverlap === !1 ? "fc-timeline-overlap-disabled" : "fc-timeline-overlap-enabled"
       ], viewSpec: z },
-      s(Wq, { ref: this.layoutRef, forPrint: e.forPrint, isHeightAuto: e.isHeightAuto, spreadsheetCols: Rq(i, o.spreadsheetColWidths, ""), spreadsheetHeaderRows: (u) => s(
+      s(Wq, { ref: this.layoutRef, forPrint: e.forPrint, isHeightAuto: e.isHeightAuto, spreadsheetCols: Rq(i, o.spreadsheetColWidths, ""), spreadsheetHeaderRows: (A) => s(
         sq,
-        { superHeaderRendering: n, colSpecs: i, onColWidthChange: this.handleColWidthChange, rowInnerHeights: u.rowSyncHeights }
-      ), spreadsheetBodyRows: (u) => s(k, null, this.renderSpreadsheetRows(O, i, u.rowSyncHeights)), timeCols: d, timeHeaderContent: (u) => s(Wr, { clientWidth: u.clientWidth, clientHeight: u.clientHeight, tableMinWidth: u.tableMinWidth, tableColGroupNode: u.tableColGroupNode, dateProfile: e.dateProfile, tDateProfile: a, slatCoords: o.slatCoords, rowInnerHeights: u.rowSyncHeights, onMaxCushionWidth: l ? null : this.handleMaxCushionWidth }), timeBodyContent: (u) => s(qq, { dateProfile: e.dateProfile, clientWidth: u.clientWidth, clientHeight: u.clientHeight, tableMinWidth: u.tableMinWidth, tableColGroupNode: u.tableColGroupNode, expandRows: u.expandRows, tDateProfile: a, rowNodes: O, businessHours: e.businessHours, dateSelection: e.dateSelection, eventStore: e.eventStore, eventUiBases: e.eventUiBases, eventSelection: e.eventSelection, eventDrag: e.eventDrag, eventResize: e.eventResize, resourceStore: e.resourceStore, nextDayThreshold: M.options.nextDayThreshold, rowInnerHeights: u.rowSyncHeights, onSlatCoords: this.handleSlatCoords, onRowCoords: this.handleRowCoords, onScrollLeftRequest: this.handleScrollLeftRequest, onRowHeightChange: u.reportRowHeightChange }) })
+        { superHeaderRendering: n, colSpecs: i, onColWidthChange: this.handleColWidthChange, rowInnerHeights: A.rowSyncHeights }
+      ), spreadsheetBodyRows: (A) => s(x, null, this.renderSpreadsheetRows(O, i, A.rowSyncHeights)), timeCols: d, timeHeaderContent: (A) => s(Wr, { clientWidth: A.clientWidth, clientHeight: A.clientHeight, tableMinWidth: A.tableMinWidth, tableColGroupNode: A.tableColGroupNode, dateProfile: e.dateProfile, tDateProfile: a, slatCoords: o.slatCoords, rowInnerHeights: A.rowSyncHeights, onMaxCushionWidth: l ? null : this.handleMaxCushionWidth }), timeBodyContent: (A) => s(qq, { dateProfile: e.dateProfile, clientWidth: A.clientWidth, clientHeight: A.clientHeight, tableMinWidth: A.tableMinWidth, tableColGroupNode: A.tableColGroupNode, expandRows: A.expandRows, tDateProfile: a, rowNodes: O, businessHours: e.businessHours, dateSelection: e.dateSelection, eventStore: e.eventStore, eventUiBases: e.eventUiBases, eventSelection: e.eventSelection, eventDrag: e.eventDrag, eventResize: e.eventResize, resourceStore: e.resourceStore, nextDayThreshold: M.options.nextDayThreshold, rowInnerHeights: A.rowSyncHeights, onSlatCoords: this.handleSlatCoords, onRowCoords: this.handleRowCoords, onScrollLeftRequest: this.handleScrollLeftRequest, onRowHeightChange: A.reportRowHeightChange }) })
     );
   }
   renderSpreadsheetRows(e, o, M) {
@@ -14684,7 +14684,7 @@ class vq extends kr {
 }
 class Nq extends W0 {
   constructor() {
-    super(...arguments), this.buildDayRanges = y(Or), this.splitter = new xr(), this.slicers = {}, this.joiner = new vq(), this.timeColsRef = j(), this.isHitComboAllowed = (e, o) => this.dayRanges.length === 1 || e.dateSpan.resourceId === o.dateSpan.resourceId;
+    super(...arguments), this.buildDayRanges = y(Or), this.splitter = new xr(), this.slicers = {}, this.joiner = new vq(), this.timeColsRef = F(), this.isHitComboAllowed = (e, o) => this.dayRanges.length === 1 || e.dateSpan.resourceId === o.dateSpan.resourceId;
   }
   render() {
     let { props: e, context: o } = this, { dateEnv: M, options: b } = o, { dateProfile: z, resourceDayTableModel: n } = e, p = this.dayRanges = this.buildDayRanges(n.dayTableModel, z, M), r = this.splitter.splitProps(e);
@@ -14705,8 +14705,8 @@ class Tq extends rr {
     super(...arguments), this.flattenResources = y(_r), this.buildResourceTimeColsModel = y(Bq), this.buildSlatMetas = y(lr);
   }
   render() {
-    let { props: e, context: o } = this, { options: M, dateEnv: b } = o, { dateProfile: z } = e, n = this.allDaySplitter.splitProps(e), p = M.resourceOrder || wM, r = this.flattenResources(e.resourceStore, p), c = this.buildResourceTimeColsModel(z, o.dateProfileGenerator, r, M.datesAboveResources, o), i = this.buildSlatMetas(z.slotMinTime, z.slotMaxTime, M.slotLabelInterval, M.slotDuration, b), { dayMinWidth: a } = M, O = !a, l = a, d = M.dayHeaders && s(wr, { resources: r, dates: c.dayTableModel.headerDates, dateProfile: z, datesRepDistinctDays: !0, renderIntro: O ? this.renderHeadAxis : null }), u = M.allDaySlot !== !1 && ((W) => s(Gr, Object.assign({}, n.allDay, { dateProfile: z, resourceDayTableModel: c, nextDayThreshold: M.nextDayThreshold, tableMinWidth: W.tableMinWidth, colGroupNode: W.tableColGroupNode, renderRowIntro: O ? this.renderTableRowAxis : null, showWeekNumbers: !1, expandRows: !1, headerAlignElRef: this.headerElRef, clientWidth: W.clientWidth, clientHeight: W.clientHeight, forPrint: e.forPrint }, this.getAllDayMaxEventProps()))), A = (W) => s(Nq, Object.assign({}, n.timed, { dateProfile: z, axis: O, slotDuration: M.slotDuration, slatMetas: i, resourceDayTableModel: c, tableColGroupNode: W.tableColGroupNode, tableMinWidth: W.tableMinWidth, clientWidth: W.clientWidth, clientHeight: W.clientHeight, onSlatCoords: this.handleSlatCoords, expandRows: W.expandRows, forPrint: e.forPrint, onScrollTopRequest: this.handleScrollTopRequest }));
-    return l ? this.renderHScrollLayout(d, u, A, c.colCnt, a, i, this.state.slatCoords) : this.renderSimpleLayout(d, u, A);
+    let { props: e, context: o } = this, { options: M, dateEnv: b } = o, { dateProfile: z } = e, n = this.allDaySplitter.splitProps(e), p = M.resourceOrder || wM, r = this.flattenResources(e.resourceStore, p), c = this.buildResourceTimeColsModel(z, o.dateProfileGenerator, r, M.datesAboveResources, o), i = this.buildSlatMetas(z.slotMinTime, z.slotMaxTime, M.slotLabelInterval, M.slotDuration, b), { dayMinWidth: a } = M, O = !a, l = a, d = M.dayHeaders && s(wr, { resources: r, dates: c.dayTableModel.headerDates, dateProfile: z, datesRepDistinctDays: !0, renderIntro: O ? this.renderHeadAxis : null }), A = M.allDaySlot !== !1 && ((u) => s(Gr, Object.assign({}, n.allDay, { dateProfile: z, resourceDayTableModel: c, nextDayThreshold: M.nextDayThreshold, tableMinWidth: u.tableMinWidth, colGroupNode: u.tableColGroupNode, renderRowIntro: O ? this.renderTableRowAxis : null, showWeekNumbers: !1, expandRows: !1, headerAlignElRef: this.headerElRef, clientWidth: u.clientWidth, clientHeight: u.clientHeight, forPrint: e.forPrint }, this.getAllDayMaxEventProps()))), q = (u) => s(Nq, Object.assign({}, n.timed, { dateProfile: z, axis: O, slotDuration: M.slotDuration, slatMetas: i, resourceDayTableModel: c, tableColGroupNode: u.tableColGroupNode, tableMinWidth: u.tableMinWidth, clientWidth: u.clientWidth, clientHeight: u.clientHeight, onSlatCoords: this.handleSlatCoords, expandRows: u.expandRows, forPrint: e.forPrint, onScrollTopRequest: this.handleScrollTopRequest }));
+    return l ? this.renderHScrollLayout(d, A, q, c.colCnt, a, i, this.state.slatCoords) : this.renderSimpleLayout(d, A, q);
   }
 }
 function Bq(t, e, o, M, b) {
@@ -15069,7 +15069,7 @@ var Sz = (
       var e = this.gettext;
       if (!(this.options.freq in t.IMPLEMENTED))
         return e("RRule error: Unable to fully convert this rrule to text");
-      if (this.text = [e("every")], this[X.FREQUENCIES[this.options.freq]](), this.options.until) {
+      if (this.text = [e("every")], this[k.FREQUENCIES[this.options.freq]](), this.options.until) {
         this.add(e("until"));
         var o = this.options.until;
         this.add(this.dateFormatter(o.getUTCFullYear(), this.language.monthNames[o.getUTCMonth()], o.getUTCDate()));
@@ -15214,27 +15214,27 @@ function Mc(t, e) {
       throw new Error("Unexpected end");
     switch (M.symbol) {
       case "day(s)":
-        o.freq = X.DAILY, M.nextSymbol() && (n(), a());
+        o.freq = k.DAILY, M.nextSymbol() && (n(), a());
         break;
       // FIXME Note: every 2 weekdays != every two weeks on weekdays.
       // DAILY on weekdays is not a valid rule
       case "weekday(s)":
-        o.freq = X.WEEKLY, o.byweekday = [X.MO, X.TU, X.WE, X.TH, X.FR], M.nextSymbol(), n(), a();
+        o.freq = k.WEEKLY, o.byweekday = [k.MO, k.TU, k.WE, k.TH, k.FR], M.nextSymbol(), n(), a();
         break;
       case "week(s)":
-        o.freq = X.WEEKLY, M.nextSymbol() && (z(), n(), a());
+        o.freq = k.WEEKLY, M.nextSymbol() && (z(), n(), a());
         break;
       case "hour(s)":
-        o.freq = X.HOURLY, M.nextSymbol() && (z(), a());
+        o.freq = k.HOURLY, M.nextSymbol() && (z(), a());
         break;
       case "minute(s)":
-        o.freq = X.MINUTELY, M.nextSymbol() && (z(), a());
+        o.freq = k.MINUTELY, M.nextSymbol() && (z(), a());
         break;
       case "month(s)":
-        o.freq = X.MONTHLY, M.nextSymbol() && (z(), a());
+        o.freq = k.MONTHLY, M.nextSymbol() && (z(), a());
         break;
       case "year(s)":
-        o.freq = X.YEARLY, M.nextSymbol() && (z(), a());
+        o.freq = k.YEARLY, M.nextSymbol() && (z(), a());
         break;
       case "monday":
       case "tuesday":
@@ -15243,9 +15243,9 @@ function Mc(t, e) {
       case "friday":
       case "saturday":
       case "sunday":
-        o.freq = X.WEEKLY;
+        o.freq = k.WEEKLY;
         var l = M.symbol.substr(0, 2).toUpperCase();
-        if (o.byweekday = [X[l]], !M.nextSymbol())
+        if (o.byweekday = [k[l]], !M.nextSymbol())
           return;
         for (; M.accept("comma"); ) {
           if (M.isDone())
@@ -15253,7 +15253,7 @@ function Mc(t, e) {
           var d = r();
           if (!d)
             throw new Error("Unexpected symbol " + M.symbol + ", expected weekday");
-          o.byweekday.push(X[d]), M.nextSymbol();
+          o.byweekday.push(k[d]), M.nextSymbol();
         }
         n(), i(), a();
         break;
@@ -15269,15 +15269,15 @@ function Mc(t, e) {
       case "october":
       case "november":
       case "december":
-        if (o.freq = X.YEARLY, o.bymonth = [p()], !M.nextSymbol())
+        if (o.freq = k.YEARLY, o.bymonth = [p()], !M.nextSymbol())
           return;
         for (; M.accept("comma"); ) {
           if (M.isDone())
             throw new Error("Unexpected end");
-          var u = p();
-          if (!u)
+          var A = p();
+          if (!A)
             throw new Error("Unexpected symbol " + M.symbol + ", expected month");
-          o.bymonth.push(u), M.nextSymbol();
+          o.bymonth.push(A), M.nextSymbol();
         }
         z(), a();
         break;
@@ -15289,25 +15289,25 @@ function Mc(t, e) {
     var O = M.accept("on"), l = M.accept("the");
     if (O || l)
       do {
-        var d = c(), u = r(), A = p();
+        var d = c(), A = r(), q = p();
         if (d)
-          u ? (M.nextSymbol(), o.byweekday || (o.byweekday = []), o.byweekday.push(X[u].nth(d))) : (o.bymonthday || (o.bymonthday = []), o.bymonthday.push(d), M.accept("day(s)"));
-        else if (u)
-          M.nextSymbol(), o.byweekday || (o.byweekday = []), o.byweekday.push(X[u]);
+          A ? (M.nextSymbol(), o.byweekday || (o.byweekday = []), o.byweekday.push(k[A].nth(d))) : (o.bymonthday || (o.bymonthday = []), o.bymonthday.push(d), M.accept("day(s)"));
+        else if (A)
+          M.nextSymbol(), o.byweekday || (o.byweekday = []), o.byweekday.push(k[A]);
         else if (M.symbol === "weekday(s)")
-          M.nextSymbol(), o.byweekday || (o.byweekday = [X.MO, X.TU, X.WE, X.TH, X.FR]);
+          M.nextSymbol(), o.byweekday || (o.byweekday = [k.MO, k.TU, k.WE, k.TH, k.FR]);
         else if (M.symbol === "week(s)") {
           M.nextSymbol();
-          var W = M.acceptNumber();
-          if (!W)
+          var u = M.acceptNumber();
+          if (!u)
             throw new Error("Unexpected symbol " + M.symbol + ", expected week number");
-          for (o.byweekno = [parseInt(W[0], 10)]; M.accept("comma"); ) {
-            if (W = M.acceptNumber(), !W)
+          for (o.byweekno = [parseInt(u[0], 10)]; M.accept("comma"); ) {
+            if (u = M.acceptNumber(), !u)
               throw new Error("Unexpected symbol " + M.symbol + "; expected monthday");
-            o.byweekno.push(parseInt(W[0], 10));
+            o.byweekno.push(parseInt(u[0], 10));
           }
-        } else if (A)
-          M.nextSymbol(), o.bymonth || (o.bymonth = []), o.bymonth.push(A);
+        } else if (q)
+          M.nextSymbol(), o.bymonth || (o.bymonth = []), o.bymonth.push(q);
         else
           return;
       } while (M.accept("comma") || M.accept("the") || M.accept("on"));
@@ -15416,7 +15416,7 @@ function IM(t) {
   return t < Q.HOURLY;
 }
 var Hq = function(t, e) {
-  return e === void 0 && (e = Y2), new X(Mc(t, e) || void 0);
+  return e === void 0 && (e = Y2), new k(Mc(t, e) || void 0);
 }, Se = [
   "count",
   "until",
@@ -15546,9 +15546,9 @@ function bc(t) {
 }
 function Gq(t) {
   var e = X0(X0({}, PM), bc(t));
-  if (l0(e.byeaster) && (e.freq = X.YEARLY), !(l0(e.freq) && X.FREQUENCIES[e.freq]))
+  if (l0(e.byeaster) && (e.freq = k.YEARLY), !(l0(e.freq) && k.FREQUENCIES[e.freq]))
     throw new Error("Invalid frequency: ".concat(e.freq, " ").concat(t.freq));
-  if (e.dtstart || (e.dtstart = new Date((/* @__PURE__ */ new Date()).setMilliseconds(0))), l0(e.wkst) ? Z0(e.wkst) || (e.wkst = e.wkst.weekday) : e.wkst = X.MO.weekday, l0(e.bysetpos)) {
+  if (e.dtstart || (e.dtstart = new Date((/* @__PURE__ */ new Date()).setMilliseconds(0))), l0(e.wkst) ? Z0(e.wkst) || (e.wkst = e.wkst.weekday) : e.wkst = k.MO.weekday, l0(e.bysetpos)) {
     Z0(e.bysetpos) && (e.bysetpos = [e.bysetpos]);
     for (var o = 0; o < e.bysetpos.length; o++) {
       var M = e.bysetpos[o];
@@ -15558,13 +15558,13 @@ function Gq(t) {
   }
   if (!(e.byweekno || u0(e.byweekno) || u0(e.byyearday) || e.bymonthday || u0(e.bymonthday) || l0(e.byweekday) || l0(e.byeaster)))
     switch (e.freq) {
-      case X.YEARLY:
+      case k.YEARLY:
         e.bymonth || (e.bymonth = e.dtstart.getUTCMonth() + 1), e.bymonthday = e.dtstart.getUTCDate();
         break;
-      case X.MONTHLY:
+      case k.MONTHLY:
         e.bymonthday = e.dtstart.getUTCDate();
         break;
-      case X.WEEKLY:
+      case k.WEEKLY:
         e.byweekday = [Le(e.dtstart)];
         break;
     }
@@ -15584,7 +15584,7 @@ function Gq(t) {
   else if (vz(e.byweekday))
     e.byweekday = [v0.fromStr(e.byweekday).weekday], e.bynweekday = null;
   else if (e.byweekday instanceof v0)
-    !e.byweekday.n || e.freq > X.MONTHLY ? (e.byweekday = [e.byweekday.weekday], e.bynweekday = null) : (e.bynweekday = [[e.byweekday.weekday, e.byweekday.n]], e.byweekday = null);
+    !e.byweekday.n || e.freq > k.MONTHLY ? (e.byweekday = [e.byweekday.weekday], e.bynweekday = null) : (e.bynweekday = [[e.byweekday.weekday, e.byweekday.n]], e.byweekday = null);
   else {
     for (var n = [], p = [], o = 0; o < e.byweekday.length; o++) {
       var r = e.byweekday[o];
@@ -15595,11 +15595,11 @@ function Gq(t) {
         n.push(v0.fromStr(r).weekday);
         continue;
       }
-      !r.n || e.freq > X.MONTHLY ? n.push(r.weekday) : p.push([r.weekday, r.n]);
+      !r.n || e.freq > k.MONTHLY ? n.push(r.weekday) : p.push([r.weekday, r.n]);
     }
     e.byweekday = u0(n) ? n : null, e.bynweekday = u0(p) ? p : null;
   }
-  return l0(e.byhour) ? Z0(e.byhour) && (e.byhour = [e.byhour]) : e.byhour = e.freq < X.HOURLY ? [e.dtstart.getUTCHours()] : null, l0(e.byminute) ? Z0(e.byminute) && (e.byminute = [e.byminute]) : e.byminute = e.freq < X.MINUTELY ? [e.dtstart.getUTCMinutes()] : null, l0(e.bysecond) ? Z0(e.bysecond) && (e.bysecond = [e.bysecond]) : e.bysecond = e.freq < X.SECONDLY ? [e.dtstart.getUTCSeconds()] : null, { parsedOptions: e };
+  return l0(e.byhour) ? Z0(e.byhour) && (e.byhour = [e.byhour]) : e.byhour = e.freq < k.HOURLY ? [e.dtstart.getUTCHours()] : null, l0(e.byminute) ? Z0(e.byminute) && (e.byminute = [e.byminute]) : e.byminute = e.freq < k.MINUTELY ? [e.dtstart.getUTCMinutes()] : null, l0(e.bysecond) ? Z0(e.bysecond) && (e.bysecond = [e.bysecond]) : e.bysecond = e.freq < k.SECONDLY ? [e.dtstart.getUTCSeconds()] : null, { parsedOptions: e };
 }
 function Yq(t) {
   var e = t.dtstart.getTime() % 1e3;
@@ -15742,7 +15742,7 @@ function Do(t) {
       if (!(!l0(p) || S0(p) && !p.length)) {
         switch (n) {
           case "FREQ":
-            r = X.FREQUENCIES[t.freq];
+            r = k.FREQUENCIES[t.freq];
             break;
           case "WKST":
             Z0(p) ? r = new v0(p).toString() : r = p.toString();
@@ -15770,8 +15770,8 @@ function Do(t) {
       }
     }
   var a = e.map(function(l) {
-    var d = l[0], u = l[1];
-    return "".concat(d, "=").concat(u.toString());
+    var d = l[0], A = l[1];
+    return "".concat(d, "=").concat(A.toString());
   }).join(";"), O = "";
   return a !== "" && (O = "RRULE:".concat(a)), [o, O].filter(function(l) {
     return !!l;
@@ -15834,18 +15834,18 @@ function Of(t, e) {
   var r, c, i = r = x0(7 - n + e.wkst, 7);
   i >= 4 ? (i = 0, c = p.yearlen + x0(n - e.wkst, 7)) : c = M - i;
   for (var a = Math.floor(c / 7), O = x0(c, 7), l = Math.floor(a + O / 4), d = 0; d < e.byweekno.length; d++) {
-    var u = e.byweekno[d];
-    if (u < 0 && (u += l + 1), u > 0 && u <= l) {
-      var A = void 0;
-      u > 1 ? (A = i + (u - 1) * 7, i !== r && (A -= 7 - r)) : A = i;
-      for (var W = 0; W < 7 && (p.wnomask[A] = 1, A++, p.wdaymask[A] !== e.wkst); W++)
+    var A = e.byweekno[d];
+    if (A < 0 && (A += l + 1), A > 0 && A <= l) {
+      var q = void 0;
+      A > 1 ? (q = i + (A - 1) * 7, i !== r && (q -= 7 - r)) : q = i;
+      for (var u = 0; u < 7 && (p.wnomask[q] = 1, q++, p.wdaymask[q] !== e.wkst); u++)
         ;
     }
   }
   if (o0(e.byweekno, 1)) {
-    var A = i + l * 7;
-    if (i !== r && (A -= 7 - r), A < M)
-      for (var d = 0; d < 7 && (p.wnomask[A] = 1, A += 1, p.wdaymask[A] !== e.wkst); d++)
+    var q = i + l * 7;
+    if (i !== r && (q -= 7 - r), q < M)
+      for (var d = 0; d < 7 && (p.wnomask[q] = 1, q += 1, p.wdaymask[q] !== e.wkst); d++)
         ;
   }
   if (i) {
@@ -15853,12 +15853,12 @@ function Of(t, e) {
     if (o0(e.byweekno, -1))
       h = -1;
     else {
-      var L = Le(ee(t - 1, 1, 1)), T = x0(7 - L.valueOf() + e.wkst, 7), x = Fe(t - 1) ? 366 : 365, C = void 0;
-      T >= 4 ? (T = 0, C = x + x0(L - e.wkst, 7)) : C = M - i, h = Math.floor(52 + x0(C, 7) / 4);
+      var g = Le(ee(t - 1, 1, 1)), B = x0(7 - g.valueOf() + e.wkst, 7), C = Fe(t - 1) ? 366 : 365, X = void 0;
+      B >= 4 ? (B = 0, X = C + x0(g - e.wkst, 7)) : X = M - i, h = Math.floor(52 + x0(X, 7) / 4);
     }
     if (o0(e.byweekno, h))
-      for (var A = 0; A < i; A++)
-        p.wnomask[A] = 1;
+      for (var q = 0; q < i; q++)
+        p.wnomask[q] = 1;
   }
   return p;
 }
@@ -15884,27 +15884,27 @@ function df(t, e, o, M, b, z) {
     lastmonth: e,
     nwdaymask: []
   }, p = [];
-  if (z.freq === X.YEARLY)
+  if (z.freq === k.YEARLY)
     if (e1(z.bymonth))
       p = [[0, o]];
     else
       for (var r = 0; r < z.bymonth.length; r++)
         e = z.bymonth[r], p.push(M.slice(e - 1, e + 1));
-  else z.freq === X.MONTHLY && (p = [M.slice(e - 1, e + 1)]);
+  else z.freq === k.MONTHLY && (p = [M.slice(e - 1, e + 1)]);
   if (e1(p))
     return n;
   n.nwdaymask = V(0, o);
   for (var r = 0; r < p.length; r++)
     for (var c = p[r], i = c[0], a = c[1] - 1, O = 0; O < z.bynweekday.length; O++) {
-      var l = void 0, d = z.bynweekday[O], u = d[0], A = d[1];
-      A < 0 ? (l = a + (A + 1) * 7, l -= x0(b[l] - u, 7)) : (l = i + (A - 1) * 7, l += x0(7 - b[l] + u, 7)), i <= l && l <= a && (n.nwdaymask[l] = 1);
+      var l = void 0, d = z.bynweekday[O], A = d[0], q = d[1];
+      q < 0 ? (l = a + (q + 1) * 7, l -= x0(b[l] - A, 7)) : (l = i + (q - 1) * 7, l += x0(7 - b[l] + A, 7)), i <= l && l <= a && (n.nwdaymask[l] = 1);
     }
   return n;
 }
 function Af(t, e) {
   e === void 0 && (e = 0);
-  var o = t % 19, M = Math.floor(t / 100), b = t % 100, z = Math.floor(M / 4), n = M % 4, p = Math.floor((M + 8) / 25), r = Math.floor((M - p + 1) / 3), c = Math.floor(19 * o + M - z - r + 15) % 30, i = Math.floor(b / 4), a = b % 4, O = Math.floor(32 + 2 * n + 2 * i - c - a) % 7, l = Math.floor((o + 11 * c + 22 * O) / 451), d = Math.floor((c + O - 7 * l + 114) / 31), u = (c + O - 7 * l + 114) % 31 + 1, A = Date.UTC(t, d - 1, u + e), W = Date.UTC(t, 0, 1);
-  return [Math.ceil((A - W) / (1e3 * 60 * 60 * 24))];
+  var o = t % 19, M = Math.floor(t / 100), b = t % 100, z = Math.floor(M / 4), n = M % 4, p = Math.floor((M + 8) / 25), r = Math.floor((M - p + 1) / 3), c = Math.floor(19 * o + M - z - r + 15) % 30, i = Math.floor(b / 4), a = b % 4, O = Math.floor(32 + 2 * n + 2 * i - c - a) % 7, l = Math.floor((o + 11 * c + 22 * O) / 451), d = Math.floor((c + O - 7 * l + 114) / 31), A = (c + O - 7 * l + 114) % 31 + 1, q = Date.UTC(t, d - 1, A + e), u = Date.UTC(t, 0, 1);
+  return [Math.ceil((q - u) / (1e3 * 60 * 60 * 24))];
 }
 var uf = (
   /** @class */
@@ -16051,8 +16051,8 @@ function qf(t, e, o, M, b, z) {
     }
     var d = void 0;
     r < 0 ? d = a.slice(r)[0] : d = a[r];
-    var u = e[c], A = tc(b.yearordinal + d), W = oc(A, u);
-    o0(n, W) || n.push(W);
+    var A = e[c], q = tc(b.yearordinal + d), u = oc(q, A);
+    o0(n, u) || n.push(u);
   }
   return Je(n), n;
 }
@@ -16063,34 +16063,34 @@ function zc(t, e) {
   var r = Fq.fromDate(o), c = new uf(e);
   c.rebuild(r.year, r.month);
   for (var i = hf(c, r, e); ; ) {
-    var a = c.getdayset(M)(r.year, r.month, r.day), O = a[0], l = a[1], d = a[2], u = Wf(O, l, d, c, e);
+    var a = c.getdayset(M)(r.year, r.month, r.day), O = a[0], l = a[1], d = a[2], A = Wf(O, l, d, c, e);
     if (u0(n))
-      for (var A = qf(n, i, l, d, c, O), W = 0; W < A.length; W++) {
-        var h = A[W];
+      for (var q = qf(n, i, l, d, c, O), u = 0; u < q.length; u++) {
+        var h = q[u];
         if (z && h > z)
           return a1(t);
         if (h >= o) {
-          var L = Xz(h, e);
-          if (!t.accept(L) || p && (--p, !p))
+          var g = Xz(h, e);
+          if (!t.accept(g) || p && (--p, !p))
             return a1(t);
         }
       }
     else
-      for (var W = l; W < d; W++) {
-        var T = O[W];
-        if (l0(T))
-          for (var x = tc(c.yearordinal + T), C = 0; C < i.length; C++) {
-            var G = i[C], h = oc(x, G);
+      for (var u = l; u < d; u++) {
+        var B = O[u];
+        if (l0(B))
+          for (var C = tc(c.yearordinal + B), X = 0; X < i.length; X++) {
+            var j = i[X], h = oc(C, j);
             if (z && h > z)
               return a1(t);
             if (h >= o) {
-              var L = Xz(h, e);
-              if (!t.accept(L) || p && (--p, !p))
+              var g = Xz(h, e);
+              if (!t.accept(g) || p && (--p, !p))
                 return a1(t);
             }
           }
       }
-    if (e.interval === 0 || (r.add(e, u), r.year > Zr))
+    if (e.interval === 0 || (r.add(e, A), r.year > Zr))
       return a1(t);
     IM(M) || (i = c.gettimeset(M)(r.hour, r.minute, r.second, 0)), c.rebuild(r.year, r.month);
   }
@@ -16114,7 +16114,7 @@ function Wf(t, e, o, M, b) {
 }
 function hf(t, e, o) {
   var M = o.freq, b = o.byhour, z = o.byminute, n = o.bysecond;
-  return IM(M) ? Yq(o) : M >= X.HOURLY && u0(b) && !o0(b, e.hour) || M >= X.MINUTELY && u0(z) && !o0(z, e.minute) || M >= X.SECONDLY && u0(n) && !o0(n, e.second) ? [] : t.gettimeset(M)(e.hour, e.minute, e.second, e.millisecond);
+  return IM(M) ? Yq(o) : M >= k.HOURLY && u0(b) && !o0(b, e.hour) || M >= k.MINUTELY && u0(z) && !o0(z, e.minute) || M >= k.SECONDLY && u0(n) && !o0(n, e.second) ? [] : t.gettimeset(M)(e.hour, e.minute, e.second, e.millisecond);
 }
 var G0 = {
   MO: new v0(0),
@@ -16144,7 +16144,7 @@ var G0 = {
   byminute: null,
   bysecond: null,
   byeaster: null
-}, Rf = Object.keys(PM), X = (
+}, Rf = Object.keys(PM), k = (
   /** @class */
   (function() {
     function t(e, o) {
@@ -16217,8 +16217,8 @@ function mf(t, e, o, M, b, z) {
   var n = {}, p = t.accept;
   function r(O, l) {
     o.forEach(function(d) {
-      d.between(O, l, !0).forEach(function(u) {
-        n[Number(u)] = !0;
+      d.between(O, l, !0).forEach(function(A) {
+        n[Number(A)] = !0;
       });
     });
   }
@@ -16265,7 +16265,7 @@ function gf(t, e) {
   return c.forEach(function(i) {
     var a;
     if (i) {
-      var O = Nf(i), l = O.name, d = O.parms, u = O.value;
+      var O = Nf(i), l = O.name, d = O.parms, A = O.value;
       switch (l.toUpperCase()) {
         case "RRULE":
           if (d.length)
@@ -16273,16 +16273,16 @@ function gf(t, e) {
           o.push(Co(i));
           break;
         case "RDATE":
-          var A = (a = /RDATE(?:;TZID=([^:=]+))?/i.exec(i)) !== null && a !== void 0 ? a : [], W = A[1];
-          W && !r && (r = W), M = M.concat(xz(u, d));
+          var q = (a = /RDATE(?:;TZID=([^:=]+))?/i.exec(i)) !== null && a !== void 0 ? a : [], u = q[1];
+          u && !r && (r = u), M = M.concat(xz(A, d));
           break;
         case "EXRULE":
           if (d.length)
             throw new Error("unsupported EXRULE parm: ".concat(d.join(",")));
-          b.push(Co(u));
+          b.push(Co(A));
           break;
         case "EXDATE":
-          z = z.concat(xz(u, d));
+          z = z.concat(xz(A, d));
           break;
         case "DTSTART":
           break;
@@ -16304,17 +16304,17 @@ function Lf(t, e) {
   if (e.compatible && (e.forceset = !0, e.unfold = !0), e.forceset || M.length > 1 || b.length || z.length || n.length) {
     var i = new nc(c);
     return i.dtstart(p), i.tzid(r || void 0), M.forEach(function(O) {
-      i.rrule(new X(Mo(O, p, r), c));
+      i.rrule(new k(Mo(O, p, r), c));
     }), b.forEach(function(O) {
       i.rdate(O);
     }), z.forEach(function(O) {
-      i.exrule(new X(Mo(O, p, r), c));
+      i.exrule(new k(Mo(O, p, r), c));
     }), n.forEach(function(O) {
       i.exdate(O);
     }), e.compatible && e.dtstart && i.rdate(p), i;
   }
   var a = M[0] || {};
-  return new X(Mo(a, a.dtstart || e.dtstart || p, a.tzid || e.tzid || r), c);
+  return new k(Mo(a, a.dtstart || e.dtstart || p, a.tzid || e.tzid || r), c);
 }
 function Xo(t, e) {
   return e === void 0 && (e = {}), Lf(t, yf(e));
@@ -16450,10 +16450,10 @@ var nc = (
         return o.exdate(new Date(M.getTime()));
       }), o;
     }, e;
-  })(X)
+  })(k)
 );
 function Iz(t, e) {
-  if (!(t instanceof X))
+  if (!(t instanceof k))
     throw new TypeError(String(t) + " is not RRule instance");
   o0(e.map(String), String(t)) || e.push(t);
 }
@@ -16529,7 +16529,7 @@ function Uz(t, e) {
     return n;
   }
   let z = Object.assign(Object.assign({}, t), { dtstart: b(t.dtstart), until: b(t.until), freq: $2(t.freq), wkst: t.wkst == null ? (e.weekDow - 1 + 7) % 7 : $2(t.wkst), byweekday: Df(t.byweekday) });
-  return { rrule: new X(z), isTimeSpecified: o, isTimeZoneSpecified: M };
+  return { rrule: new k(z), isTimeSpecified: o, isTimeZoneSpecified: M };
 }
 function wf(t) {
   let e = Xo(t, { forceset: !0 }), o = Cf(t);
@@ -16547,13 +16547,13 @@ function Df(t) {
   return Array.isArray(t) ? t.map($2) : $2(t);
 }
 function $2(t) {
-  return typeof t == "string" ? X[t.toUpperCase()] : t;
+  return typeof t == "string" ? k[t.toUpperCase()] : t;
 }
 const Xf = {
-  rrule: f,
-  exrule: f,
-  exdate: f,
-  duration: P
+  rrule: W,
+  exrule: W,
+  exdate: W,
+  duration: H
 };
 var kf = a0({
   name: "@fullcalendar/rrule",
@@ -16633,7 +16633,7 @@ function _f() {
     weekdayMismatch: !1
   };
 }
-function I(t) {
+function P(t) {
   return t._pf == null && (t._pf = _f()), t._pf;
 }
 var ko;
@@ -16646,7 +16646,7 @@ Array.prototype.some ? ko = Array.prototype.some : ko = function(t) {
 };
 function UM(t) {
   var e = null, o = !1, M = t._d && !isNaN(t._d.getTime());
-  if (M && (e = I(t), o = ko.call(e.parsedDateParts, function(b) {
+  if (M && (e = P(t), o = ko.call(e.parsedDateParts, function(b) {
     return b != null;
   }), M = e.overflow < 0 && !e.empty && !e.invalidEra && !e.invalidMonth && !e.invalidWeekday && !e.weekdayMismatch && !e.nullInput && !e.invalidFormat && !e.userInvalidated && (!e.meridiem || e.meridiem && o), t._strict && (M = M && e.charsLeftOver === 0 && e.unusedTokens.length === 0 && e.bigHour === void 0)), Object.isFrozen == null || !Object.isFrozen(t))
     t._isValid = M;
@@ -16656,12 +16656,12 @@ function UM(t) {
 }
 function Rt(t) {
   var e = r1(NaN);
-  return t != null ? E1(I(e), t) : I(e).userInvalidated = !0, e;
+  return t != null ? E1(P(e), t) : P(e).userInvalidated = !0, e;
 }
 var jz = N.momentProperties = [], bo = !1;
 function jM(t, e) {
   var o, M, b, z = jz.length;
-  if (T0(e._isAMomentObject) || (t._isAMomentObject = e._isAMomentObject), T0(e._i) || (t._i = e._i), T0(e._f) || (t._f = e._f), T0(e._l) || (t._l = e._l), T0(e._strict) || (t._strict = e._strict), T0(e._tzm) || (t._tzm = e._tzm), T0(e._isUTC) || (t._isUTC = e._isUTC), T0(e._offset) || (t._offset = e._offset), T0(e._pf) || (t._pf = I(e)), T0(e._locale) || (t._locale = e._locale), z > 0)
+  if (T0(e._isAMomentObject) || (t._isAMomentObject = e._isAMomentObject), T0(e._i) || (t._i = e._i), T0(e._f) || (t._f = e._f), T0(e._l) || (t._l = e._l), T0(e._strict) || (t._strict = e._strict), T0(e._tzm) || (t._tzm = e._tzm), T0(e._isUTC) || (t._isUTC = e._isUTC), T0(e._offset) || (t._offset = e._offset), T0(e._pf) || (t._pf = P(e)), T0(e._locale) || (t._locale = e._locale), z > 0)
     for (o = 0; o < z; o++)
       M = jz[o], b = e[M], T0(b) || (t[M] = b);
   return t;
@@ -17121,7 +17121,7 @@ t0(["M", "MM"], function(t, e) {
 });
 t0(["MMM", "MMMM"], function(t, e, o, M) {
   var b = o._locale.monthsParse(t, M, o._strict);
-  b != null ? e[l1] = b : I(o).invalidMonth = t;
+  b != null ? e[l1] = b : P(o).invalidMonth = t;
 });
 var l5 = "January_February_March_April_May_June_July_August_September_October_November_December".split(
   "_"
@@ -17291,7 +17291,7 @@ S("dddd", function(t, e) {
 });
 O2(["dd", "ddd", "dddd"], function(t, e, o, M) {
   var b = o._locale.weekdaysParse(t, M, o._strict);
-  b != null ? e.d = b : I(o).invalidWeekday = t;
+  b != null ? e.d = b : P(o).invalidWeekday = t;
 });
 O2(["d", "e", "E"], function(t, e, o, M) {
   e[M] = U(t);
@@ -17457,15 +17457,15 @@ t0(["a", "A"], function(t, e, o) {
   o._isPm = o._locale.isPM(t), o._meridiem = t;
 });
 t0(["h", "hh"], function(t, e, o) {
-  e[A0] = U(t), I(o).bigHour = !0;
+  e[A0] = U(t), P(o).bigHour = !0;
 });
 t0("hmm", function(t, e, o) {
   var M = t.length - 2;
-  e[A0] = U(t.substr(0, M)), e[Y0] = U(t.substr(M)), I(o).bigHour = !0;
+  e[A0] = U(t.substr(0, M)), e[Y0] = U(t.substr(M)), P(o).bigHour = !0;
 });
 t0("hmmss", function(t, e, o) {
   var M = t.length - 4, b = t.length - 2;
-  e[A0] = U(t.substr(0, M)), e[Y0] = U(t.substr(M, 2)), e[d1] = U(t.substr(b)), I(o).bigHour = !0;
+  e[A0] = U(t.substr(0, M)), e[Y0] = U(t.substr(M, 2)), e[d1] = U(t.substr(b)), P(o).bigHour = !0;
 });
 t0("Hmm", function(t, e, o) {
   var M = t.length - 2;
@@ -17587,7 +17587,7 @@ function bW() {
 }
 function ob(t) {
   var e, o = t._a;
-  return o && I(t).overflow === -2 && (e = o[l1] < 0 || o[l1] > 11 ? l1 : o[t1] < 1 || o[t1] > $M(o[y0], o[l1]) ? t1 : o[A0] < 0 || o[A0] > 24 || o[A0] === 24 && (o[Y0] !== 0 || o[d1] !== 0 || o[Y1] !== 0) ? A0 : o[Y0] < 0 || o[Y0] > 59 ? Y0 : o[d1] < 0 || o[d1] > 59 ? d1 : o[Y1] < 0 || o[Y1] > 999 ? Y1 : -1, I(t)._overflowDayOfYear && (e < y0 || e > t1) && (e = t1), I(t)._overflowWeeks && e === -1 && (e = r5), I(t)._overflowWeekday && e === -1 && (e = c5), I(t).overflow = e), t;
+  return o && P(t).overflow === -2 && (e = o[l1] < 0 || o[l1] > 11 ? l1 : o[t1] < 1 || o[t1] > $M(o[y0], o[l1]) ? t1 : o[A0] < 0 || o[A0] > 24 || o[A0] === 24 && (o[Y0] !== 0 || o[d1] !== 0 || o[Y1] !== 0) ? A0 : o[Y0] < 0 || o[Y0] > 59 ? Y0 : o[d1] < 0 || o[d1] > 59 ? d1 : o[Y1] < 0 || o[Y1] > 999 ? Y1 : -1, P(t)._overflowDayOfYear && (e < y0 || e > t1) && (e = t1), P(t)._overflowWeeks && e === -1 && (e = r5), P(t)._overflowWeekday && e === -1 && (e = c5), P(t).overflow = e), t;
 }
 var zW = /^\s*((?:[+-]\d{6}|\d{4})-(?:\d\d-\d\d|W\d\d-\d|W\d\d|\d\d\d|\d\d))(?:(T| )(\d\d(?::\d\d(?::\d\d(?:[.,]\d+)?)?)?)([+-]\d\d(?::?\d\d)?|\s*Z)?)?$/, nW = /^\s*((?:[+-]\d{6}|\d{4})(?:\d\d\d\d|W\d\d\d|W\d\d|\d\d\d|\d\d|))(?:(T| )(\d\d(?:\d\d(?:\d\d(?:[.,]\d+)?)?)?)([+-]\d\d(?::?\d\d)?|\s*Z)?)?$/, pW = /Z|[+-]\d\d(?::?\d\d)?/, m2 = [
   ["YYYYYY-MM-DD", /[+-]\d{6}-\d\d-\d\d/],
@@ -17628,7 +17628,7 @@ var zW = /^\s*((?:[+-]\d{6}|\d{4})-(?:\d\d-\d\d|W\d\d-\d|W\d\d|\d\d\d|\d\d))(?:(
 function Nc(t) {
   var e, o, M = t._i, b = zW.exec(M) || nW.exec(M), z, n, p, r, c = m2.length, i = no.length;
   if (b) {
-    for (I(t).iso = !0, e = 0, o = c; e < o; e++)
+    for (P(t).iso = !0, e = 0, o = c; e < o; e++)
       if (m2[e][1].exec(b[1])) {
         n = m2[e][0], z = m2[e][2] !== !1;
         break;
@@ -17688,7 +17688,7 @@ function lW(t, e, o) {
       e[2]
     ).getDay();
     if (M !== b)
-      return I(o).weekdayMismatch = !0, o._isValid = !1, !1;
+      return P(o).weekdayMismatch = !0, o._isValid = !1, !1;
   }
   return !0;
 }
@@ -17712,7 +17712,7 @@ function Tc(t) {
       e[7]
     ), !lW(e[1], o, t))
       return;
-    t._a = o, t._tzm = dW(e[8], e[9], e[10]), t._d = t2.apply(null, t._a), t._d.setUTCMinutes(t._d.getUTCMinutes() - t._tzm), I(t).rfc2822 = !0;
+    t._a = o, t._tzm = dW(e[8], e[9], e[10]), t._d = t2.apply(null, t._a), t._d.setUTCMinutes(t._d.getUTCMinutes() - t._tzm), P(t).rfc2822 = !0;
   } else
     t._isValid = !1;
 }
@@ -17752,14 +17752,14 @@ function uW(t) {
 function Mb(t) {
   var e, o, M = [], b, z, n;
   if (!t._d) {
-    for (b = uW(t), t._w && t._a[t1] == null && t._a[l1] == null && qW(t), t._dayOfYear != null && (n = ce(t._a[y0], b[y0]), (t._dayOfYear > Ge(n) || t._dayOfYear === 0) && (I(t)._overflowDayOfYear = !0), o = t2(n, 0, t._dayOfYear), t._a[l1] = o.getUTCMonth(), t._a[t1] = o.getUTCDate()), e = 0; e < 3 && t._a[e] == null; ++e)
+    for (b = uW(t), t._w && t._a[t1] == null && t._a[l1] == null && qW(t), t._dayOfYear != null && (n = ce(t._a[y0], b[y0]), (t._dayOfYear > Ge(n) || t._dayOfYear === 0) && (P(t)._overflowDayOfYear = !0), o = t2(n, 0, t._dayOfYear), t._a[l1] = o.getUTCMonth(), t._a[t1] = o.getUTCDate()), e = 0; e < 3 && t._a[e] == null; ++e)
       t._a[e] = M[e] = b[e];
     for (; e < 7; e++)
       t._a[e] = M[e] = t._a[e] == null ? e === 2 ? 1 : 0 : t._a[e];
     t._a[A0] === 24 && t._a[Y0] === 0 && t._a[d1] === 0 && t._a[Y1] === 0 && (t._nextDay = !0, t._a[A0] = 0), t._d = (t._useUTC ? t2 : g5).apply(
       null,
       M
-    ), z = t._useUTC ? t._d.getUTCDay() : t._d.getDay(), t._tzm != null && t._d.setUTCMinutes(t._d.getUTCMinutes() - t._tzm), t._nextDay && (t._a[A0] = 24), t._w && typeof t._w.d < "u" && t._w.d !== z && (I(t).weekdayMismatch = !0);
+    ), z = t._useUTC ? t._d.getUTCDay() : t._d.getDay(), t._tzm != null && t._d.setUTCMinutes(t._d.getUTCMinutes() - t._tzm), t._nextDay && (t._a[A0] = 24), t._w && typeof t._w.d < "u" && t._w.d !== z && (P(t).weekdayMismatch = !0);
   }
 }
 function qW(t) {
@@ -17768,7 +17768,7 @@ function qW(t) {
     e.GG,
     t._a[y0],
     o2(n0(), 1, 4).year
-  ), M = ce(e.W, 1), b = ce(e.E, 1), (b < 1 || b > 7) && (r = !0)) : (z = t._locale._week.dow, n = t._locale._week.doy, c = o2(n0(), z, n), o = ce(e.gg, t._a[y0], c.year), M = ce(e.w, c.week), e.d != null ? (b = e.d, (b < 0 || b > 6) && (r = !0)) : e.e != null ? (b = e.e + z, (e.e < 0 || e.e > 6) && (r = !0)) : b = z), M < 1 || M > f1(o, z, n) ? I(t)._overflowWeeks = !0 : r != null ? I(t)._overflowWeekday = !0 : (p = mc(o, M, b, z, n), t._a[y0] = p.year, t._dayOfYear = p.dayOfYear);
+  ), M = ce(e.W, 1), b = ce(e.E, 1), (b < 1 || b > 7) && (r = !0)) : (z = t._locale._week.dow, n = t._locale._week.doy, c = o2(n0(), z, n), o = ce(e.gg, t._a[y0], c.year), M = ce(e.w, c.week), e.d != null ? (b = e.d, (b < 0 || b > 6) && (r = !0)) : e.e != null ? (b = e.e + z, (e.e < 0 || e.e > 6) && (r = !0)) : b = z), M < 1 || M > f1(o, z, n) ? P(t)._overflowWeeks = !0 : r != null ? P(t)._overflowWeekday = !0 : (p = mc(o, M, b, z, n), t._a[y0] = p.year, t._dayOfYear = p.dayOfYear);
 }
 N.ISO_8601 = function() {
 };
@@ -17783,17 +17783,17 @@ function bb(t) {
     Tc(t);
     return;
   }
-  t._a = [], I(t).empty = !0;
+  t._a = [], P(t).empty = !0;
   var e = "" + t._i, o, M, b, z, n, p = e.length, r = 0, c, i;
   for (b = ac(t._f, t._locale).match(GM) || [], i = b.length, o = 0; o < i; o++)
-    z = b[o], M = (e.match(z5(z, t)) || [])[0], M && (n = e.substr(0, e.indexOf(M)), n.length > 0 && I(t).unusedInput.push(n), e = e.slice(
+    z = b[o], M = (e.match(z5(z, t)) || [])[0], M && (n = e.substr(0, e.indexOf(M)), n.length > 0 && P(t).unusedInput.push(n), e = e.slice(
       e.indexOf(M) + M.length
-    ), r += M.length), ue[z] ? (M ? I(t).empty = !1 : I(t).unusedTokens.push(z), p5(z, M, t)) : t._strict && !M && I(t).unusedTokens.push(z);
-  I(t).charsLeftOver = p - r, e.length > 0 && I(t).unusedInput.push(e), t._a[A0] <= 12 && I(t).bigHour === !0 && t._a[A0] > 0 && (I(t).bigHour = void 0), I(t).parsedDateParts = t._a.slice(0), I(t).meridiem = t._meridiem, t._a[A0] = fW(
+    ), r += M.length), ue[z] ? (M ? P(t).empty = !1 : P(t).unusedTokens.push(z), p5(z, M, t)) : t._strict && !M && P(t).unusedTokens.push(z);
+  P(t).charsLeftOver = p - r, e.length > 0 && P(t).unusedInput.push(e), t._a[A0] <= 12 && P(t).bigHour === !0 && t._a[A0] > 0 && (P(t).bigHour = void 0), P(t).parsedDateParts = t._a.slice(0), P(t).meridiem = t._meridiem, t._a[A0] = fW(
     t._locale,
     t._a[A0],
     t._meridiem
-  ), c = I(t).era, c !== null && (t._a[y0] = t._locale.erasConvertYear(c, t._a[y0])), Mb(t), ob(t);
+  ), c = P(t).era, c !== null && (t._a[y0] = t._locale.erasConvertYear(c, t._a[y0])), Mb(t), ob(t);
 }
 function fW(t, e, o) {
   var M;
@@ -17802,11 +17802,11 @@ function fW(t, e, o) {
 function WW(t) {
   var e, o, M, b, z, n, p = !1, r = t._f.length;
   if (r === 0) {
-    I(t).invalidFormat = !0, t._d = /* @__PURE__ */ new Date(NaN);
+    P(t).invalidFormat = !0, t._d = /* @__PURE__ */ new Date(NaN);
     return;
   }
   for (b = 0; b < r; b++)
-    z = 0, n = !1, e = jM({}, t), t._useUTC != null && (e._useUTC = t._useUTC), e._f = t._f[b], bb(e), UM(e) && (n = !0), z += I(e).charsLeftOver, z += I(e).unusedTokens.length * 10, I(e).score = z, p ? z < M && (M = z, o = e) : (M == null || z < M || n) && (M = z, o = e, n && (p = !0));
+    z = 0, n = !1, e = jM({}, t), t._useUTC != null && (e._useUTC = t._useUTC), e._f = t._f[b], bb(e), UM(e) && (n = !0), z += P(e).charsLeftOver, z += P(e).unusedTokens.length * 10, P(e).score = z, p ? z < M && (M = z, o = e) : (M == null || z < M || n) && (M = z, o = e, n && (p = !0));
   E1(t, o || e);
 }
 function hW(t) {
@@ -18404,10 +18404,10 @@ function Lh() {
   return UM(this);
 }
 function yh() {
-  return E1({}, I(this));
+  return E1({}, P(this));
 }
 function vh() {
-  return I(this).overflow;
+  return P(this).overflow;
 }
 function Nh() {
   return {
@@ -18436,7 +18436,7 @@ t0(
   ["N", "NN", "NNN", "NNNN", "NNNNN"],
   function(t, e, o, M) {
     var b = o._locale.erasParse(t, M, o._strict);
-    b ? I(o).era = b : I(o).invalidEra = t;
+    b ? P(o).era = b : P(o).invalidEra = t;
   }
 );
 S("y", Ee);
@@ -18711,103 +18711,103 @@ function e6() {
 function t6() {
   return this._isUTC ? "Coordinated Universal Time" : "";
 }
-var g = a2.prototype;
-g.add = YW;
-g.calendar = eh;
-g.clone = th;
-g.diff = rh;
-g.endOf = qh;
-g.format = sh;
-g.from = Oh;
-g.fromNow = lh;
-g.to = dh;
-g.toNow = Ah;
-g.get = a5;
-g.invalidAt = vh;
-g.isAfter = oh;
-g.isBefore = Mh;
-g.isBetween = bh;
-g.isSame = zh;
-g.isSameOrAfter = nh;
-g.isSameOrBefore = ph;
-g.isValid = Lh;
-g.lang = _c;
-g.locale = xc;
-g.localeData = Ic;
-g.max = LW;
-g.min = gW;
-g.parsingFlags = yh;
-g.set = s5;
-g.startOf = uh;
-g.subtract = VW;
-g.toArray = Rh;
-g.toObject = mh;
-g.toDate = hh;
-g.toISOString = ih;
-g.inspect = ah;
-typeof Symbol < "u" && Symbol.for != null && (g[Symbol.for("nodejs.util.inspect.custom")] = function() {
+var L = a2.prototype;
+L.add = YW;
+L.calendar = eh;
+L.clone = th;
+L.diff = rh;
+L.endOf = qh;
+L.format = sh;
+L.from = Oh;
+L.fromNow = lh;
+L.to = dh;
+L.toNow = Ah;
+L.get = a5;
+L.invalidAt = vh;
+L.isAfter = oh;
+L.isBefore = Mh;
+L.isBetween = bh;
+L.isSame = zh;
+L.isSameOrAfter = nh;
+L.isSameOrBefore = ph;
+L.isValid = Lh;
+L.lang = _c;
+L.locale = xc;
+L.localeData = Ic;
+L.max = LW;
+L.min = gW;
+L.parsingFlags = yh;
+L.set = s5;
+L.startOf = uh;
+L.subtract = VW;
+L.toArray = Rh;
+L.toObject = mh;
+L.toDate = hh;
+L.toISOString = ih;
+L.inspect = ah;
+typeof Symbol < "u" && Symbol.for != null && (L[Symbol.for("nodejs.util.inspect.custom")] = function() {
   return "Moment<" + this.format() + ">";
 });
-g.toJSON = gh;
-g.toString = ch;
-g.unix = Wh;
-g.valueOf = fh;
-g.creationData = Nh;
-g.eraName = Eh;
-g.eraNarrow = wh;
-g.eraAbbr = Ch;
-g.eraYear = Dh;
-g.year = Ac;
-g.isLeapYear = i5;
-g.weekYear = Hh;
-g.isoWeekYear = Uh;
-g.quarter = g.quarters = Qh;
-g.month = hc;
-g.daysInMonth = h5;
-g.week = g.weeks = T5;
-g.isoWeek = g.isoWeeks = B5;
-g.weeksInYear = Gh;
-g.weeksInWeekYear = Yh;
-g.isoWeeksInYear = jh;
-g.isoWeeksInISOWeekYear = Fh;
-g.date = Fc;
-g.day = g.days = U5;
-g.weekday = j5;
-g.isoWeekday = F5;
-g.dayOfYear = Kh;
-g.hour = g.hours = Z5;
-g.minute = g.minutes = $h;
-g.second = g.seconds = Zh;
-g.millisecond = g.milliseconds = Gc;
-g.utcOffset = CW;
-g.utc = XW;
-g.local = kW;
-g.parseZone = xW;
-g.hasAlignedHourOffset = _W;
-g.isDST = IW;
-g.isLocal = HW;
-g.isUtcOffset = UW;
-g.isUtc = Cc;
-g.isUTC = Cc;
-g.zoneAbbr = e6;
-g.zoneName = t6;
-g.dates = U0(
+L.toJSON = gh;
+L.toString = ch;
+L.unix = Wh;
+L.valueOf = fh;
+L.creationData = Nh;
+L.eraName = Eh;
+L.eraNarrow = wh;
+L.eraAbbr = Ch;
+L.eraYear = Dh;
+L.year = Ac;
+L.isLeapYear = i5;
+L.weekYear = Hh;
+L.isoWeekYear = Uh;
+L.quarter = L.quarters = Qh;
+L.month = hc;
+L.daysInMonth = h5;
+L.week = L.weeks = T5;
+L.isoWeek = L.isoWeeks = B5;
+L.weeksInYear = Gh;
+L.weeksInWeekYear = Yh;
+L.isoWeeksInYear = jh;
+L.isoWeeksInISOWeekYear = Fh;
+L.date = Fc;
+L.day = L.days = U5;
+L.weekday = j5;
+L.isoWeekday = F5;
+L.dayOfYear = Kh;
+L.hour = L.hours = Z5;
+L.minute = L.minutes = $h;
+L.second = L.seconds = Zh;
+L.millisecond = L.milliseconds = Gc;
+L.utcOffset = CW;
+L.utc = XW;
+L.local = kW;
+L.parseZone = xW;
+L.hasAlignedHourOffset = _W;
+L.isDST = IW;
+L.isLocal = HW;
+L.isUtcOffset = UW;
+L.isUtc = Cc;
+L.isUTC = Cc;
+L.zoneAbbr = e6;
+L.zoneName = t6;
+L.dates = U0(
   "dates accessor is deprecated. Use date instead.",
   Fc
 );
-g.months = U0(
+L.months = U0(
   "months accessor is deprecated. Use month instead",
   hc
 );
-g.years = U0(
+L.years = U0(
   "years accessor is deprecated. Use year instead",
   Ac
 );
-g.zone = U0(
+L.zone = U0(
   "moment().zone is deprecated, use moment().utcOffset instead. http://momentjs.com/guides/#/warnings/zone/",
   DW
 );
-g.isDSTShifted = U0(
+L.isDSTShifted = U0(
   "isDSTShifted is deprecated. See http://momentjs.com/guides/#/warnings/dst-shifted/ for more information",
   PW
 );
@@ -19048,44 +19048,44 @@ function Et() {
   var t = po(this._milliseconds) / 1e3, e = po(this._days), o = po(this._months), M, b, z, n, p = this.asSeconds(), r, c, i, a;
   return p ? (M = _0(t / 60), b = _0(M / 60), t %= 60, M %= 60, z = _0(o / 12), o %= 12, n = t ? t.toFixed(3).replace(/\.?0+$/, "") : "", r = p < 0 ? "-" : "", c = ne(this._months) !== ne(p) ? "-" : "", i = ne(this._days) !== ne(p) ? "-" : "", a = ne(this._milliseconds) !== ne(p) ? "-" : "", r + "P" + (z ? c + z + "Y" : "") + (o ? c + o + "M" : "") + (e ? i + e + "D" : "") + (b || M || t ? "T" : "") + (b ? a + b + "H" : "") + (M ? a + M + "M" : "") + (t ? a + n + "S" : "")) : "P0D";
 }
-var F = Bt.prototype;
-F.isValid = BW;
-F.abs = c6;
-F.add = i6;
-F.subtract = a6;
-F.as = O6;
-F.asMilliseconds = $c;
-F.asSeconds = l6;
-F.asMinutes = d6;
-F.asHours = A6;
-F.asDays = u6;
-F.asWeeks = q6;
-F.asMonths = f6;
-F.asQuarters = W6;
-F.asYears = h6;
-F.valueOf = R6;
-F._bubble = s6;
-F.clone = m6;
-F.get = g6;
-F.milliseconds = L6;
-F.seconds = y6;
-F.minutes = v6;
-F.hours = N6;
-F.days = T6;
-F.weeks = E6;
-F.months = B6;
-F.years = S6;
-F.humanize = k6;
-F.toISOString = Et;
-F.toString = Et;
-F.toJSON = Et;
-F.locale = xc;
-F.localeData = Ic;
-F.toIsoString = U0(
+var G = Bt.prototype;
+G.isValid = BW;
+G.abs = c6;
+G.add = i6;
+G.subtract = a6;
+G.as = O6;
+G.asMilliseconds = $c;
+G.asSeconds = l6;
+G.asMinutes = d6;
+G.asHours = A6;
+G.asDays = u6;
+G.asWeeks = q6;
+G.asMonths = f6;
+G.asQuarters = W6;
+G.asYears = h6;
+G.valueOf = R6;
+G._bubble = s6;
+G.clone = m6;
+G.get = g6;
+G.milliseconds = L6;
+G.seconds = y6;
+G.minutes = v6;
+G.hours = N6;
+G.days = T6;
+G.weeks = E6;
+G.months = B6;
+G.years = S6;
+G.humanize = k6;
+G.toISOString = Et;
+G.toString = Et;
+G.toJSON = Et;
+G.locale = xc;
+G.localeData = Ic;
+G.toIsoString = U0(
   "toIsoString() is deprecated. Please use toISOString() instead (notice the capitals)",
   Et
 );
-F.lang = _c;
+G.lang = _c;
 w("X", 0, 0, "unix");
 w("x", 0, 0, "valueOf");
 S("x", yt);
@@ -19099,7 +19099,7 @@ t0("x", function(t, e, o) {
 //! moment.js
 N.version = "2.30.1";
 xf(n0);
-N.fn = g;
+N.fn = L;
 N.min = yW;
 N.max = vW;
 N.now = NW;
@@ -19125,7 +19125,7 @@ N.normalizeUnits = j0;
 N.relativeTimeRounding = D6;
 N.relativeTimeThreshold = X6;
 N.calendarFormat = JW;
-N.prototype = g;
+N.prototype = L;
 N.HTML5_FMT = {
   DATETIME_LOCAL: "YYYY-MM-DDTHH:mm",
   // <input type="datetime-local" />
@@ -19241,261 +19241,261 @@ function F6() {
       (!e || typeof e.version != "string") && H1("Moment Timezone requires Moment.js. See https://momentjs.com/timezone/docs/#/use-it/browser/");
       var c = e.version.split("."), i = +c[0], a = +c[1];
       (i < 2 || i === 2 && a < 6) && H1("Moment Timezone requires Moment.js >= 2.6.0. You are using Moment.js " + e.version + ". See momentjs.com");
-      function O(q) {
-        return q > 96 ? q - 87 : q > 64 ? q - 29 : q - 48;
+      function O(f) {
+        return f > 96 ? f - 87 : f > 64 ? f - 29 : f - 48;
       }
-      function l(q) {
-        var R = 0, m = q.split("."), B = m[0], _ = m[1] || "", Y = 1, O0, e0 = 0, i0 = 1;
-        for (q.charCodeAt(0) === 45 && (R = 1, i0 = -1), R; R < B.length; R++)
-          O0 = O(B.charCodeAt(R)), e0 = 60 * e0 + O0;
+      function l(f) {
+        var R = 0, m = f.split("."), T = m[0], _ = m[1] || "", Y = 1, O0, e0 = 0, i0 = 1;
+        for (f.charCodeAt(0) === 45 && (R = 1, i0 = -1), R; R < T.length; R++)
+          O0 = O(T.charCodeAt(R)), e0 = 60 * e0 + O0;
         for (R = 0; R < _.length; R++)
           Y = Y / 60, O0 = O(_.charCodeAt(R)), e0 += O0 * Y;
         return e0 * i0;
       }
-      function d(q) {
-        for (var R = 0; R < q.length; R++)
-          q[R] = l(q[R]);
+      function d(f) {
+        for (var R = 0; R < f.length; R++)
+          f[R] = l(f[R]);
       }
-      function u(q, R) {
+      function A(f, R) {
         for (var m = 0; m < R; m++)
-          q[m] = Math.round((q[m - 1] || 0) + q[m] * 6e4);
-        q[R - 1] = 1 / 0;
+          f[m] = Math.round((f[m - 1] || 0) + f[m] * 6e4);
+        f[R - 1] = 1 / 0;
       }
-      function A(q, R) {
-        var m = [], B;
-        for (B = 0; B < R.length; B++)
-          m[B] = q[R[B]];
+      function q(f, R) {
+        var m = [], T;
+        for (T = 0; T < R.length; T++)
+          m[T] = f[R[T]];
         return m;
       }
-      function W(q) {
-        var R = q.split("|"), m = R[2].split(" "), B = R[3].split(""), _ = R[4].split(" ");
-        return d(m), d(B), d(_), u(_, B.length), {
+      function u(f) {
+        var R = f.split("|"), m = R[2].split(" "), T = R[3].split(""), _ = R[4].split(" ");
+        return d(m), d(T), d(_), A(_, T.length), {
           name: R[0],
-          abbrs: A(R[1].split(" "), B),
-          offsets: A(m, B),
+          abbrs: q(R[1].split(" "), T),
+          offsets: q(m, T),
           untils: _,
           population: R[5] | 0
         };
       }
-      function h(q) {
-        q && this._set(W(q));
+      function h(f) {
+        f && this._set(u(f));
       }
-      function L(q, R) {
+      function g(f, R) {
         var m = R.length;
-        if (q < R[0])
+        if (f < R[0])
           return 0;
-        if (m > 1 && R[m - 1] === 1 / 0 && q >= R[m - 2])
+        if (m > 1 && R[m - 1] === 1 / 0 && f >= R[m - 2])
           return m - 1;
-        if (q >= R[m - 1])
+        if (f >= R[m - 1])
           return -1;
-        for (var B, _ = 0, Y = m - 1; Y - _ > 1; )
-          B = Math.floor((_ + Y) / 2), R[B] <= q ? _ = B : Y = B;
+        for (var T, _ = 0, Y = m - 1; Y - _ > 1; )
+          T = Math.floor((_ + Y) / 2), R[T] <= f ? _ = T : Y = T;
         return Y;
       }
       h.prototype = {
-        _set: function(q) {
-          this.name = q.name, this.abbrs = q.abbrs, this.untils = q.untils, this.offsets = q.offsets, this.population = q.population;
+        _set: function(f) {
+          this.name = f.name, this.abbrs = f.abbrs, this.untils = f.untils, this.offsets = f.offsets, this.population = f.population;
         },
-        _index: function(q) {
-          var R = +q, m = this.untils, B;
-          if (B = L(R, m), B >= 0)
-            return B;
+        _index: function(f) {
+          var R = +f, m = this.untils, T;
+          if (T = g(R, m), T >= 0)
+            return T;
         },
         countries: function() {
-          var q = this.name;
+          var f = this.name;
           return Object.keys(z).filter(function(R) {
-            return z[R].zones.indexOf(q) !== -1;
+            return z[R].zones.indexOf(f) !== -1;
           });
         },
-        parse: function(q) {
-          var R = +q, m = this.offsets, B = this.untils, _ = B.length - 1, Y, O0, e0, i0;
+        parse: function(f) {
+          var R = +f, m = this.offsets, T = this.untils, _ = T.length - 1, Y, O0, e0, i0;
           for (i0 = 0; i0 < _; i0++)
-            if (Y = m[i0], O0 = m[i0 + 1], e0 = m[i0 && i0 - 1], Y < O0 && z0.moveAmbiguousForward ? Y = O0 : Y > e0 && z0.moveInvalidForward && (Y = e0), R < B[i0] - Y * 6e4)
+            if (Y = m[i0], O0 = m[i0 + 1], e0 = m[i0 && i0 - 1], Y < O0 && z0.moveAmbiguousForward ? Y = O0 : Y > e0 && z0.moveInvalidForward && (Y = e0), R < T[i0] - Y * 6e4)
               return m[i0];
           return m[_];
         },
-        abbr: function(q) {
-          return this.abbrs[this._index(q)];
+        abbr: function(f) {
+          return this.abbrs[this._index(f)];
         },
-        offset: function(q) {
-          return H1("zone.offset has been deprecated in favor of zone.utcOffset"), this.offsets[this._index(q)];
+        offset: function(f) {
+          return H1("zone.offset has been deprecated in favor of zone.utcOffset"), this.offsets[this._index(f)];
         },
-        utcOffset: function(q) {
-          return this.offsets[this._index(q)];
+        utcOffset: function(f) {
+          return this.offsets[this._index(f)];
         }
       };
-      function T(q, R) {
-        this.name = q, this.zones = R;
+      function B(f, R) {
+        this.name = f, this.zones = R;
       }
-      function x(q) {
-        var R = q.toTimeString(), m = R.match(/\([a-z ]+\)/i);
-        m && m[0] ? (m = m[0].match(/[A-Z]/g), m = m ? m.join("") : void 0) : (m = R.match(/[A-Z]{3,5}/g), m = m ? m[0] : void 0), m === "GMT" && (m = void 0), this.at = +q, this.abbr = m, this.offset = q.getTimezoneOffset();
+      function C(f) {
+        var R = f.toTimeString(), m = R.match(/\([a-z ]+\)/i);
+        m && m[0] ? (m = m[0].match(/[A-Z]/g), m = m ? m.join("") : void 0) : (m = R.match(/[A-Z]{3,5}/g), m = m ? m[0] : void 0), m === "GMT" && (m = void 0), this.at = +f, this.abbr = m, this.offset = f.getTimezoneOffset();
       }
-      function C(q) {
-        this.zone = q, this.offsetScore = 0, this.abbrScore = 0;
+      function X(f) {
+        this.zone = f, this.offsetScore = 0, this.abbrScore = 0;
       }
-      C.prototype.scoreOffsetAt = function(q) {
-        this.offsetScore += Math.abs(this.zone.utcOffset(q.at) - q.offset), this.zone.abbr(q.at).replace(/[^A-Z]/g, "") !== q.abbr && this.abbrScore++;
+      X.prototype.scoreOffsetAt = function(f) {
+        this.offsetScore += Math.abs(this.zone.utcOffset(f.at) - f.offset), this.zone.abbr(f.at).replace(/[^A-Z]/g, "") !== f.abbr && this.abbrScore++;
       };
-      function G(q, R) {
-        for (var m, B; B = ((R.at - q.at) / 12e4 | 0) * 6e4; )
-          m = new x(new Date(q.at + B)), m.offset === q.offset ? q = m : R = m;
-        return q;
+      function j(f, R) {
+        for (var m, T; T = ((R.at - f.at) / 12e4 | 0) * 6e4; )
+          m = new C(new Date(f.at + T)), m.offset === f.offset ? f = m : R = m;
+        return f;
       }
-      function H() {
-        var q = (/* @__PURE__ */ new Date()).getFullYear() - 2, R = new x(new Date(q, 0, 1)), m = R.offset, B = [R], _, Y, O0, e0;
+      function I() {
+        var f = (/* @__PURE__ */ new Date()).getFullYear() - 2, R = new C(new Date(f, 0, 1)), m = R.offset, T = [R], _, Y, O0, e0;
         for (e0 = 1; e0 < 48; e0++)
-          O0 = new Date(q, e0, 1).getTimezoneOffset(), O0 !== m && (Y = new x(new Date(q, e0, 1)), _ = G(R, Y), B.push(_), B.push(new x(new Date(_.at + 6e4))), R = Y, m = O0);
+          O0 = new Date(f, e0, 1).getTimezoneOffset(), O0 !== m && (Y = new C(new Date(f, e0, 1)), _ = j(R, Y), T.push(_), T.push(new C(new Date(_.at + 6e4))), R = Y, m = O0);
         for (e0 = 0; e0 < 4; e0++)
-          B.push(new x(new Date(q + e0, 0, 1))), B.push(new x(new Date(q + e0, 6, 1)));
-        return B;
+          T.push(new C(new Date(f + e0, 0, 1))), T.push(new C(new Date(f + e0, 6, 1)));
+        return T;
       }
-      function N0(q, R) {
-        return q.offsetScore !== R.offsetScore ? q.offsetScore - R.offsetScore : q.abbrScore !== R.abbrScore ? q.abbrScore - R.abbrScore : q.zone.population !== R.zone.population ? R.zone.population - q.zone.population : R.zone.name.localeCompare(q.zone.name);
+      function N0(f, R) {
+        return f.offsetScore !== R.offsetScore ? f.offsetScore - R.offsetScore : f.abbrScore !== R.abbrScore ? f.abbrScore - R.abbrScore : f.zone.population !== R.zone.population ? R.zone.population - f.zone.population : R.zone.name.localeCompare(f.zone.name);
       }
-      function i1(q, R) {
-        var m, B;
+      function i1(f, R) {
+        var m, T;
         for (d(R), m = 0; m < R.length; m++)
-          B = R[m], p[B] = p[B] || {}, p[B][q] = !0;
+          T = R[m], p[T] = p[T] || {}, p[T][f] = !0;
       }
-      function De(q) {
-        var R = q.length, m = {}, B = [], _ = {}, Y, O0, e0, i0;
+      function De(f) {
+        var R = f.length, m = {}, T = [], _ = {}, Y, O0, e0, i0;
         for (Y = 0; Y < R; Y++)
-          if (e0 = q[Y].offset, !_.hasOwnProperty(e0)) {
+          if (e0 = f[Y].offset, !_.hasOwnProperty(e0)) {
             i0 = p[e0] || {};
             for (O0 in i0)
               i0.hasOwnProperty(O0) && (m[O0] = !0);
             _[e0] = !0;
           }
         for (Y in m)
-          m.hasOwnProperty(Y) && B.push(n[Y]);
-        return B;
+          m.hasOwnProperty(Y) && T.push(n[Y]);
+        return T;
       }
       function wt() {
         try {
-          var q = Intl.DateTimeFormat().resolvedOptions().timeZone;
-          if (q && q.length > 3) {
-            var R = n[Xe(q)];
+          var f = Intl.DateTimeFormat().resolvedOptions().timeZone;
+          if (f && f.length > 3) {
+            var R = n[Xe(f)];
             if (R)
               return R;
-            H1("Moment Timezone found " + q + " from the Intl api, but did not have that data loaded.");
+            H1("Moment Timezone found " + f + " from the Intl api, but did not have that data loaded.");
           }
         } catch {
         }
-        var m = H(), B = m.length, _ = De(m), Y = [], O0, e0, i0;
+        var m = I(), T = m.length, _ = De(m), Y = [], O0, e0, i0;
         for (e0 = 0; e0 < _.length; e0++) {
-          for (O0 = new C($0(_[e0])), i0 = 0; i0 < B; i0++)
+          for (O0 = new X($0(_[e0])), i0 = 0; i0 < T; i0++)
             O0.scoreOffsetAt(m[i0]);
           Y.push(O0);
         }
         return Y.sort(N0), Y.length > 0 ? Y[0].zone.name : void 0;
       }
-      function Jc(q) {
-        return (!r || q) && (r = wt()), r;
+      function Jc(f) {
+        return (!r || f) && (r = wt()), r;
       }
-      function Xe(q) {
-        return (q || "").toLowerCase().replace(/\//g, "_");
+      function Xe(f) {
+        return (f || "").toLowerCase().replace(/\//g, "_");
       }
-      function ib(q) {
-        var R, m, B, _;
-        for (typeof q == "string" && (q = [q]), R = 0; R < q.length; R++)
-          B = q[R].split("|"), m = B[0], _ = Xe(m), M[_] = q[R], n[_] = m, i1(_, B[2].split(" "));
+      function ib(f) {
+        var R, m, T, _;
+        for (typeof f == "string" && (f = [f]), R = 0; R < f.length; R++)
+          T = f[R].split("|"), m = T[0], _ = Xe(m), M[_] = f[R], n[_] = m, i1(_, T[2].split(" "));
       }
-      function $0(q, R) {
-        q = Xe(q);
-        var m = M[q], B;
-        return m instanceof h ? m : typeof m == "string" ? (m = new h(m), M[q] = m, m) : b[q] && R !== $0 && (B = $0(b[q], $0)) ? (m = M[q] = new h(), m._set(B), m.name = n[q], m) : null;
+      function $0(f, R) {
+        f = Xe(f);
+        var m = M[f], T;
+        return m instanceof h ? m : typeof m == "string" ? (m = new h(m), M[f] = m, m) : b[f] && R !== $0 && (T = $0(b[f], $0)) ? (m = M[f] = new h(), m._set(T), m.name = n[f], m) : null;
       }
       function ei() {
-        var q, R = [];
-        for (q in n)
-          n.hasOwnProperty(q) && (M[q] || M[b[q]]) && n[q] && R.push(n[q]);
+        var f, R = [];
+        for (f in n)
+          n.hasOwnProperty(f) && (M[f] || M[b[f]]) && n[f] && R.push(n[f]);
         return R.sort();
       }
       function ti() {
         return Object.keys(z);
       }
-      function ab(q) {
-        var R, m, B, _;
-        for (typeof q == "string" && (q = [q]), R = 0; R < q.length; R++)
-          m = q[R].split("|"), B = Xe(m[0]), _ = Xe(m[1]), b[B] = _, n[B] = m[0], b[_] = B, n[_] = m[1];
+      function ab(f) {
+        var R, m, T, _;
+        for (typeof f == "string" && (f = [f]), R = 0; R < f.length; R++)
+          m = f[R].split("|"), T = Xe(m[0]), _ = Xe(m[1]), b[T] = _, n[T] = m[0], b[_] = T, n[_] = m[1];
       }
-      function oi(q) {
-        var R, m, B, _;
-        if (!(!q || !q.length))
-          for (R = 0; R < q.length; R++)
-            _ = q[R].split("|"), m = _[0].toUpperCase(), B = _[1].split(" "), z[m] = new T(
+      function oi(f) {
+        var R, m, T, _;
+        if (!(!f || !f.length))
+          for (R = 0; R < f.length; R++)
+            _ = f[R].split("|"), m = _[0].toUpperCase(), T = _[1].split(" "), z[m] = new B(
               m,
-              B
+              T
             );
       }
-      function Mi(q) {
-        return q = q.toUpperCase(), z[q] || null;
+      function Mi(f) {
+        return f = f.toUpperCase(), z[f] || null;
       }
-      function bi(q, R) {
-        if (q = Mi(q), !q) return null;
-        var m = q.zones.sort();
-        return R ? m.map(function(B) {
-          var _ = $0(B);
+      function bi(f, R) {
+        if (f = Mi(f), !f) return null;
+        var m = f.zones.sort();
+        return R ? m.map(function(T) {
+          var _ = $0(T);
           return {
-            name: B,
+            name: T,
             offset: _.utcOffset(/* @__PURE__ */ new Date())
           };
         }) : m;
       }
-      function zi(q) {
-        ib(q.zones), ab(q.links), oi(q.countries), z0.dataVersion = q.version;
+      function zi(f) {
+        ib(f.zones), ab(f.links), oi(f.countries), z0.dataVersion = f.version;
       }
-      function Ct(q) {
-        return Ct.didShowError || (Ct.didShowError = !0, H1("moment.tz.zoneExists('" + q + "') has been deprecated in favor of !moment.tz.zone('" + q + "')")), !!$0(q);
+      function Ct(f) {
+        return Ct.didShowError || (Ct.didShowError = !0, H1("moment.tz.zoneExists('" + f + "') has been deprecated in favor of !moment.tz.zone('" + f + "')")), !!$0(f);
       }
-      function Dt(q) {
-        var R = q._f === "X" || q._f === "x";
-        return !!(q._a && q._tzm === void 0 && !R);
+      function Dt(f) {
+        var R = f._f === "X" || f._f === "x";
+        return !!(f._a && f._tzm === void 0 && !R);
       }
-      function H1(q) {
-        typeof console < "u" && typeof console.error == "function" && console.error(q);
+      function H1(f) {
+        typeof console < "u" && typeof console.error == "function" && console.error(f);
       }
-      function z0(q) {
-        var R = Array.prototype.slice.call(arguments, 0, -1), m = arguments[arguments.length - 1], B = e.utc.apply(null, R), _;
-        return !e.isMoment(q) && Dt(B) && (_ = $0(m)) && B.add(_.parse(B), "minutes"), B.tz(m), B;
+      function z0(f) {
+        var R = Array.prototype.slice.call(arguments, 0, -1), m = arguments[arguments.length - 1], T = e.utc.apply(null, R), _;
+        return !e.isMoment(f) && Dt(T) && (_ = $0(m)) && T.add(_.parse(T), "minutes"), T.tz(m), T;
       }
-      z0.version = o, z0.dataVersion = "", z0._zones = M, z0._links = b, z0._names = n, z0._countries = z, z0.add = ib, z0.link = ab, z0.load = zi, z0.zone = $0, z0.zoneExists = Ct, z0.guess = Jc, z0.names = ei, z0.Zone = h, z0.unpack = W, z0.unpackBase60 = l, z0.needsOffset = Dt, z0.moveInvalidForward = !0, z0.moveAmbiguousForward = !1, z0.countries = ti, z0.zonesForCountry = bi;
+      z0.version = o, z0.dataVersion = "", z0._zones = M, z0._links = b, z0._names = n, z0._countries = z, z0.add = ib, z0.link = ab, z0.load = zi, z0.zone = $0, z0.zoneExists = Ct, z0.guess = Jc, z0.names = ei, z0.Zone = h, z0.unpack = u, z0.unpackBase60 = l, z0.needsOffset = Dt, z0.moveInvalidForward = !0, z0.moveAmbiguousForward = !1, z0.countries = ti, z0.zonesForCountry = bi;
       var F0 = e.fn;
-      e.tz = z0, e.defaultZone = null, e.updateOffset = function(q, R) {
-        var m = e.defaultZone, B;
-        if (q._z === void 0 && (m && Dt(q) && !q._isUTC && q.isValid() && (q._d = e.utc(q._a)._d, q.utc().add(m.parse(q), "minutes")), q._z = m), q._z)
-          if (B = q._z.utcOffset(q), Math.abs(B) < 16 && (B = B / 60), q.utcOffset !== void 0) {
-            var _ = q._z;
-            q.utcOffset(-B, R), q._z = _;
+      e.tz = z0, e.defaultZone = null, e.updateOffset = function(f, R) {
+        var m = e.defaultZone, T;
+        if (f._z === void 0 && (m && Dt(f) && !f._isUTC && f.isValid() && (f._d = e.utc(f._a)._d, f.utc().add(m.parse(f), "minutes")), f._z = m), f._z)
+          if (T = f._z.utcOffset(f), Math.abs(T) < 16 && (T = T / 60), f.utcOffset !== void 0) {
+            var _ = f._z;
+            f.utcOffset(-T, R), f._z = _;
           } else
-            q.zone(B, R);
-      }, F0.tz = function(q, R) {
-        if (q) {
-          if (typeof q != "string")
-            throw new Error("Time zone name must be a string, got " + q + " [" + typeof q + "]");
-          return this._z = $0(q), this._z ? e.updateOffset(this, R) : H1("Moment Timezone has no data for " + q + ". See http://momentjs.com/timezone/docs/#/data-loading/."), this;
+            f.zone(T, R);
+      }, F0.tz = function(f, R) {
+        if (f) {
+          if (typeof f != "string")
+            throw new Error("Time zone name must be a string, got " + f + " [" + typeof f + "]");
+          return this._z = $0(f), this._z ? e.updateOffset(this, R) : H1("Moment Timezone has no data for " + f + ". See http://momentjs.com/timezone/docs/#/data-loading/."), this;
         }
         if (this._z)
           return this._z.name;
       };
-      function sb(q) {
+      function sb(f) {
         return function() {
-          return this._z ? this._z.abbr(this) : q.call(this);
+          return this._z ? this._z.abbr(this) : f.call(this);
         };
       }
-      function Ob(q) {
+      function Ob(f) {
         return function() {
-          return this._z = null, q.apply(this, arguments);
+          return this._z = null, f.apply(this, arguments);
         };
       }
-      function ni(q) {
+      function ni(f) {
         return function() {
-          return arguments.length > 0 && (this._z = null), q.apply(this, arguments);
+          return arguments.length > 0 && (this._z = null), f.apply(this, arguments);
         };
       }
-      F0.zoneName = sb(F0.zoneName), F0.zoneAbbr = sb(F0.zoneAbbr), F0.utc = Ob(F0.utc), F0.local = Ob(F0.local), F0.utcOffset = ni(F0.utcOffset), e.tz.setDefault = function(q) {
-        return (i < 2 || i === 2 && a < 9) && H1("Moment Timezone setDefault() requires Moment.js >= 2.9.0. You are using Moment.js " + e.version + "."), e.defaultZone = q ? $0(q) : null, e;
+      F0.zoneName = sb(F0.zoneName), F0.zoneAbbr = sb(F0.zoneAbbr), F0.utc = Ob(F0.utc), F0.local = Ob(F0.local), F0.utcOffset = ni(F0.utcOffset), e.tz.setDefault = function(f) {
+        return (i < 2 || i === 2 && a < 9) && H1("Moment Timezone setDefault() requires Moment.js >= 2.9.0. You are using Moment.js " + e.version + "."), e.defaultZone = f ? $0(f) : null, e;
       };
       var ke = e.momentProperties;
       return Object.prototype.toString.call(ke) === "[object Array]" ? (ke.push("_z"), ke.push("_a")) : ke && (ke._z = null), e;
@@ -19545,14 +19545,20 @@ function MR({
   slotLabelContent: O,
   eventClick: l,
   dateClick: d,
-  visibleRange: u
+  visibleRange: A,
+  titleFormat: q
 }) {
   return {
     /** @type Calendar */
     calendar: null,
+    /** The window listeners of this calendar, removed again in destroy(). */
+    listeners: [],
+    listen(u, h) {
+      window.addEventListener(u, h), this.listeners.push([u, h]);
+    },
     init() {
       this.calendar = new S3(this.$el, {
-        plugins: e.map((A) => tR[A]),
+        plugins: e.map((u) => tR[u]),
         locale: t,
         ...o && { schedulerLicenseKey: o },
         timeZone: M,
@@ -19562,7 +19568,10 @@ function MR({
         // Only applied when a widget supplies it. A view's own duration/dayCount
         // takes precedence in FullCalendar, so this only shapes views configured
         // without either (e.g. a custom "weeks spanning a month" timeline view).
-        ...u && { visibleRange: u },
+        ...A && { visibleRange: A },
+        // Only applied when a widget supplies it. A view's own titleFormat in the
+        // config still takes precedence, as FullCalendar ranks view options first.
+        ...q && { titleFormat: q },
         locales: Md,
         eventClassNames: p,
         eventContent: r,
@@ -19570,142 +19579,137 @@ function MR({
         eventWillUnmount: i,
         resourceLabelContent: a,
         slotLabelContent: O,
-        events: (A, W, h) => {
+        events: (u, h, g) => {
           this.$wire.fetchEvents({
-            start: A.startStr,
-            end: A.endStr,
-            timezone: A.timeZone
-          }).then(W).catch(h);
+            start: u.startStr,
+            end: u.endStr,
+            timezone: u.timeZone
+          }).then(h).catch(g);
         },
-        eventClick: (A) => {
+        eventClick: (u) => {
           if (l) {
-            l(A);
+            l(u);
             return;
           }
-          const { event: W, jsEvent: h } = A;
-          if (h.preventDefault(), W.url) {
-            const L = (T) => T.which > 1 || T.altKey || T.ctrlKey || T.metaKey || T.shiftKey;
+          const { event: h, jsEvent: g } = u;
+          if (g.preventDefault(), h.url) {
+            const B = (C) => C.which > 1 || C.altKey || C.ctrlKey || C.metaKey || C.shiftKey;
             return window.open(
-              W.url,
-              W.extendedProps.shouldOpenUrlInNewTab || L(h) ? "_blank" : "_self"
+              h.url,
+              h.extendedProps.shouldOpenUrlInNewTab || B(g) ? "_blank" : "_self"
             );
           }
-          this.$wire.onEventClick(W);
+          this.$wire.onEventClick(h);
         },
         eventDrop: async ({
-          event: A,
-          oldEvent: W,
-          relatedEvents: h,
-          delta: L,
-          oldResource: T,
-          newResource: x,
-          revert: C
+          event: u,
+          oldEvent: h,
+          relatedEvents: g,
+          delta: B,
+          oldResource: C,
+          newResource: X,
+          revert: j
         }) => {
-          const G = await this.$wire.onEventDrop(
-            A,
-            W,
+          const I = await this.$wire.onEventDrop(
+            u,
             h,
-            L,
-            T,
-            x
+            g,
+            B,
+            C,
+            X
           );
-          typeof G == "boolean" && G && C();
+          typeof I == "boolean" && I && j();
         },
         eventResize: async ({
-          event: A,
-          oldEvent: W,
-          relatedEvents: h,
-          startDelta: L,
-          endDelta: T,
-          revert: x
+          event: u,
+          oldEvent: h,
+          relatedEvents: g,
+          startDelta: B,
+          endDelta: C,
+          revert: X
         }) => {
-          const C = await this.$wire.onEventResize(
-            A,
-            W,
+          const j = await this.$wire.onEventResize(
+            u,
             h,
-            L,
-            T
+            g,
+            B,
+            C
           );
-          typeof C == "boolean" && C && x();
+          typeof j == "boolean" && j && X();
         },
-        dateClick: (A) => {
+        dateClick: (u) => {
           if (d) {
-            d(A);
+            d(u);
             return;
           }
           n && this.$wire.onDateSelect(
-            A.dateStr,
+            u.dateStr,
             null,
-            A.allDay,
-            A.view,
-            A.resource
+            u.allDay,
+            u.view,
+            u.resource
           );
         },
-        select: ({ startStr: A, endStr: W, allDay: h, view: L, resource: T }) => {
+        select: ({ startStr: u, endStr: h, allDay: g, view: B, resource: C }) => {
           n && this.$wire.onDateSelect(
-            A,
-            W,
+            u,
             h,
-            L,
-            T
+            g,
+            B,
+            C
           );
         },
-        resources: (A, W, h) => {
-          this.$wire.fetchResources(A).then(W).catch(h);
+        resources: (u, h, g) => {
+          this.$wire.fetchResources(u).then(h).catch(g);
         },
-        viewDidMount: (A) => {
+        viewDidMount: (u) => {
           window.dispatchEvent(new CustomEvent("filament-fullcalendar--view-changed", {
-            detail: A
+            detail: u
           }));
         },
-        datesSet: (A) => {
-          const W = {
-            ...A,
-            start: A.start,
-            end: A.end,
+        datesSet: (u) => {
+          const h = {
+            ...u,
+            start: u.start,
+            end: u.end,
             view: {
-              ...A.view,
-              type: A.view.type,
-              currentStart: A.view.currentStart,
-              currentEnd: A.view.currentEnd
+              ...u.view,
+              type: u.view.type,
+              currentStart: u.view.currentStart,
+              currentEnd: u.view.currentEnd
             }
           };
           window.dispatchEvent(new CustomEvent("filament-fullcalendar--dates-changed", {
-            detail: W
+            detail: h
           }));
         },
-        loading: (A) => {
-          A || setTimeout(() => {
+        loading: (u) => {
+          u || setTimeout(() => {
             window.dispatchEvent(new CustomEvent("filament-fullcalendar--loaded"));
           }, 0);
         }
-      }), this.calendar.render(), this.$el._fullCalendar = this.calendar, window.addEventListener("filament-fullcalendar--refresh", () => {
+      }), this.calendar.render(), this.$el._fullCalendar = this.calendar, this.listen("filament-fullcalendar--refresh", () => {
         this.calendar.refetchEvents(), typeof this.calendar.refetchResources == "function" && this.calendar.refetchResources();
-      }), window.addEventListener(
-        "filament-fullcalendar--prev",
-        () => this.calendar.prev()
-      ), window.addEventListener(
-        "filament-fullcalendar--next",
-        () => this.calendar.next()
-      ), window.addEventListener(
-        "filament-fullcalendar--today",
-        () => this.calendar.today()
-      ), window.addEventListener(
+      }), this.listen("filament-fullcalendar--prev", () => this.calendar.prev()), this.listen("filament-fullcalendar--next", () => this.calendar.next()), this.listen("filament-fullcalendar--today", () => this.calendar.today()), this.listen(
         "filament-fullcalendar--view",
-        (A) => this.calendar.changeView(A.detail.view)
-      ), window.addEventListener("filament-fullcalendar--goto", (A) => {
-        const W = A.detail.date;
-        this.calendar.gotoDate(W), setTimeout(() => {
-          const h = {
+        (u) => this.calendar.changeView(u.detail.view)
+      ), this.listen("filament-fullcalendar--goto", (u) => {
+        const h = u.detail.date;
+        this.calendar.gotoDate(h), setTimeout(() => {
+          if (!this.calendar) return;
+          const g = {
             view: this.calendar.view,
             start: this.calendar.view.activeStart,
             end: this.calendar.view.activeEnd
           };
           window.dispatchEvent(new CustomEvent("filament-fullcalendar--dates-changed", {
-            detail: h
+            detail: g
           }));
         }, 100);
       });
+    },
+    destroy() {
+      this.listeners.forEach(([u, h]) => window.removeEventListener(u, h)), this.listeners = [], this.calendar?.destroy(), this.calendar = null;
     }
   };
 }

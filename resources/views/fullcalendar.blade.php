@@ -36,6 +36,7 @@
                 eventClick: {!! htmlspecialchars($this->eventClick(), ENT_COMPAT) !!},
                 dateClick: {!! htmlspecialchars($this->dateClick(), ENT_COMPAT) !!},
                 visibleRange: {!! htmlspecialchars($this->visibleRange(), ENT_COMPAT) !!},
+                titleFormat: {!! htmlspecialchars($this->titleFormat(), ENT_COMPAT) !!},
             })" class="filament-fullcalendar"></div>
     </x-filament::section>
 
