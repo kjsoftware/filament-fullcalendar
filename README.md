@@ -424,6 +424,15 @@ Here's an example of how you can use the `eventDidMount` hook to add a custom im
 
 For another example, see the [Event tooltip on hover](#event-tooltip-on-hover) trick.
 
+This fork adds a few hooks of its own, each returning `null` by default (FullCalendar's own behaviour):
+
+- `titleFormat()`: the toolbar title, as an object format or a function receiving the date info of the range. It applies to every view without a titleFormat of its own and replaces a top-level `titleFormat` from `getConfig()`; set `views.<name>.titleFormat` to shape one view only.
+- `visibleRange()`: the visible range of views configured without a duration or day count.
+- `eventClick()`, `dateClick()`: click handlers that replace the defaults.
+- `resourceLabelContent()`, `slotLabelContent()`: render hooks for the resource labels and the slot labels.
+
+The calendar removes its window listeners (`filament-fullcalendar--refresh`, `--prev`, `--next`, `--today`, `--view`, `--goto`) and destroys itself when the component is destroyed, for instance on SPA navigation.
+
 <br>
 
 # Tricks

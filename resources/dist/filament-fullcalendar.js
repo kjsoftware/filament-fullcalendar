@@ -19569,8 +19569,9 @@ function MR({
         // takes precedence in FullCalendar, so this only shapes views configured
         // without either (e.g. a custom "weeks spanning a month" timeline view).
         ...A && { visibleRange: A },
-        // Only applied when a widget supplies it. A view's own titleFormat in the
-        // config still takes precedence, as FullCalendar ranks view options first.
+        // Only applied when a widget supplies it. It applies to every view without a
+        // titleFormat of its own and replaces a top-level titleFormat from the config;
+        // a view's own titleFormat (views.<name>.titleFormat) still takes precedence.
         ...q && { titleFormat: q },
         locales: Md,
         eventClassNames: p,
@@ -19685,7 +19686,7 @@ function MR({
         },
         loading: (u) => {
           u || setTimeout(() => {
-            window.dispatchEvent(new CustomEvent("filament-fullcalendar--loaded"));
+            this.calendar && window.dispatchEvent(new CustomEvent("filament-fullcalendar--loaded"));
           }, 0);
         }
       }), this.calendar.render(), this.$el._fullCalendar = this.calendar, this.listen("filament-fullcalendar--refresh", () => {
@@ -19709,7 +19710,7 @@ function MR({
       });
     },
     destroy() {
-      this.listeners.forEach(([u, h]) => window.removeEventListener(u, h)), this.listeners = [], this.calendar?.destroy(), this.calendar = null;
+      this.listeners.forEach(([u, h]) => window.removeEventListener(u, h)), this.listeners = [], this.calendar?.destroy(), this.calendar = null, delete this.$el._fullCalendar;
     }
   };
 }

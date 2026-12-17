@@ -45,8 +45,9 @@ export default function fullcalendar({
                 // takes precedence in FullCalendar, so this only shapes views configured
                 // without either (e.g. a custom "weeks spanning a month" timeline view).
                 ...(visibleRange && { visibleRange }),
-                // Only applied when a widget supplies it. A view's own titleFormat in the
-                // config still takes precedence, as FullCalendar ranks view options first.
+                // Only applied when a widget supplies it. It applies to every view without a
+                // titleFormat of its own and replaces a top-level titleFormat from the config;
+                // a view's own titleFormat (views.<name>.titleFormat) still takes precedence.
                 ...(titleFormat && { titleFormat }),
                 locales,
                 eventClassNames,
@@ -193,6 +194,9 @@ export default function fullcalendar({
                 loading: (isLoading) => {
                     if (!isLoading) {
                         setTimeout(() => {
+                            // A fetch that ends after destroy() belongs to a calendar that left the page.
+                            if (!this.calendar) return
+
                             window.dispatchEvent(new CustomEvent('filament-fullcalendar--loaded'));
                         }, 0);
                     }
@@ -253,6 +257,7 @@ export default function fullcalendar({
 
             this.calendar?.destroy()
             this.calendar = null
+            delete this.$el._fullCalendar
         },
     }
 }
