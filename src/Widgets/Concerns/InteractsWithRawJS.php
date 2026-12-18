@@ -140,4 +140,24 @@ trait InteractsWithRawJS
             null
         JS;
     }
+
+    /**
+     * A title-format Input. When supplied as a function it receives the date info of the
+     * current range ({ date, start, end, ... }) and returns the toolbar title, e.g. only the
+     * first day of a day view whose hours run past midnight (slotMaxTime above 24:00), where
+     * an object format would name two days. It applies to every view without a titleFormat of
+     * its own (week, month and list views too) and replaces a top-level titleFormat from
+     * getConfig(). To shape one view only, set views.<name>.titleFormat in the config, which
+     * still takes precedence; a function here can tell the views apart by its range.
+     *
+     * @see https://fullcalendar.io/docs/titleFormat
+     *
+     * @return string
+     */
+    public function titleFormat(): string
+    {
+        return <<<JS
+            null
+        JS;
+    }
 }
